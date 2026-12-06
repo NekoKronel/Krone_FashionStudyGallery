@@ -1,0 +1,83 @@
+{
+  "id": "retro-athleisure-2026aw",
+  "name": "レトロなスポーツアイテムの再解釈",
+  "reading": "れとろなすぽーつあいてむ",
+  "aliases": [
+    "エレベーテッド・アスレジャー"
+  ],
+  "summary": "レトロなトラックジャケットやフライトジャケット、サイドラインのパンツなどを、ファッションとして取り入れる動きが予測されています（情報源が1つのため要観察）。",
+  "description": "海外のトレンド分析記事では、スポーツウェアをファッションの視点で再構成する流れとして、レトロなトラックジャケット、フライトジャケット、アノラック、サイドラインの入ったパンツなどが重要なアイテムとして挙げられています。\n現時点では確認できた情報源が1つのため、本サイトでは「要観察」として扱い、次回以降の収集で複数の情報源から確認できた場合に注目トレンドとして扱います。",
+  "tags": [
+    "スポーツ",
+    "2026年秋冬",
+    "要観察"
+  ],
+  "attributes": {
+    "gender": [
+      "unisex"
+    ],
+    "formality": "casual",
+    "era": "modern",
+    "level": "beginner",
+    "vrchat": true
+  },
+  "related": {
+    "styles": [
+      "sports-mix",
+      "military"
+    ],
+    "terms": [],
+    "items": [
+      "ma-1"
+    ],
+    "techniques": [
+      "genre-mixing",
+      "hazushi-technique"
+    ]
+  },
+  "sources": [
+    {
+      "title": "Fall winter 2026 trend intelligence: form, function, fantasy intersecting",
+      "url": "https://apparelresources.com/fashion-news/trends/fall-winter-2026-trend-intelligence-form-function-fantasy-intersecting/",
+      "publisher": "Apparel Resources",
+      "accessedAt": "2026-12-06"
+    }
+  ],
+  "createdAt": "2026-12-06",
+  "updatedAt": "2026-12-06",
+  "verification": "source-linked",
+  "kind": "trend",
+  "trendType": "item",
+  "targetMonth": "2026-12",
+  "fetchedAt": "2026-12-06",
+  "status": "watch",
+  "confidence": "low",
+  "archived": false,
+  "reasons": [
+    "スポーツウェアのファッション化（アスレジャー）の流れが続いていると分析されているため"
+  ],
+  "features": [
+    "レトロなトラックジャケット",
+    "フライトジャケット（MA-1など）",
+    "サイドラインのパンツ"
+  ],
+  "examples": [
+    "トラックジャケット＋スラックスでスポーツミックス",
+    "MA-1＋ワイドパンツ"
+  ],
+  "colors": [
+    {
+      "name": "ネイビー",
+      "hex": "#1f2a44"
+    },
+    {
+      "name": "ホワイト",
+      "hex": "#f7f7f5"
+    },
+    {
+      "name": "レッド",
+      "hex": "#b3202a"
+    }
+  ],
+  "generatedBy": "human"
+}

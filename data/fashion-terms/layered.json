@@ -1,0 +1,69 @@
+{
+  "id": "layered",
+  "name": "レイヤード",
+  "reading": "れいやーど",
+  "aliases": [
+    "重ね着スタイル"
+  ],
+  "summary": "服を重ねて着ることで、色・丈・素材の組み合わせを見せる着こなしのことです。",
+  "description": "英語の「layered（層になった）」に由来し、シャツの上にニット、ワンピースの下にパンツなど、複数の服を重ねて見せるスタイルを指します。丈の違いや、襟・袖・裾からのぞくインナーが、コーディネートに奥行きを与えます。「レイヤリング」は重ねる行為・技術そのものを指すことが多い言葉です。",
+  "tags": [
+    "重ね着",
+    "初心者",
+    "テクニック"
+  ],
+  "attributes": {
+    "gender": [
+      "unisex"
+    ],
+    "formality": "casual",
+    "era": "modern",
+    "level": "beginner",
+    "vrchat": true
+  },
+  "related": {
+    "styles": [
+      "street",
+      "grunge",
+      "mori-girl"
+    ],
+    "terms": [],
+    "items": [
+      "shirt",
+      "cardigan"
+    ],
+    "techniques": [
+      "inner-showing",
+      "length-difference",
+      "color-layering"
+    ]
+  },
+  "sources": [
+    {
+      "title": "Layered clothing（Wikipedia英語版）",
+      "url": "https://en.wikipedia.org/wiki/Layered_clothing",
+      "publisher": "Wikipedia",
+      "accessedAt": "2026-12-06"
+    }
+  ],
+  "createdAt": "2026-12-06",
+  "updatedAt": "2026-12-06",
+  "verification": "source-linked",
+  "diagram": "layer",
+  "kind": "term",
+  "group": "jargon",
+  "usage": [
+    "シャツの裾をニットからのぞかせるレイヤード",
+    "ワンピースにパンツを重ねる"
+  ],
+  "similarTerms": [
+    "layering"
+  ],
+  "confusingTerms": [
+    {
+      "id": "layering",
+      "difference": "レイヤードは重ね着した状態・スタイル、レイヤリングは重ねる技術や行為を指すことが多いです。ほぼ同じ意味で使われます。"
+    }
+  ],
+  "vrchatUsage": "重ね着はメッシュの貫通が起きやすいため、内側の服の見えない部分を削除すると軽量化と貫通対策になります。"
+}

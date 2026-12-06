@@ -1,0 +1,63 @@
+{
+  "id": "tight-skirt",
+  "name": "タイトスカート",
+  "reading": "たいとすかーと",
+  "aliases": [
+    "ペンシルスカート"
+  ],
+  "summary": "体に沿った細身のまっすぐなスカートです。",
+  "description": "腰から裾までまっすぐ細身のシルエットのスカートで、大人っぽく知的な印象を与えます。歩きやすさのために後ろにスリット（切れ込み）が入っていることが多いです。",
+  "tags": [
+    "ボトムス",
+    "スカート",
+    "大人"
+  ],
+  "attributes": {
+    "gender": [
+      "ladies"
+    ],
+    "formality": "formal",
+    "era": "modern",
+    "level": "beginner",
+    "vrchat": true
+  },
+  "related": {
+    "styles": [
+      "minimal",
+      "mode"
+    ],
+    "terms": [
+      "tight",
+      "i-line"
+    ],
+    "items": [],
+    "techniques": [
+      "i-line-method"
+    ]
+  },
+  "sources": [
+    {
+      "title": "Pencil skirt（Wikipedia英語版）",
+      "url": "https://en.wikipedia.org/wiki/Pencil_skirt",
+      "publisher": "Wikipedia",
+      "accessedAt": "2026-12-06"
+    }
+  ],
+  "createdAt": "2026-12-06",
+  "updatedAt": "2026-12-06",
+  "verification": "source-linked",
+  "kind": "item",
+  "group": "bottoms",
+  "usage": [
+    "タイトスカートにニットで大人っぽく",
+    "ロング丈のタイトスカートでIラインに"
+  ],
+  "similarTerms": [],
+  "confusingTerms": [
+    {
+      "id": "flare-skirt",
+      "difference": "フレアスカートは広がる形、タイトスカートは体に沿う形です。"
+    }
+  ],
+  "vrchatUsage": "タイトな形は脚の動きでスカートが伸びたように見えるため、シェイプキーで調整します。"
+}

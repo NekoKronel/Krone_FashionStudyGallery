@@ -1,0 +1,138 @@
+{
+  "id": "feminine",
+  "name": "フェミニン",
+  "reading": "ふぇみにん",
+  "aliases": [
+    "フェミニンスタイル",
+    "エレガント"
+  ],
+  "summary": "柔らかい素材や曲線的なシルエットで、大人の女性らしい上品さ・しなやかさを表現するスタイルです。",
+  "description": "とろみのある素材、揺れるスカート、ウエストマーク、淡い色使いなどで、女性らしい優雅さを表現します。ガーリーより甘さを控え、上品さや落ち着きを重視するのが特徴です。\nオフィスやデートなど幅広い場面に対応でき、きれいめカジュアルとも組み合わせやすいスタイルです。",
+  "tags": [
+    "上品",
+    "大人",
+    "女性らしさ"
+  ],
+  "attributes": {
+    "gender": [
+      "ladies"
+    ],
+    "formality": "both",
+    "era": "modern",
+    "level": "beginner",
+    "vrchat": false
+  },
+  "related": {
+    "styles": [],
+    "terms": [
+      "chiffon",
+      "drape",
+      "x-line"
+    ],
+    "items": [
+      "blouse",
+      "flare-skirt",
+      "pumps"
+    ],
+    "techniques": [
+      "x-line-method",
+      "material-mixing"
+    ]
+  },
+  "sources": [
+    {
+      "title": "Femininity（Wikipedia英語版）",
+      "url": "https://en.wikipedia.org/wiki/Femininity",
+      "publisher": "Wikipedia",
+      "accessedAt": "2026-12-06"
+    },
+    {
+      "title": "New Look (fashion)（Wikipedia英語版）",
+      "url": "https://en.wikipedia.org/wiki/New_Look_(fashion)",
+      "publisher": "Wikipedia",
+      "accessedAt": "2026-12-06"
+    }
+  ],
+  "createdAt": "2026-12-06",
+  "updatedAt": "2026-12-06",
+  "verification": "source-linked",
+  "kind": "style",
+  "group": "girly",
+  "history": "女性らしさを強調した服装は時代ごとに形を変えてきました。現代の「フェミニン」は、20世紀半ばのウエストを絞ったドレスなどのエレガンスを、日常着向けに取り入れたものとして理解できます。",
+  "features": [
+    "とろみ・シフォンなどの柔らかい素材",
+    "ウエストマークによるメリハリ",
+    "淡いニュアンスカラー"
+  ],
+  "silhouettes": [
+    "Xライン",
+    "Aライン",
+    "フレアやドレープによる揺れ感"
+  ],
+  "colors": [
+    {
+      "name": "ベージュ",
+      "hex": "#e3d3c3"
+    },
+    {
+      "name": "ピンクベージュ",
+      "hex": "#e6c3b8"
+    },
+    {
+      "name": "アイボリー",
+      "hex": "#efe9dd"
+    },
+    {
+      "name": "ラベンダー",
+      "hex": "#c8b6e2"
+    },
+    {
+      "name": "ネイビー",
+      "hex": "#1f2a44"
+    }
+  ],
+  "tops": [
+    "ブラウス",
+    "とろみシャツ",
+    "ニットカーディガン"
+  ],
+  "bottoms": [
+    "フレアスカート",
+    "プリーツスカート",
+    "ワイドパンツ"
+  ],
+  "shoes": [
+    "パンプス",
+    "バレエシューズ",
+    "ショートブーツ"
+  ],
+  "accessories": [
+    "華奢なネックレス",
+    "パールピアス",
+    "スカーフ"
+  ],
+  "points": [
+    "ウエスト位置を高く見せるとスタイルアップする",
+    "揺れる素材を1点入れる",
+    "アクセサリーは小ぶりで上品なものに"
+  ],
+  "compatible": [
+    "girly",
+    "kireime-casual",
+    "classical",
+    "french-girly"
+  ],
+  "similar": [
+    "girly",
+    "classical"
+  ],
+  "confusing": [
+    {
+      "id": "girly",
+      "difference": "ガーリーは甘さ・可愛さを、フェミニンは上品さ・大人っぽさを重視します。"
+    }
+  ],
+  "vrchatTips": [
+    "スカートの揺れ（物理ボーン）は、揺れすぎると品が失われるため控えめに調整します"
+  ]
+}

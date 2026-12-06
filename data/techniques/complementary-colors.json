@@ -1,0 +1,119 @@
+{
+  "id": "complementary-colors",
+  "name": "補色の組み合わせ",
+  "reading": "ほしょくのくみあわせ",
+  "aliases": [
+    "補色配色",
+    "コンプリメンタリー"
+  ],
+  "summary": "色相環で向かい合う、正反対の色同士を組み合わせることで、互いを引き立て合うはっきりした配色にする方法です。",
+  "description": "赤と緑、青とオレンジ、黄と紫のように、色相環で反対側にある色を「補色」と呼びます。補色同士を並べると、互いの色がより鮮やかに見える効果があります。インパクトが強い反面、同じ面積・同じ鮮やかさで使うとぶつかり合ってしまうため、面積比や彩度の調整が欠かせません。",
+  "tags": [
+    "配色",
+    "インパクト",
+    "中級者"
+  ],
+  "attributes": {
+    "gender": [
+      "unisex"
+    ],
+    "formality": "casual",
+    "era": "modern",
+    "level": "intermediate",
+    "vrchat": true
+  },
+  "related": {
+    "styles": [
+      "street"
+    ],
+    "terms": [
+      "sashiiro"
+    ],
+    "items": [
+      "scarf"
+    ],
+    "techniques": [
+      "hue-basics",
+      "accent-color-usage",
+      "value-saturation"
+    ]
+  },
+  "sources": [
+    {
+      "title": "Complementary colors（Wikipedia英語版）",
+      "url": "https://en.wikipedia.org/wiki/Complementary_colors",
+      "publisher": "Wikipedia",
+      "accessedAt": "2026-12-06"
+    }
+  ],
+  "createdAt": "2026-12-06",
+  "updatedAt": "2026-12-06",
+  "verification": "source-linked",
+  "diagram": "color-wheel",
+  "kind": "technique",
+  "group": "color",
+  "whatIs": "色相環で反対側にある色を、面積や鮮やかさを調整しながら組み合わせる配色技法です。",
+  "howTo": [
+    "ベースの色を決める（例：ネイビー）",
+    "その補色（例：オレンジ）を小物などで少量だけ使う",
+    "面積比はおおよそ8:2〜9:1を目安にする",
+    "どちらか、または両方の彩度を下げると大人っぽくなる"
+  ],
+  "why": "目は一つの色を見続けると、その補色を感じやすくなる性質があり、補色が隣にあると色が強調されて見えます。この性質を利用して、視線を集めるポイントを作れます。",
+  "goodExamples": [
+    "ネイビーのコート＋オレンジのマフラー",
+    "くすんだグリーンのスカート＋ボルドーのバッグ"
+  ],
+  "badExamples": [
+    "真っ赤なトップス＋真緑のパンツを同じ面積で着る"
+  ],
+  "combinations": [
+    "ブルーのデニム＋ブラウン（くすんだオレンジ）のレザー",
+    "パープルのニット＋マスタードの小物"
+  ],
+  "vrchat": "瞳の色と、衣装の差し色を補色にすると、目元が印象的になります。",
+  "palettes": [
+    {
+      "label": "補色を小面積で",
+      "good": true,
+      "colors": [
+        {
+          "name": "ネイビー",
+          "hex": "#1f2a44"
+        },
+        {
+          "name": "ネイビー",
+          "hex": "#1f2a44"
+        },
+        {
+          "name": "ネイビー",
+          "hex": "#1f2a44"
+        },
+        {
+          "name": "ネイビー",
+          "hex": "#1f2a44"
+        },
+        {
+          "name": "オレンジ",
+          "hex": "#e0641b"
+        }
+      ],
+      "note": "面積比 8:2"
+    },
+    {
+      "label": "鮮やかな補色を同じ面積で",
+      "good": false,
+      "colors": [
+        {
+          "name": "レッド",
+          "hex": "#e02020"
+        },
+        {
+          "name": "グリーン",
+          "hex": "#20a040"
+        }
+      ],
+      "note": "色がぶつかって目がチカチカする"
+    }
+  ]
+}

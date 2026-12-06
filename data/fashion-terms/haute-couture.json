@@ -1,0 +1,58 @@
+{
+  "id": "haute-couture",
+  "name": "オートクチュール",
+  "reading": "おーとくちゅーる",
+  "aliases": [
+    "高級注文服"
+  ],
+  "summary": "パリで認定された高級注文服のことで、職人の手仕事で一着ずつ仕立てられます。",
+  "description": "フランス語で「高級な仕立て」を意味し、パリの業界団体が定める基準を満たしたメゾン（ブランド）だけが名乗れる、最高級の注文服です。顧客の体に合わせて一着ずつ手作業で仕立てられ、刺繍や羽根細工などの職人技が集まります。年に2回コレクションが発表されます。",
+  "tags": [
+    "ブランド",
+    "高級",
+    "パリ"
+  ],
+  "attributes": {
+    "gender": [
+      "unisex"
+    ],
+    "formality": "formal",
+    "era": "classic",
+    "level": "advanced",
+    "vrchat": false
+  },
+  "related": {
+    "styles": [
+      "high-fashion"
+    ],
+    "terms": [],
+    "items": [],
+    "techniques": []
+  },
+  "sources": [
+    {
+      "title": "Haute couture（Wikipedia英語版）",
+      "url": "https://en.wikipedia.org/wiki/Haute_couture",
+      "publisher": "Wikipedia",
+      "accessedAt": "2026-12-06"
+    }
+  ],
+  "createdAt": "2026-12-06",
+  "updatedAt": "2026-12-06",
+  "verification": "source-linked",
+  "kind": "term",
+  "group": "culture",
+  "usage": [
+    "オートクチュールのコレクションは服飾技術の最高峰とされる"
+  ],
+  "similarTerms": [
+    "pret-a-porter"
+  ],
+  "confusingTerms": [
+    {
+      "id": "pret-a-porter",
+      "difference": "プレタポルテは既製服（決まったサイズで量産される服）、オートクチュールは一点物の注文服です。"
+    }
+  ],
+  "vrchatUsage": "オートクチュールの装飾技法（刺繍、ビーズ、羽根）は、華やかなドレス系アバター衣装の参考になります。"
+}

@@ -1,0 +1,76 @@
+{
+  "id": "i-line-method",
+  "name": "Iラインの作り方",
+  "reading": "あいらいんのつくりかた",
+  "aliases": [],
+  "summary": "上下とも細身でまっすぐなアイテムを合わせて、縦長のIラインを作る方法です。",
+  "description": "ストレートパンツやタイトスカート、ロングコートなど、縦にまっすぐ伸びるアイテムを組み合わせます。同系色でまとめたり、ロング丈のアウターを羽織ったりすると縦のラインが強調され、すらりとした印象になります。",
+  "tags": [
+    "シルエット",
+    "Iライン",
+    "すっきり"
+  ],
+  "attributes": {
+    "gender": [
+      "unisex"
+    ],
+    "formality": "casual",
+    "era": "modern",
+    "level": "beginner",
+    "vrchat": true
+  },
+  "related": {
+    "styles": [
+      "mode",
+      "minimal"
+    ],
+    "terms": [
+      "i-line",
+      "tight"
+    ],
+    "items": [
+      "chester-coat",
+      "slacks",
+      "tight-skirt"
+    ],
+    "techniques": [
+      "vertical-line",
+      "one-tone-coordinate"
+    ]
+  },
+  "sources": [
+    {
+      "title": "Silhouette (clothing)（Wikipedia英語版）",
+      "url": "https://en.wikipedia.org/wiki/Silhouette_(clothing)",
+      "publisher": "Wikipedia",
+      "accessedAt": "2026-12-06"
+    }
+  ],
+  "createdAt": "2026-12-06",
+  "updatedAt": "2026-12-06",
+  "verification": "source-linked",
+  "diagram": "i-line",
+  "kind": "technique",
+  "group": "silhouette",
+  "whatIs": "上下とも横幅を抑え、縦に長いシルエットを作る技法です。",
+  "howTo": [
+    "上下とも細身〜ストレートなアイテムを選ぶ",
+    "同系色・ワントーンでまとめて色の切れ目を減らす",
+    "ロングコートやロングカーディガンを前開きで羽織り、縦の線を作る",
+    "靴とボトムスの色をそろえると脚が長く見える"
+  ],
+  "why": "横方向の区切りが少ないと、視線が上下に流れ、身長が高くすっきり見えます。",
+  "goodExamples": [
+    "ロングコート（前開き）＋ストレートパンツ",
+    "タートルネック＋ロングタイトスカート（同系色）"
+  ],
+  "badExamples": [
+    "上下で色をはっきり分け、腰の位置で区切る（縦の線が切れる）"
+  ],
+  "combinations": [
+    "黒のワントーン＋ロングコート",
+    "ネイビーのセットアップ"
+  ],
+  "vrchat": "頭身の高いアバターでは、Iラインの衣装がスタイルの良さを引き立てます。",
+  "palettes": []
+}

@@ -1,0 +1,138 @@
+{
+  "id": "lolita",
+  "name": "ロリータ",
+  "reading": "ろりーた",
+  "aliases": [
+    "ロリータファッション",
+    "ロリィタ"
+  ],
+  "summary": "ヴィクトリア朝やロココ時代の服装に影響を受けた、パニエで膨らませたスカートとフリル・レースが特徴の日本発のファッションです。",
+  "description": "膝丈前後のスカートをパニエで釣り鐘型に膨らませ、ブラウス、ヘッドドレス、ソックス、ストラップシューズなどを組み合わせる日本発祥のファッションです。名称に性的な意味はなく、「お人形のような」可憐さと上品さを追求する文化として確立しています。\n甘ロリ（パステル・お菓子モチーフ）、クラシカルロリータ（落ち着いた色・上品）、ゴシックロリータ（黒・退廃的）など多くの派生があります。",
+  "tags": [
+    "原宿",
+    "日本発",
+    "フリル",
+    "クラシック"
+  ],
+  "attributes": {
+    "gender": [
+      "ladies"
+    ],
+    "formality": "formal",
+    "era": "classic",
+    "level": "intermediate",
+    "vrchat": true
+  },
+  "related": {
+    "styles": [],
+    "terms": [
+      "frill",
+      "lace",
+      "ribbon",
+      "gather"
+    ],
+    "items": [
+      "jumper-skirt",
+      "mary-jane",
+      "blouse"
+    ],
+    "techniques": [
+      "theme-unity",
+      "decoration-density",
+      "worldview-costume"
+    ]
+  },
+  "sources": [
+    {
+      "title": "Lolita fashion（Wikipedia英語版）",
+      "url": "https://en.wikipedia.org/wiki/Lolita_fashion",
+      "publisher": "Wikipedia",
+      "accessedAt": "2026-12-06"
+    },
+    {
+      "title": "ロリータ・ファッション（Wikipedia日本語版）",
+      "url": "https://ja.wikipedia.org/wiki/%E3%83%AD%E3%83%AA%E3%83%BC%E3%82%BF%E3%83%BB%E3%83%95%E3%82%A1%E3%83%83%E3%82%B7%E3%83%A7%E3%83%B3",
+      "publisher": "Wikipedia",
+      "accessedAt": "2026-12-06"
+    }
+  ],
+  "createdAt": "2026-12-06",
+  "updatedAt": "2026-12-06",
+  "verification": "source-linked",
+  "kind": "style",
+  "group": "girly",
+  "history": "1970〜80年代の日本のブランドによる少女趣味の服をルーツに、1990年代後半から2000年代に原宿を中心に大きく発展しました。現在では海外にも愛好家が多く、日本のサブカルチャーを代表するファッションの一つです。",
+  "features": [
+    "パニエで膨らませたスカート",
+    "フリル・レース・リボンの多用",
+    "ヘッドドレスからソックスまで全身のトータルコーディネート"
+  ],
+  "silhouettes": [
+    "釣り鐘型（ベル型）のAライン",
+    "パフスリーブ＋ウエストを絞ったXライン"
+  ],
+  "colors": [
+    {
+      "name": "ピンク",
+      "hex": "#f4b6c2"
+    },
+    {
+      "name": "ホワイト",
+      "hex": "#fbf7f4"
+    },
+    {
+      "name": "ブラック",
+      "hex": "#1b1b1b"
+    },
+    {
+      "name": "ボルドー",
+      "hex": "#6b2235"
+    },
+    {
+      "name": "サックスブルー",
+      "hex": "#a9c6e8"
+    }
+  ],
+  "tops": [
+    "フリルブラウス",
+    "ボレロ"
+  ],
+  "bottoms": [
+    "ジャンパースカート",
+    "スカート（パニエ使用）"
+  ],
+  "shoes": [
+    "ストラップシューズ",
+    "厚底ワンストラップ"
+  ],
+  "accessories": [
+    "ヘッドドレス",
+    "ボンネット",
+    "オーバーニーソックス",
+    "パニエ"
+  ],
+  "points": [
+    "スカートの膨らみはパニエで作り、シルエットを崩さない",
+    "頭から足先まで世界観を統一する",
+    "柄（プリント）を主役にする場合はほかを無地でまとめる"
+  ],
+  "compatible": [
+    "gothic",
+    "classical",
+    "girly"
+  ],
+  "similar": [
+    "classical",
+    "girly"
+  ],
+  "confusing": [
+    {
+      "id": "gothic",
+      "difference": "ゴシックは黒を基調にした退廃的な美意識の総称で、スカートの膨らみは必須ではありません。ゴシックロリータは両者が融合したものです。"
+    }
+  ],
+  "vrchatTips": [
+    "パニエで膨らんだスカートは、脚とスカートの貫通を防ぐため形状を固定するか物理ボーンを丁寧に設定します",
+    "フリルの段数やレースの透過表現（アルファ）で完成度が大きく変わります"
+  ]
+}

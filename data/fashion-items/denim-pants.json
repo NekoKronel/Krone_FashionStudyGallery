@@ -1,0 +1,66 @@
+{
+  "id": "denim-pants",
+  "name": "デニムパンツ",
+  "reading": "でにむぱんつ",
+  "aliases": [
+    "ジーンズ",
+    "ジーパン"
+  ],
+  "summary": "デニム生地で作られたパンツで、カジュアルファッションの最も基本的なボトムスです。",
+  "description": "19世紀後半のアメリカで、鉱山労働者の作業着として丈夫なデニムに金属リベットで補強したパンツが作られたのが起源とされています。ストレート、スキニー、ワイド、フレアなどシルエットが多様で、色の濃さ（濃紺〜色落ち）によっても印象が変わります。",
+  "tags": [
+    "ボトムス",
+    "定番",
+    "初心者"
+  ],
+  "attributes": {
+    "gender": [
+      "unisex"
+    ],
+    "formality": "casual",
+    "era": "modern",
+    "level": "beginner",
+    "vrchat": true
+  },
+  "related": {
+    "styles": [
+      "casual",
+      "amekaji",
+      "simple-casual"
+    ],
+    "terms": [
+      "denim",
+      "stitch",
+      "belt-loop"
+    ],
+    "items": [],
+    "techniques": [
+      "material-mixing"
+    ]
+  },
+  "sources": [
+    {
+      "title": "Jeans（Wikipedia英語版）",
+      "url": "https://en.wikipedia.org/wiki/Jeans",
+      "publisher": "Wikipedia",
+      "accessedAt": "2026-12-06"
+    }
+  ],
+  "createdAt": "2026-12-06",
+  "updatedAt": "2026-12-06",
+  "verification": "source-linked",
+  "kind": "item",
+  "group": "bottoms",
+  "usage": [
+    "濃紺のストレートデニムできれいめに",
+    "ワイドデニムでストリートに"
+  ],
+  "similarTerms": [],
+  "confusingTerms": [
+    {
+      "id": "slacks",
+      "difference": "スラックスはきれいめのパンツ、デニムパンツは作業着由来のカジュアルなパンツです。"
+    }
+  ],
+  "vrchatUsage": "色落ちやアタリ（擦れ）のテクスチャでリアリティが出ます。"
+}

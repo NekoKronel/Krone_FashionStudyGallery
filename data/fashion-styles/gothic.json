@@ -1,0 +1,141 @@
+{
+  "id": "gothic",
+  "name": "ゴシック",
+  "reading": "ごしっく",
+  "aliases": [
+    "ゴス",
+    "ゴシックファッション"
+  ],
+  "summary": "黒を基調に、レース・ベルベット・十字架などで退廃的で耽美な世界観を表現するスタイルです。",
+  "description": "黒い服、レース、ベルベット、コルセット、シルバーアクセサリー、十字架やコウモリなどのモチーフを使い、暗く美しい（耽美的な）世界観を表現します。ゴシック・ロック音楽のシーンから生まれた「ゴス」文化が源流で、ヴィクトリア朝の喪服や中世の宗教的モチーフの影響も受けています。\n日本ではロリータと融合した「ゴシックロリータ（ゴスロリ）」が独自に発展しました。",
+  "tags": [
+    "黒",
+    "耽美",
+    "レース",
+    "ゴス"
+  ],
+  "attributes": {
+    "gender": [
+      "unisex"
+    ],
+    "formality": "both",
+    "era": "classic",
+    "level": "intermediate",
+    "vrchat": true
+  },
+  "related": {
+    "styles": [],
+    "terms": [
+      "lace",
+      "velvet",
+      "leather"
+    ],
+    "items": [
+      "choker",
+      "lace-up-boots"
+    ],
+    "techniques": [
+      "monotone-coordinate",
+      "texture-unity",
+      "worldview-costume"
+    ]
+  },
+  "sources": [
+    {
+      "title": "Goth subculture（Wikipedia英語版）",
+      "url": "https://en.wikipedia.org/wiki/Goth_subculture",
+      "publisher": "Wikipedia",
+      "accessedAt": "2026-12-06"
+    },
+    {
+      "title": "Gothic fashion（Wikipedia英語版）",
+      "url": "https://en.wikipedia.org/wiki/Gothic_fashion",
+      "publisher": "Wikipedia",
+      "accessedAt": "2026-12-06"
+    }
+  ],
+  "createdAt": "2026-12-06",
+  "updatedAt": "2026-12-06",
+  "verification": "source-linked",
+  "kind": "style",
+  "group": "subculture",
+  "history": "1980年前後のイギリスで、ポストパンクから派生したゴシック・ロックのファンの装いとして生まれました。その後、世界各地でサブカルチャーとして定着しています。",
+  "features": [
+    "黒を基調とした配色",
+    "レース・ベルベット・レザー",
+    "十字架・薔薇・コウモリなどのモチーフ"
+  ],
+  "silhouettes": [
+    "コルセットでウエストを絞ったXライン",
+    "ロング丈のIライン"
+  ],
+  "colors": [
+    {
+      "name": "ブラック",
+      "hex": "#111111"
+    },
+    {
+      "name": "ボルドー",
+      "hex": "#5a1426"
+    },
+    {
+      "name": "パープル",
+      "hex": "#4b2a5a"
+    },
+    {
+      "name": "シルバー",
+      "hex": "#c0c4c8"
+    },
+    {
+      "name": "ホワイト",
+      "hex": "#f7f7f5"
+    }
+  ],
+  "tops": [
+    "レースブラウス",
+    "コルセット",
+    "ベルベットジャケット"
+  ],
+  "bottoms": [
+    "ロングスカート",
+    "レザーパンツ"
+  ],
+  "shoes": [
+    "厚底ブーツ",
+    "レースアップブーツ"
+  ],
+  "accessories": [
+    "チョーカー",
+    "十字架のアクセサリー",
+    "レースの手袋"
+  ],
+  "points": [
+    "黒の中で素材（レース・ベルベット・レザー）を変えて奥行きを出す",
+    "差し色は深い赤や紫",
+    "シルバーアクセサリーで引き締める"
+  ],
+  "compatible": [
+    "punk",
+    "lolita",
+    "dark-fantasy",
+    "monotone"
+  ],
+  "similar": [
+    "punk",
+    "dark-fantasy"
+  ],
+  "confusing": [
+    {
+      "id": "punk",
+      "difference": "パンクは反抗的・攻撃的な雰囲気（鋲・破れ・チェック柄）、ゴシックは耽美的・退廃的な雰囲気（レース・ベルベット・十字架）が中心です。"
+    },
+    {
+      "id": "dark-fantasy",
+      "difference": "ダークファンタジーは創作の世界観に基づく衣装で、甲冑やローブなども含みます。ゴシックは現実のサブカルチャーのファッションです。"
+    }
+  ],
+  "vrchatTips": [
+    "黒の衣装はワールドの照明で真っ黒につぶれやすいので、素材ごとに光沢と明るさを調整します",
+    "レースは透過テクスチャで表現すると繊細さが出ます"
+  ]
+}

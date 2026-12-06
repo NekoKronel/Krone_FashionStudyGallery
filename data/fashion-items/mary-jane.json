@@ -1,0 +1,67 @@
+{
+  "id": "mary-jane",
+  "name": "ストラップシューズ",
+  "reading": "すとらっぷしゅーず",
+  "aliases": [
+    "メリージェーン",
+    "ワンストラップ"
+  ],
+  "summary": "甲にストラップ（ベルト）が付いた、丸いつま先の靴です。",
+  "description": "甲を横切るストラップで留める靴で、英語では「メリージェーン」と呼ばれます。丸いつま先が可愛らしく、ガーリー、ロリータ、クラシカルなスタイルの定番です。",
+  "tags": [
+    "靴",
+    "可愛い",
+    "ロリータ"
+  ],
+  "attributes": {
+    "gender": [
+      "ladies"
+    ],
+    "formality": "both",
+    "era": "classic",
+    "level": "beginner",
+    "vrchat": true
+  },
+  "related": {
+    "styles": [
+      "girly",
+      "lolita",
+      "french-girly",
+      "classical"
+    ],
+    "terms": [
+      "ribbon"
+    ],
+    "items": [],
+    "techniques": [
+      "shoes-matching"
+    ]
+  },
+  "sources": [
+    {
+      "title": "Mary Jane (shoe)（Wikipedia英語版）",
+      "url": "https://en.wikipedia.org/wiki/Mary_Jane_(shoe)",
+      "publisher": "Wikipedia",
+      "accessedAt": "2026-12-06"
+    }
+  ],
+  "createdAt": "2026-12-06",
+  "updatedAt": "2026-12-06",
+  "verification": "source-linked",
+  "kind": "item",
+  "group": "shoes",
+  "usage": [
+    "白ソックス＋ストラップシューズでガーリーに",
+    "厚底のストラップシューズでロリータに"
+  ],
+  "similarTerms": [
+    "pumps"
+  ],
+  "confusingTerms": [
+    {
+      "id": "pumps",
+      "difference": "パンプスは留め具のない浅い靴、ストラップシューズは甲にストラップがあります。"
+    }
+  ],
+  "vrchatUsage": "足元を可愛らしくまとめたい衣装に向いています。"
+}

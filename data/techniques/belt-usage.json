@@ -1,0 +1,76 @@
+{
+  "id": "belt-usage",
+  "name": "ベルトの活用",
+  "reading": "べるとのかつよう",
+  "aliases": [
+    "ウエストマーク"
+  ],
+  "summary": "ベルトでウエスト位置を見せたり、靴と色をそろえたりして、コーデを引き締める方法です。",
+  "description": "ベルトはボトムスを固定するだけでなく、ウエストの位置を示してシルエットを整える役割があります。ワンピースやロングシャツの上からベルトを巻くとXラインが作れ、脚が長く見えます。革靴の場合は、靴とベルトの色や素材をそろえるのが基本です。",
+  "tags": [
+    "小物",
+    "ベルト",
+    "ウエスト"
+  ],
+  "attributes": {
+    "gender": [
+      "unisex"
+    ],
+    "formality": "casual",
+    "era": "modern",
+    "level": "beginner",
+    "vrchat": true
+  },
+  "related": {
+    "styles": [
+      "feminine",
+      "adventurer"
+    ],
+    "terms": [
+      "x-line",
+      "belt-loop"
+    ],
+    "items": [
+      "belt",
+      "shirt-dress"
+    ],
+    "techniques": [
+      "x-line-method",
+      "shoes-matching"
+    ]
+  },
+  "sources": [
+    {
+      "title": "Belt (clothing)（Wikipedia英語版）",
+      "url": "https://en.wikipedia.org/wiki/Belt_(clothing)",
+      "publisher": "Wikipedia",
+      "accessedAt": "2026-12-06"
+    }
+  ],
+  "createdAt": "2026-12-06",
+  "updatedAt": "2026-12-06",
+  "verification": "source-linked",
+  "kind": "technique",
+  "group": "accessory",
+  "whatIs": "ベルトでウエストの位置と全体の統一感を作る技法です。",
+  "howTo": [
+    "ウエストマークしたい位置にベルトを巻く（高めにすると脚長に）",
+    "革靴とベルトの色（黒／茶）をそろえる",
+    "太いベルトはカジュアル、細いベルトはきれいめな印象",
+    "トップスをインしてベルトを見せると、きちんと感が出る"
+  ],
+  "why": "ウエストの位置がはっきりすると、上半身と下半身の比率が明確になり、脚が長く見えます。靴とベルトの色がそろうと、全身に一体感が生まれます。",
+  "goodExamples": [
+    "シャツワンピース＋細ベルト",
+    "黒の革靴＋黒のベルト"
+  ],
+  "badExamples": [
+    "黒の革靴に茶色のベルト（きれいめなコーデの場合）"
+  ],
+  "combinations": [
+    "ワンピース＋ベルト（Xライン）",
+    "ベルトを重ねてファンタジー衣装に"
+  ],
+  "vrchat": "ベルトは体の形に沿わせる必要があるため、ウエスト周りの素体の形状に合わせて調整します。",
+  "palettes": []
+}

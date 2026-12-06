@@ -1,0 +1,132 @@
+{
+  "id": "menslike",
+  "name": "メンズライク",
+  "reading": "めんずらいく",
+  "aliases": [
+    "メンズライクコーデ"
+  ],
+  "summary": "メンズ服のアイテムやサイズ感を女性が取り入れる、かっこよくこなれた印象のスタイルです。",
+  "description": "ジャケット、シャツ、スラックス、ワークパンツ、ローファーなど、もともと男性向けとされてきたアイテムやシルエットを取り入れたコーディネートです。\nボーイッシュより大人っぽく、マニッシュより気軽な印象で、オーバーサイズの着方と組み合わせて使われることが多い言葉です。",
+  "tags": [
+    "かっこいい",
+    "オーバーサイズ",
+    "女性"
+  ],
+  "attributes": {
+    "gender": [
+      "ladies"
+    ],
+    "formality": "casual",
+    "era": "modern",
+    "level": "beginner",
+    "vrchat": false
+  },
+  "related": {
+    "styles": [],
+    "terms": [
+      "oversize",
+      "nukekan"
+    ],
+    "items": [
+      "shirt",
+      "slacks",
+      "loafers"
+    ],
+    "techniques": [
+      "oversize-styling",
+      "hazushi-technique"
+    ]
+  },
+  "sources": [
+    {
+      "title": "Androgyny（Wikipedia英語版）",
+      "url": "https://en.wikipedia.org/wiki/Androgyny",
+      "publisher": "Wikipedia",
+      "accessedAt": "2026-12-06"
+    },
+    {
+      "title": "Unisex（Wikipedia英語版）",
+      "url": "https://en.wikipedia.org/wiki/Unisex",
+      "publisher": "Wikipedia",
+      "accessedAt": "2026-12-06"
+    }
+  ],
+  "createdAt": "2026-12-06",
+  "updatedAt": "2026-12-06",
+  "verification": "source-linked",
+  "kind": "style",
+  "group": "gender",
+  "history": "女性の服装に男性服の要素を取り入れる流れは20世紀を通じて広まりました。日本では2010年代にオーバーサイズの流行とともに「メンズライク」という表現が定着しました。",
+  "features": [
+    "メンズアイテムの採用",
+    "ゆったりしたサイズ感",
+    "落ち着いた色"
+  ],
+  "silhouettes": [
+    "オーバーサイズのIライン",
+    "ゆったりしたトップス＋ストレートパンツ"
+  ],
+  "colors": [
+    {
+      "name": "ネイビー",
+      "hex": "#1f2a44"
+    },
+    {
+      "name": "ブラウン",
+      "hex": "#6b4a32"
+    },
+    {
+      "name": "グレー",
+      "hex": "#9a9a9a"
+    },
+    {
+      "name": "ホワイト",
+      "hex": "#f7f7f5"
+    },
+    {
+      "name": "カーキ",
+      "hex": "#6b6b47"
+    }
+  ],
+  "tops": [
+    "オーバーサイズシャツ",
+    "ジャケット",
+    "スウェット"
+  ],
+  "bottoms": [
+    "スラックス",
+    "ワークパンツ",
+    "デニムパンツ"
+  ],
+  "shoes": [
+    "ローファー",
+    "レースアップシューズ",
+    "スニーカー"
+  ],
+  "accessories": [
+    "腕時計",
+    "レザーベルト"
+  ],
+  "points": [
+    "首・手首・足首のどこかで肌を見せて女性らしさを残す",
+    "髪型やメイクで柔らかさを足す"
+  ],
+  "compatible": [
+    "mannish",
+    "boyish",
+    "genderless"
+  ],
+  "similar": [
+    "mannish",
+    "boyish"
+  ],
+  "confusing": [
+    {
+      "id": "mannish",
+      "difference": "マニッシュは紳士服のテーラード要素をより正統に取り入れた大人っぽいスタイル、メンズライクはメンズ服のサイズ感やアイテムを気軽に借りる着こなしです。"
+    }
+  ],
+  "vrchatTips": [
+    "女性型アバターにメンズ衣装を着せる改変の考え方として参考になります"
+  ]
+}

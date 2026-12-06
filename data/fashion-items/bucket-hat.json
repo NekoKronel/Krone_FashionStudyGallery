@@ -1,0 +1,61 @@
+{
+  "id": "bucket-hat",
+  "name": "バケットハット",
+  "reading": "ばけっとはっと",
+  "aliases": [
+    "バケハ"
+  ],
+  "summary": "バケツをひっくり返したような形の、全周に下向きのつばがある帽子です。",
+  "description": "柔らかい素材で作られ、全周に下向きのつばがある帽子です。もとは漁師やアウトドアで使われていましたが、ストリートファッションで定番化しました。",
+  "tags": [
+    "帽子",
+    "ストリート"
+  ],
+  "attributes": {
+    "gender": [
+      "unisex"
+    ],
+    "formality": "casual",
+    "era": "modern",
+    "level": "beginner",
+    "vrchat": true
+  },
+  "related": {
+    "styles": [
+      "street",
+      "korean-street"
+    ],
+    "terms": [],
+    "items": [],
+    "techniques": [
+      "hat-selection"
+    ]
+  },
+  "sources": [
+    {
+      "title": "Bucket hat（Wikipedia英語版）",
+      "url": "https://en.wikipedia.org/wiki/Bucket_hat",
+      "publisher": "Wikipedia",
+      "accessedAt": "2026-12-06"
+    }
+  ],
+  "createdAt": "2026-12-06",
+  "updatedAt": "2026-12-06",
+  "verification": "source-linked",
+  "kind": "item",
+  "group": "hat",
+  "usage": [
+    "バケットハットでストリートに",
+    "ナイロン素材でアウトドア風に"
+  ],
+  "similarTerms": [
+    "cap"
+  ],
+  "confusingTerms": [
+    {
+      "id": "cap",
+      "difference": "キャップは前だけにつばがあり、バケットハットは全周につばがあります。"
+    }
+  ],
+  "vrchatUsage": "つばで顔に影ができるため、撮影時のライティングに注意します。"
+}

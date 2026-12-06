@@ -1,0 +1,70 @@
+{
+  "id": "stitch",
+  "name": "ステッチ",
+  "reading": "すてっち",
+  "aliases": [
+    "縫い目"
+  ],
+  "summary": "縫い目のことで、装飾として見せるように目立たせたものも指します。",
+  "description": "生地を縫い合わせる縫い目のことです。デニムの黄色やオレンジの糸のように、あえて目立つ色で縫う「飾りステッチ」はデザインの一部になります。ステッチの色や太さで服の印象が変わります。",
+  "tags": [
+    "装飾",
+    "デニム",
+    "ディテール"
+  ],
+  "attributes": {
+    "gender": [
+      "unisex"
+    ],
+    "formality": "casual",
+    "era": "modern",
+    "level": "beginner",
+    "vrchat": true
+  },
+  "related": {
+    "styles": [
+      "amekaji"
+    ],
+    "terms": [],
+    "items": [
+      "denim-pants",
+      "denim-jacket"
+    ],
+    "techniques": [
+      "texture-color-matching"
+    ]
+  },
+  "sources": [
+    {
+      "title": "Stitch (textile arts)（Wikipedia英語版）",
+      "url": "https://en.wikipedia.org/wiki/Stitch_(textile_arts)",
+      "publisher": "Wikipedia",
+      "accessedAt": "2026-12-06"
+    },
+    {
+      "title": "Topstitch（Wikipedia英語版）",
+      "url": "https://en.wikipedia.org/wiki/Topstitch",
+      "publisher": "Wikipedia",
+      "accessedAt": "2026-12-06"
+    }
+  ],
+  "createdAt": "2026-12-06",
+  "updatedAt": "2026-12-06",
+  "verification": "source-linked",
+  "kind": "term",
+  "group": "detail",
+  "usage": [
+    "デニムのオレンジステッチ",
+    "白いステッチでカジュアルなアクセントに"
+  ],
+  "similarTerms": [
+    "embroidery"
+  ],
+  "confusingTerms": [
+    {
+      "id": "embroidery",
+      "difference": "刺繍は糸で模様や絵を描く装飾、ステッチは縫い目そのものを指します。"
+    }
+  ],
+  "vrchatUsage": "ステッチをテクスチャに描き込むだけで、衣装の「作り込み感」が大きく上がります。"
+}

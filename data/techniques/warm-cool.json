@@ -1,0 +1,112 @@
+{
+  "id": "warm-cool",
+  "name": "暖色と寒色の印象",
+  "reading": "だんしょくとかんしょくのいんしょう",
+  "aliases": [
+    "ウォームカラー・クールカラー"
+  ],
+  "summary": "赤・オレンジ・黄などの暖色は温かく近くに、青などの寒色は涼しく遠くに感じられるという色の印象の違いです。",
+  "description": "暖色は温かさ・活発さ・親しみやすさを、寒色は涼しさ・落ち着き・知的さを感じさせます。また、暖色は膨張して近くに見え、寒色は収縮して遠くに見える傾向があります。緑や紫は中間の色として扱われます。季節感や、見せたい印象に合わせて使い分けます。",
+  "tags": [
+    "配色",
+    "季節感",
+    "印象"
+  ],
+  "attributes": {
+    "gender": [
+      "unisex"
+    ],
+    "formality": "casual",
+    "era": "modern",
+    "level": "beginner",
+    "vrchat": true
+  },
+  "related": {
+    "styles": [
+      "retro"
+    ],
+    "terms": [],
+    "items": [],
+    "techniques": [
+      "seasonality",
+      "hue-basics"
+    ]
+  },
+  "sources": [
+    {
+      "title": "Color temperature（Wikipedia英語版）",
+      "url": "https://en.wikipedia.org/wiki/Color_temperature",
+      "publisher": "Wikipedia",
+      "accessedAt": "2026-12-06"
+    },
+    {
+      "title": "Color psychology（Wikipedia英語版）",
+      "url": "https://en.wikipedia.org/wiki/Color_psychology",
+      "publisher": "Wikipedia",
+      "accessedAt": "2026-12-06"
+    }
+  ],
+  "createdAt": "2026-12-06",
+  "updatedAt": "2026-12-06",
+  "verification": "source-linked",
+  "kind": "technique",
+  "group": "color",
+  "whatIs": "色が持つ心理的な温度感を利用して、コーディネートの印象や季節感を調整する技法です。",
+  "howTo": [
+    "見せたい印象（活発／落ち着き）を決める",
+    "印象に合う系統の色をベースにする",
+    "季節に合わせる（冬は暖色で温かみ、夏は寒色で涼しげ）",
+    "暖色と寒色を組み合わせる場合は、どちらかを少量にする"
+  ],
+  "why": "色の心理的効果は、炎や水、空などの身近な自然物との結びつきから生まれたと考えられています。こうした連想は多くの人に共通するため、狙った印象を伝えやすいのです。",
+  "goodExamples": [
+    "夏に白×ライトブルーで涼しげに",
+    "秋冬にキャメル×ボルドーで温かみを"
+  ],
+  "badExamples": [
+    "真夏に厚手の暖色を全身に使う（暑苦しく見える）"
+  ],
+  "combinations": [
+    "暖色のワントーン",
+    "寒色ベース＋暖色の差し色"
+  ],
+  "vrchat": "キャラクターの性格（元気・クール）を衣装の色の温度感で表現できます。",
+  "palettes": [
+    {
+      "label": "暖色系",
+      "good": true,
+      "colors": [
+        {
+          "name": "キャメル",
+          "hex": "#b58a5a"
+        },
+        {
+          "name": "ボルドー",
+          "hex": "#6b2235"
+        },
+        {
+          "name": "マスタード",
+          "hex": "#c9a14a"
+        }
+      ]
+    },
+    {
+      "label": "寒色系",
+      "good": true,
+      "colors": [
+        {
+          "name": "ライトブルー",
+          "hex": "#a9c6e8"
+        },
+        {
+          "name": "ネイビー",
+          "hex": "#1f2a44"
+        },
+        {
+          "name": "グレー",
+          "hex": "#9a9a9a"
+        }
+      ]
+    }
+  ]
+}

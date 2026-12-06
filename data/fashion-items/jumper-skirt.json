@@ -1,0 +1,64 @@
+{
+  "id": "jumper-skirt",
+  "name": "ジャンパースカート",
+  "reading": "じゃんぱーすかーと",
+  "aliases": [
+    "ジャンスカ",
+    "エプロンドレス"
+  ],
+  "summary": "袖のないワンピースで、ブラウスやTシャツの上に重ねて着ます。",
+  "description": "袖がなく、上にトップスを合わせて着るワンピースです。英語ではピナフォアドレスとも呼ばれます。ロリータでは「JSK」と略され、ブラウスと合わせる基本アイテムです。制服や森ガール、クラシカルなスタイルにも使われます。",
+  "tags": [
+    "ワンピース",
+    "ロリータ",
+    "重ね着"
+  ],
+  "attributes": {
+    "gender": [
+      "ladies"
+    ],
+    "formality": "casual",
+    "era": "classic",
+    "level": "beginner",
+    "vrchat": true
+  },
+  "related": {
+    "styles": [
+      "lolita",
+      "ryosangata",
+      "mori-girl"
+    ],
+    "terms": [
+      "layered"
+    ],
+    "items": [],
+    "techniques": [
+      "inner-showing"
+    ]
+  },
+  "sources": [
+    {
+      "title": "Pinafore（Wikipedia英語版）",
+      "url": "https://en.wikipedia.org/wiki/Pinafore",
+      "publisher": "Wikipedia",
+      "accessedAt": "2026-12-06"
+    }
+  ],
+  "createdAt": "2026-12-06",
+  "updatedAt": "2026-12-06",
+  "verification": "source-linked",
+  "kind": "item",
+  "group": "onepiece",
+  "usage": [
+    "ブラウスにジャンパースカートでクラシカルに",
+    "Tシャツに合わせてカジュアルに"
+  ],
+  "similarTerms": [],
+  "confusingTerms": [
+    {
+      "id": "shirt-dress",
+      "difference": "シャツワンピースは一枚で完結、ジャンパースカートはトップスを中に着る前提です。"
+    }
+  ],
+  "vrchatUsage": "インナーのブラウスと組み合わせて使えるため、パーツの組み替えがしやすいです。"
+}

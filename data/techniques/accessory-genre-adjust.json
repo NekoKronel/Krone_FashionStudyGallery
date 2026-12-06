@@ -1,0 +1,75 @@
+{
+  "id": "accessory-genre-adjust",
+  "name": "小物によるジャンルの調整",
+  "reading": "こものによるじゃんるのちょうせい",
+  "aliases": [
+    "小物でテイスト調整"
+  ],
+  "summary": "服は同じでも、帽子・靴・バッグ・アクセサリーを変えることで、コーデのジャンルを変える方法です。",
+  "description": "白シャツ＋デニムのようなシンプルな服装でも、ベレー帽とバレエシューズを合わせればフレンチに、キャップとスニーカーならストリートに、シルバーアクセサリーとブーツならモードやパンクに寄せられます。小物はジャンルを示す「記号」の役割を持っています。",
+  "tags": [
+    "小物",
+    "ジャンル",
+    "中級者"
+  ],
+  "attributes": {
+    "gender": [
+      "unisex"
+    ],
+    "formality": "casual",
+    "era": "modern",
+    "level": "intermediate",
+    "vrchat": true
+  },
+  "related": {
+    "styles": [
+      "french-casual",
+      "street",
+      "jirai-kei",
+      "punk"
+    ],
+    "terms": [],
+    "items": [
+      "cap",
+      "beret",
+      "choker"
+    ],
+    "techniques": [
+      "hat-selection",
+      "genre-mixing"
+    ]
+  },
+  "sources": [
+    {
+      "title": "Fashion accessory（Wikipedia英語版）",
+      "url": "https://en.wikipedia.org/wiki/Fashion_accessory",
+      "publisher": "Wikipedia",
+      "accessedAt": "2026-12-06"
+    }
+  ],
+  "createdAt": "2026-12-06",
+  "updatedAt": "2026-12-06",
+  "verification": "source-linked",
+  "kind": "technique",
+  "group": "accessory",
+  "whatIs": "小物の選び方によって、同じ服でも異なるジャンルに見せる技法です。",
+  "howTo": [
+    "ベースの服をシンプルにする",
+    "寄せたいジャンルの代表的な小物を調べる（ジャンル図鑑の「小物・アクセサリー」欄を参照）",
+    "小物を2〜3点そろえて、ジャンルの雰囲気を作る"
+  ],
+  "why": "小物は特定のジャンルと強く結びついた記号として認識されるため、少ない点数でもジャンルの印象を変えられます。",
+  "goodExamples": [
+    "白シャツ＋デニム＋ベレー帽＋かごバッグ＝フレンチ",
+    "白シャツ＋デニム＋キャップ＋スニーカー＝ストリート"
+  ],
+  "badExamples": [
+    "異なるジャンルの小物を多数混ぜて、どのジャンルか分からない（意図した外しでない場合）"
+  ],
+  "combinations": [
+    "チョーカー＋厚底で地雷系寄りに",
+    "ゴーグル＋レザーベルトでスチームパンク寄りに"
+  ],
+  "vrchat": "同じベース衣装でも、小物を付け替えることで多くのバリエーションが作れます。",
+  "palettes": []
+}

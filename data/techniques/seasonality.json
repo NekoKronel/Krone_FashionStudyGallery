@@ -1,0 +1,77 @@
+{
+  "id": "seasonality",
+  "name": "季節感の演出",
+  "reading": "きせつかんのえんしゅつ",
+  "aliases": [
+    "季節のコーデ"
+  ],
+  "summary": "色・素材・アイテムで季節を感じさせ、その時期らしいコーデを作る方法です。",
+  "description": "季節感は、色（春はパステル、夏は白や寒色、秋はアースカラー、冬は濃色）、素材（夏はリネン、冬はウールやファー）、アイテム（夏はサンダル、冬はマフラー）で表現できます。季節の変わり目は、少し先の季節の色や素材を取り入れると、こなれた印象になります。",
+  "tags": [
+    "考え方",
+    "季節",
+    "初心者"
+  ],
+  "attributes": {
+    "gender": [
+      "unisex"
+    ],
+    "formality": "casual",
+    "era": "modern",
+    "level": "beginner",
+    "vrchat": true
+  },
+  "related": {
+    "styles": [
+      "wafuu",
+      "mori-girl"
+    ],
+    "terms": [
+      "linen",
+      "wool",
+      "fur"
+    ],
+    "items": [
+      "scarf",
+      "beanie"
+    ],
+    "techniques": [
+      "warm-cool",
+      "texture-unity"
+    ]
+  },
+  "sources": [
+    {
+      "title": "Season（Wikipedia英語版）",
+      "url": "https://en.wikipedia.org/wiki/Season",
+      "publisher": "Wikipedia",
+      "accessedAt": "2026-12-06"
+    }
+  ],
+  "createdAt": "2026-12-06",
+  "updatedAt": "2026-12-06",
+  "verification": "source-linked",
+  "kind": "technique",
+  "group": "concept",
+  "whatIs": "色・素材・アイテムを季節に合わせて選ぶ考え方です。",
+  "howTo": [
+    "季節の代表的な色と素材を知る",
+    "ベースの服に、季節の色や素材の小物を加える",
+    "季節の変わり目は、次の季節の色を先取りする",
+    "気温と見た目の両方を考える（見た目だけ重くしない）"
+  ],
+  "why": "季節と服装が一致していると、周囲の環境と調和し、自然で心地よい印象を与えます。逆に、季節外れの素材は違和感を生みます。",
+  "goodExamples": [
+    "秋：ブラウンのニット＋キャメルのコート",
+    "夏：白のリネンシャツ＋ライトブルーのパンツ"
+  ],
+  "badExamples": [
+    "真夏に厚手のウールのニットとブーツ"
+  ],
+  "combinations": [
+    "春：パステル＋薄手のカーディガン",
+    "冬：ウールのコート＋マフラー"
+  ],
+  "vrchat": "季節イベント（夏祭り、ハロウィン、クリスマスなど）のワールドに合わせた衣装は、VRChatでも人気です。",
+  "palettes": []
+}

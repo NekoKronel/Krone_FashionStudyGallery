@@ -1,0 +1,73 @@
+{
+  "id": "bag-balance",
+  "name": "バッグの配置とバランス",
+  "reading": "ばっぐのはいちとばらんす",
+  "aliases": [
+    "バッグの持ち方"
+  ],
+  "summary": "バッグの大きさ・持ち方・位置を体格やコーデに合わせて選び、全体のバランスを整える方法です。",
+  "description": "バッグは体の横や前に大きな面積を占めるため、全身のバランスに影響します。小さなバッグは軽やかでおしゃれな印象、大きなバッグはカジュアルで実用的な印象になります。持つ位置（手に持つ、肩に掛ける、斜め掛け）によって、重心や視線の位置も変わります。",
+  "tags": [
+    "小物",
+    "バッグ"
+  ],
+  "attributes": {
+    "gender": [
+      "unisex"
+    ],
+    "formality": "casual",
+    "era": "modern",
+    "level": "beginner",
+    "vrchat": true
+  },
+  "related": {
+    "styles": [
+      "casual",
+      "y2k"
+    ],
+    "terms": [],
+    "items": [
+      "tote-bag",
+      "shoulder-bag",
+      "backpack"
+    ],
+    "techniques": [
+      "center-of-gravity",
+      "accessory-placement"
+    ]
+  },
+  "sources": [
+    {
+      "title": "Handbag（Wikipedia英語版）",
+      "url": "https://en.wikipedia.org/wiki/Handbag",
+      "publisher": "Wikipedia",
+      "accessedAt": "2026-12-06"
+    }
+  ],
+  "createdAt": "2026-12-06",
+  "updatedAt": "2026-12-06",
+  "verification": "source-linked",
+  "kind": "technique",
+  "group": "accessory",
+  "whatIs": "バッグの大きさや位置によって全身のバランスを調整する技法です。",
+  "howTo": [
+    "コーデのテイストに合うバッグの種類を選ぶ",
+    "体格に対して大きすぎないか確認する",
+    "斜め掛けのストラップは体を横切る線になるため、長さを調整する",
+    "バッグの色は靴やベルトと合わせると統一感が出る"
+  ],
+  "why": "バッグの位置が高いと重心が上がって軽やかに、低いと落ち着いた印象になります。全身の中で目立つ大きさの小物なので、テイストや色も影響します。",
+  "goodExamples": [
+    "きれいめなコーデに小さめのレザーバッグ",
+    "ストリートに斜め掛けのショルダーバッグ"
+  ],
+  "badExamples": [
+    "小柄な人が非常に大きなバッグを持ち、バッグが主役になってしまう"
+  ],
+  "combinations": [
+    "トートバッグ＋スニーカー（カジュアル）",
+    "ミニバッグ＋パンプス（きれいめ）"
+  ],
+  "vrchat": "バッグを持たせると、写真撮影時のポーズに自然さが出ます。",
+  "palettes": []
+}

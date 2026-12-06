@@ -1,0 +1,129 @@
+{
+  "id": "mannish",
+  "name": "マニッシュ",
+  "reading": "まにっしゅ",
+  "aliases": [
+    "マニッシュスタイル"
+  ],
+  "summary": "スーツやジャケットなどの紳士服の要素を、女性が正統的に着こなすクールで知的なスタイルです。",
+  "description": "「男性的な」という意味で、テーラードジャケット、パンツスーツ、ネクタイ、ベスト、ハット、革靴など、紳士服の要素を取り入れます。凛とした知的な印象が特徴です。\nメンズライクよりもフォーマル・クラシック寄りで、仕立ての良さや正統なスタイリングを重視します。",
+  "tags": [
+    "クール",
+    "スーツ",
+    "知的"
+  ],
+  "attributes": {
+    "gender": [
+      "ladies"
+    ],
+    "formality": "both",
+    "era": "classic",
+    "level": "intermediate",
+    "vrchat": false
+  },
+  "related": {
+    "styles": [],
+    "terms": [
+      "setup"
+    ],
+    "items": [
+      "tailored-jacket",
+      "vest",
+      "slacks"
+    ],
+    "techniques": [
+      "casual-formal-balance"
+    ]
+  },
+  "sources": [
+    {
+      "title": "Pantsuit（Wikipedia英語版）",
+      "url": "https://en.wikipedia.org/wiki/Pantsuit",
+      "publisher": "Wikipedia",
+      "accessedAt": "2026-12-06"
+    },
+    {
+      "title": "Androgyny（Wikipedia英語版）",
+      "url": "https://en.wikipedia.org/wiki/Androgyny",
+      "publisher": "Wikipedia",
+      "accessedAt": "2026-12-06"
+    }
+  ],
+  "createdAt": "2026-12-06",
+  "updatedAt": "2026-12-06",
+  "verification": "source-linked",
+  "kind": "style",
+  "group": "gender",
+  "history": "20世紀前半から女性がパンツスタイルを取り入れる動きがあり、1960年代以降には女性向けのパンツスーツがハイファッションでも提案され、定着しました。",
+  "features": [
+    "テーラードジャケット・パンツスーツ",
+    "ネクタイ・ベスト・ハット",
+    "モノトーンや落ち着いた色"
+  ],
+  "silhouettes": [
+    "Iライン",
+    "肩が整ったジャケット＋ストレートパンツ"
+  ],
+  "colors": [
+    {
+      "name": "チャコール",
+      "hex": "#3a3a3a"
+    },
+    {
+      "name": "ネイビー",
+      "hex": "#1f2a44"
+    },
+    {
+      "name": "ブラック",
+      "hex": "#111111"
+    },
+    {
+      "name": "ホワイト",
+      "hex": "#f7f7f5"
+    },
+    {
+      "name": "キャメル",
+      "hex": "#b58a5a"
+    }
+  ],
+  "tops": [
+    "テーラードジャケット",
+    "ベスト",
+    "ドレスシャツ"
+  ],
+  "bottoms": [
+    "スラックス",
+    "センタープレスパンツ"
+  ],
+  "shoes": [
+    "ローファー",
+    "オックスフォードシューズ"
+  ],
+  "accessories": [
+    "中折れハット",
+    "ネクタイ",
+    "腕時計"
+  ],
+  "points": [
+    "サイズはジャスト〜やや大きめで構築的に",
+    "アクセサリーは最小限",
+    "髪をまとめると知的な印象が強まる"
+  ],
+  "compatible": [
+    "trad",
+    "menslike",
+    "mode"
+  ],
+  "similar": [
+    "menslike"
+  ],
+  "confusing": [
+    {
+      "id": "menslike",
+      "difference": "メンズライクは気軽なメンズ服の取り入れ、マニッシュは紳士服を正統に取り入れたクラシックなスタイルです。"
+    }
+  ],
+  "vrchatTips": [
+    "執事・探偵などのキャラクター衣装を考える際の参考になります"
+  ]
+}

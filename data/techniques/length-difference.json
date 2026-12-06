@@ -1,0 +1,76 @@
+{
+  "id": "length-difference",
+  "name": "丈の違いを利用する方法",
+  "reading": "たけのちがいをりようするほうほう",
+  "aliases": [
+    "丈の重ね"
+  ],
+  "summary": "長さの違う服を重ねて、段差によるリズムと奥行きを作る方法です。",
+  "description": "ロングシャツの上に短いニットを重ねる、ワンピースの下にパンツを重ねるなど、丈の違いを見せることで、重ね着に立体感とリズムが生まれます。段差を作る位置によって、重心も変わります。",
+  "tags": [
+    "レイヤード",
+    "丈",
+    "中級者"
+  ],
+  "attributes": {
+    "gender": [
+      "unisex"
+    ],
+    "formality": "casual",
+    "era": "modern",
+    "level": "intermediate",
+    "vrchat": true
+  },
+  "related": {
+    "styles": [
+      "mode-street",
+      "mori-girl",
+      "grunge"
+    ],
+    "terms": [
+      "cropped",
+      "layered"
+    ],
+    "items": [
+      "shirt"
+    ],
+    "techniques": [
+      "center-of-gravity",
+      "inner-showing"
+    ]
+  },
+  "sources": [
+    {
+      "title": "Layered clothing（Wikipedia英語版）",
+      "url": "https://en.wikipedia.org/wiki/Layered_clothing",
+      "publisher": "Wikipedia",
+      "accessedAt": "2026-12-06"
+    }
+  ],
+  "createdAt": "2026-12-06",
+  "updatedAt": "2026-12-06",
+  "verification": "source-linked",
+  "kind": "technique",
+  "group": "layered",
+  "whatIs": "丈の長さの違いを意図的に見せて、重ね着にリズムを作る技法です。",
+  "howTo": [
+    "重ねるアイテムの丈を確認し、段差が出る組み合わせを選ぶ",
+    "段差は2〜3段までにすると整理されて見える",
+    "長い丈のものほど内側、短い丈のものほど外側にするのが基本（逆にするとモードな印象に）",
+    "段差の位置で重心を調整する"
+  ],
+  "why": "段差があると、視線が段から段へと移動し、全体に動きと奥行きが感じられます。",
+  "goodExamples": [
+    "ロングシャツ＋ショート丈のニット",
+    "ワンピース＋ワイドパンツ"
+  ],
+  "badExamples": [
+    "丈が微妙に違うだけで、段差なのかサイズが合っていないのか分からない"
+  ],
+  "combinations": [
+    "ロングTシャツ＋半袖Tシャツ（袖の段差）",
+    "ロングコート＋ジャケット＋シャツ"
+  ],
+  "vrchat": "段差のある衣装は、裾ごとに物理ボーンを分けると、自然な揺れが表現できます。",
+  "palettes": []
+}

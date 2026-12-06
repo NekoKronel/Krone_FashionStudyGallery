@@ -1,0 +1,64 @@
+{
+  "id": "shoulder-bag",
+  "name": "ショルダーバッグ",
+  "reading": "しょるだーばっぐ",
+  "aliases": [
+    "ポシェット",
+    "サコッシュ"
+  ],
+  "summary": "長いストラップで肩から掛けたり、斜め掛けにしたりするバッグです。",
+  "description": "両手が空くので便利なバッグで、小さなポシェットやサコッシュから、大きめのものまでさまざまです。斜め掛けにするとストラップが体を横切るラインになり、コーディネートのアクセントにもなります。",
+  "tags": [
+    "バッグ",
+    "斜め掛け"
+  ],
+  "attributes": {
+    "gender": [
+      "unisex"
+    ],
+    "formality": "casual",
+    "era": "modern",
+    "level": "beginner",
+    "vrchat": true
+  },
+  "related": {
+    "styles": [
+      "y2k",
+      "korean-street",
+      "street"
+    ],
+    "terms": [],
+    "items": [],
+    "techniques": [
+      "bag-balance",
+      "accessory-placement"
+    ]
+  },
+  "sources": [
+    {
+      "title": "Shoulder bag（Wikipedia英語版）",
+      "url": "https://en.wikipedia.org/wiki/Shoulder_bag",
+      "publisher": "Wikipedia",
+      "accessedAt": "2026-12-06"
+    }
+  ],
+  "createdAt": "2026-12-06",
+  "updatedAt": "2026-12-06",
+  "verification": "source-linked",
+  "kind": "item",
+  "group": "bag",
+  "usage": [
+    "小さめのショルダーバッグをアクセントに",
+    "斜め掛けでカジュアルに"
+  ],
+  "similarTerms": [
+    "tote-bag"
+  ],
+  "confusingTerms": [
+    {
+      "id": "backpack",
+      "difference": "リュックは両肩で背負うもの、ショルダーバッグは片方の肩や斜めに掛けるものです。"
+    }
+  ],
+  "vrchatUsage": "斜め掛けのストラップは体を貫通しやすいので、胸や腰の形に沿わせて調整します。"
+}

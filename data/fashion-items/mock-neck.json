@@ -1,0 +1,67 @@
+{
+  "id": "mock-neck",
+  "name": "モックネック・タートルネック",
+  "reading": "もっくねっく・たーとるねっく",
+  "aliases": [
+    "ハイネック",
+    "タートルネック"
+  ],
+  "summary": "首に沿って立ち上がった襟（ハイネック）のトップスで、インナーとしても重宝します。",
+  "description": "首を覆う高い襟のトップスで、折り返すほど高いものをタートルネック、低めのものをモックネックと呼びます。ジャケットやコートのインナーとして使うと、首元が引き締まり、きれいめにもモードにも合います。",
+  "tags": [
+    "インナー",
+    "首元",
+    "きれいめ"
+  ],
+  "attributes": {
+    "gender": [
+      "unisex"
+    ],
+    "formality": "both",
+    "era": "modern",
+    "level": "beginner",
+    "vrchat": true
+  },
+  "related": {
+    "styles": [
+      "mode",
+      "techwear",
+      "minimal"
+    ],
+    "terms": [
+      "knit"
+    ],
+    "items": [],
+    "techniques": [
+      "inner-showing",
+      "collar-sleeve-hem"
+    ]
+  },
+  "sources": [
+    {
+      "title": "Polo neck（Wikipedia英語版）",
+      "url": "https://en.wikipedia.org/wiki/Polo_neck",
+      "publisher": "Wikipedia",
+      "accessedAt": "2026-12-06"
+    }
+  ],
+  "createdAt": "2026-12-06",
+  "updatedAt": "2026-12-06",
+  "verification": "source-linked",
+  "kind": "item",
+  "group": "inner",
+  "usage": [
+    "ジャケットのインナーにタートルネック",
+    "黒のハイネックでモードに"
+  ],
+  "similarTerms": [
+    "sweater"
+  ],
+  "confusingTerms": [
+    {
+      "id": "sweater",
+      "difference": "セーターは編み物のトップス全般、タートルネックは襟の形を表します。"
+    }
+  ],
+  "vrchatUsage": "首まわりを覆うため、素体の首の継ぎ目を隠すのにも役立ちます。"
+}

@@ -1,0 +1,128 @@
+{
+  "id": "jirai-kei",
+  "name": "地雷系",
+  "reading": "じらいけい",
+  "aliases": [
+    "地雷系ファッション",
+    "地雷ちゃん"
+  ],
+  "summary": "黒とピンクを基調に、フリルやリボン、ハートモチーフを組み合わせた、甘さと暗さが同居するスタイルです。",
+  "description": "黒やピンクのブラウス、フリル、リボン、ハートや十字架のモチーフ、厚底シューズ、涙袋を強調したメイクなどが特徴の、日本のSNSから広まったスタイルです。量産型と並べて語られることが多く、より暗く病みかわいい（ダークな可愛さ）雰囲気を持ちます。\n名前は俗語に由来しますが、ファッションとしては衣服とメイクの特徴を指す呼び名として定着しています。",
+  "tags": [
+    "SNS",
+    "黒ピンク",
+    "病みかわいい",
+    "厚底"
+  ],
+  "attributes": {
+    "gender": [
+      "ladies"
+    ],
+    "formality": "casual",
+    "era": "modern",
+    "level": "intermediate",
+    "vrchat": true
+  },
+  "related": {
+    "styles": [],
+    "terms": [
+      "frill",
+      "ribbon"
+    ],
+    "items": [
+      "blouse",
+      "choker",
+      "platform-shoes"
+    ],
+    "techniques": [
+      "theme-unity",
+      "accessory-genre-adjust"
+    ]
+  },
+  "sources": [
+    {
+      "title": "Jirai kei（Wikipedia英語版）",
+      "url": "https://en.wikipedia.org/wiki/Jirai_kei",
+      "publisher": "Wikipedia",
+      "accessedAt": "2026-12-06"
+    },
+    {
+      "title": "Lolita fashion（Wikipedia英語版）",
+      "url": "https://en.wikipedia.org/wiki/Lolita_fashion",
+      "publisher": "Wikipedia",
+      "accessedAt": "2026-12-06"
+    }
+  ],
+  "createdAt": "2026-12-06",
+  "updatedAt": "2026-12-06",
+  "verification": "source-linked",
+  "kind": "style",
+  "group": "subculture",
+  "history": "2010年代後半〜2020年代初めに、日本の若者のSNSや特定の街の文化から広まりました。",
+  "features": [
+    "黒×ピンクの配色",
+    "フリル・リボン・ハートモチーフ",
+    "厚底シューズと強調されたメイク"
+  ],
+  "silhouettes": [
+    "ブラウス＋ミニスカートのAライン",
+    "ウエストを絞ったXライン"
+  ],
+  "colors": [
+    {
+      "name": "ブラック",
+      "hex": "#1b1b1b"
+    },
+    {
+      "name": "ピンク",
+      "hex": "#f39ac0"
+    },
+    {
+      "name": "ホワイト",
+      "hex": "#fbf7f4"
+    },
+    {
+      "name": "ボルドー",
+      "hex": "#6b2235"
+    }
+  ],
+  "tops": [
+    "フリルブラウス",
+    "リボン付きブラウス"
+  ],
+  "bottoms": [
+    "フリルミニスカート",
+    "ショートパンツ"
+  ],
+  "shoes": [
+    "厚底ストラップシューズ",
+    "厚底ブーツ"
+  ],
+  "accessories": [
+    "ハートモチーフのバッグ",
+    "チョーカー",
+    "リボンヘアアクセ"
+  ],
+  "points": [
+    "黒とピンクの比率を決める（黒多め＝ダーク、ピンク多め＝甘め）",
+    "小物にハートや十字のモチーフを入れる",
+    "メイクと髪型まで含めて完成するスタイル"
+  ],
+  "compatible": [
+    "ryosangata",
+    "gothic",
+    "lolita"
+  ],
+  "similar": [
+    "ryosangata"
+  ],
+  "confusing": [
+    {
+      "id": "ryosangata",
+      "difference": "量産型はピンクや白などの明るい甘めの配色が中心、地雷系は黒を多く使ったダークな甘さが中心です。"
+    }
+  ],
+  "vrchatTips": [
+    "黒とピンクのコントラストは写真映えしやすく、アバター改変でも人気のスタイルです"
+  ]
+}

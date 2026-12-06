@@ -1,0 +1,66 @@
+{
+  "id": "harness",
+  "name": "ハーネス",
+  "reading": "はーねす",
+  "aliases": [
+    "ハーネスベルト"
+  ],
+  "summary": "肩や胸、腰に掛けるベルト状のアクセサリーで、機能的・個性的な印象を出せます。",
+  "description": "もとは道具の装着や安全のためのベルトですが、ファッションでは服の上から胸や腰に装着するアクセサリーとして使われます。テックウェア、サイバーパンク、パンクなどで、立体感と機能的な雰囲気を加えます。",
+  "tags": [
+    "アクセサリー",
+    "テックウェア",
+    "上級者"
+  ],
+  "attributes": {
+    "gender": [
+      "unisex"
+    ],
+    "formality": "casual",
+    "era": "modern",
+    "level": "advanced",
+    "vrchat": true
+  },
+  "related": {
+    "styles": [
+      "techwear",
+      "cyberpunk",
+      "punk"
+    ],
+    "terms": [
+      "leather"
+    ],
+    "items": [],
+    "techniques": [
+      "accessory-placement",
+      "decoration-density"
+    ]
+  },
+  "sources": [
+    {
+      "title": "Harness（Wikipedia英語版）",
+      "url": "https://en.wikipedia.org/wiki/Harness",
+      "publisher": "Wikipedia",
+      "accessedAt": "2026-12-06"
+    }
+  ],
+  "createdAt": "2026-12-06",
+  "updatedAt": "2026-12-06",
+  "verification": "source-linked",
+  "kind": "item",
+  "group": "accessory",
+  "usage": [
+    "シャツの上にレザーハーネスでモードに",
+    "テックウェアにナイロンハーネス"
+  ],
+  "similarTerms": [
+    "belt"
+  ],
+  "confusingTerms": [
+    {
+      "id": "belt",
+      "difference": "ベルトは腰に巻くもの、ハーネスは肩や胸など複数の部位に掛けるものです。"
+    }
+  ],
+  "vrchatUsage": "体に沿うベルトは貫通しやすいので、素体の形状に合わせてわずかに浮かせて配置します。"
+}

@@ -1,0 +1,110 @@
+{
+  "id": "classic-elegance-mix-2026aw",
+  "name": "クラシック回帰と異素材ミックス",
+  "reading": "くらしっくかいきといそざいみっくす",
+  "aliases": [
+    "クラシック・エレガンス"
+  ],
+  "summary": "2026年秋冬は、テーラードやチェック柄などのクラシックなアイテムに、レース・ファー・レザーなど別のテイストを組み合わせる着こなしが注目されています。",
+  "description": "日本のファッションメディアでは、2026年秋冬のキーワードとして「クラシック」と「エレガンス」が挙げられ、テーラードジャケットやチェック柄などのトラッドなアイテムに、レース、ファー、レザーなど異なるテイストの素材を掛け合わせる「ミックス感」が紹介されています。\n海外の報道でも、価格の上昇を背景に、長く着られる上質な「受け継ぐ服（エアルーム）」が意識されていると伝えられています。",
+  "tags": [
+    "クラシック",
+    "2026年秋冬",
+    "テーラード",
+    "異素材"
+  ],
+  "attributes": {
+    "gender": [
+      "unisex"
+    ],
+    "formality": "both",
+    "era": "classic",
+    "level": "intermediate",
+    "vrchat": true
+  },
+  "related": {
+    "styles": [
+      "trad",
+      "classical",
+      "dress-casual",
+      "mannish"
+    ],
+    "terms": [
+      "tweed",
+      "lace",
+      "fur",
+      "leather"
+    ],
+    "items": [
+      "tailored-jacket"
+    ],
+    "techniques": [
+      "material-mixing",
+      "genre-mixing",
+      "hazushi-technique"
+    ]
+  },
+  "sources": [
+    {
+      "title": "2026年秋冬トレンドキーワード（WWDJAPAN）",
+      "url": "https://www.wwdjapan.com/articles/2379810",
+      "publisher": "WWDJAPAN",
+      "accessedAt": "2026-12-06"
+    },
+    {
+      "title": "26AW ウィメンズトレンド（FASHIONSNAP）",
+      "url": "https://www.fashionsnap.com/article/26aw-womens-trend/",
+      "publisher": "FASHIONSNAP",
+      "accessedAt": "2026-12-06"
+    },
+    {
+      "title": "Fashion week trends fall/winter 2026",
+      "url": "https://www.whowhatwear.com/fashion/runway/fashion-week-trends-fall-winter-2026",
+      "publisher": "Who What Wear",
+      "accessedAt": "2026-12-06"
+    }
+  ],
+  "createdAt": "2026-12-06",
+  "updatedAt": "2026-12-06",
+  "verification": "source-linked",
+  "kind": "trend",
+  "trendType": "coordinate",
+  "targetMonth": "2026-12",
+  "fetchedAt": "2026-12-06",
+  "status": "current",
+  "confidence": "medium",
+  "archived": false,
+  "reasons": [
+    "国内外のファッションメディアがシーズンの主要な傾向として取り上げているため",
+    "実用性や長く着られる服への関心が高まっていると分析されているため"
+  ],
+  "features": [
+    "テーラードジャケット・チェック柄などのクラシックなアイテム",
+    "レース・ファー・レザーなど異素材との組み合わせ",
+    "ペプラム（ウエストから裾が広がるデザイン）などの上品なシルエット"
+  ],
+  "examples": [
+    "チェックのテーラードジャケット＋レースのブラウス",
+    "ウールのスラックス＋フェイクファーのストール",
+    "アバター衣装では、ツイード調のジャケットにレースの襟を組み合わせる"
+  ],
+  "colors": [
+    {
+      "name": "キャメル",
+      "hex": "#b58a5a"
+    },
+    {
+      "name": "チャコール",
+      "hex": "#3a3a3a"
+    },
+    {
+      "name": "ボルドー",
+      "hex": "#6b2235"
+    },
+    {
+      "name": "アイボリー",
+      "hex": "#efe9dd"
+    }
+  ],
+  "generatedBy": "human"
+}

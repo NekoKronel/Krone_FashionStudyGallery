@@ -1,0 +1,65 @@
+{
+  "id": "denim",
+  "name": "デニム",
+  "reading": "でにむ",
+  "aliases": [
+    "ジーンズ生地"
+  ],
+  "summary": "インディゴで染めた糸を使って綾織りにした、丈夫な厚手の綿の生地です。",
+  "description": "縦糸をインディゴで染め、横糸を白のまま綾織りにした綿の生地です。表は青、裏は白っぽく見えるのが特徴で、着るほどに色が落ちて独特の風合い（色落ち・アタリ）が生まれます。ジーンズやジャケットに使われます。",
+  "tags": [
+    "素材",
+    "ジーンズ",
+    "アメカジ"
+  ],
+  "attributes": {
+    "gender": [
+      "unisex"
+    ],
+    "formality": "casual",
+    "era": "modern",
+    "level": "beginner",
+    "vrchat": false
+  },
+  "related": {
+    "styles": [
+      "amekaji",
+      "casual"
+    ],
+    "terms": [],
+    "items": [
+      "denim-pants",
+      "denim-jacket"
+    ],
+    "techniques": [
+      "material-mixing"
+    ]
+  },
+  "sources": [
+    {
+      "title": "Denim（Wikipedia英語版）",
+      "url": "https://en.wikipedia.org/wiki/Denim",
+      "publisher": "Wikipedia",
+      "accessedAt": "2026-12-06"
+    }
+  ],
+  "createdAt": "2026-12-06",
+  "updatedAt": "2026-12-06",
+  "verification": "source-linked",
+  "kind": "term",
+  "group": "material",
+  "usage": [
+    "デニムパンツはどんなトップスにも合わせやすい",
+    "デニムオンデニム（上下デニム）は色の濃さを変える"
+  ],
+  "similarTerms": [
+    "cotton"
+  ],
+  "confusingTerms": [
+    {
+      "id": "cotton",
+      "difference": "デニムはコットン（綿）で作られた生地の一種です。"
+    }
+  ],
+  "vrchatUsage": "デニムの色落ちや綾織りの斜めの線をテクスチャで描くとリアルになります。"
+}

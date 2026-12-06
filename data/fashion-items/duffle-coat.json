@@ -1,0 +1,64 @@
+{
+  "id": "duffle-coat",
+  "name": "ダッフルコート",
+  "reading": "だっふるこーと",
+  "aliases": [
+    "ダッフル"
+  ],
+  "summary": "トグル（浮き型の留め具）とフードが特徴の、厚手のウールのコートです。",
+  "description": "厚手のウール生地（もとはベルギーの町の名に由来する生地）で作られ、木や角のトグルと紐の留め具、大きなフードが特徴です。イギリス海軍で使われたことで知られ、学生風やトラッドなスタイルの定番です。",
+  "tags": [
+    "アウター",
+    "冬",
+    "トラッド"
+  ],
+  "attributes": {
+    "gender": [
+      "unisex"
+    ],
+    "formality": "casual",
+    "era": "classic",
+    "level": "beginner",
+    "vrchat": true
+  },
+  "related": {
+    "styles": [
+      "trad",
+      "preppy"
+    ],
+    "terms": [
+      "wool"
+    ],
+    "items": [],
+    "techniques": [
+      "seasonality"
+    ]
+  },
+  "sources": [
+    {
+      "title": "Duffle coat（Wikipedia英語版）",
+      "url": "https://en.wikipedia.org/wiki/Duffle_coat",
+      "publisher": "Wikipedia",
+      "accessedAt": "2026-12-06"
+    }
+  ],
+  "createdAt": "2026-12-06",
+  "updatedAt": "2026-12-06",
+  "verification": "source-linked",
+  "kind": "item",
+  "group": "outer",
+  "usage": [
+    "ダッフルコートで学生らしいトラッドに",
+    "チェックのマフラーと合わせる"
+  ],
+  "similarTerms": [
+    "chester-coat"
+  ],
+  "confusingTerms": [
+    {
+      "id": "chester-coat",
+      "difference": "チェスターはテーラード襟のきれいめなコート、ダッフルはトグルとフードの付いたカジュアルなコートです。"
+    }
+  ],
+  "vrchatUsage": "トグルを別パーツにすると立体感が出ます。"
+}

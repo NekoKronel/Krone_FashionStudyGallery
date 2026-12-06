@@ -1,0 +1,140 @@
+{
+  "id": "street",
+  "name": "ストリート",
+  "reading": "すとりーと",
+  "aliases": [
+    "ストリートファッション",
+    "ストリートカジュアル"
+  ],
+  "summary": "若者の街の文化（音楽・スケート・ダンスなど）から生まれた、オーバーサイズやロゴ使いが特徴のスタイルです。",
+  "description": "ファッションデザイナーではなく、街の若者やサブカルチャーから自然発生したファッションの総称です。ヒップホップ、スケートボード、サーフィン、パンクなどの文化と結びつき、ゆったりしたシルエット、グラフィックやロゴ、スニーカーが代表的な要素です。\n近年はハイブランドとの協業も一般化し、ストリートとモードの境界は曖昧になっています。",
+  "tags": [
+    "初心者",
+    "オーバーサイズ",
+    "スニーカー",
+    "若者文化"
+  ],
+  "attributes": {
+    "gender": [
+      "unisex"
+    ],
+    "formality": "casual",
+    "era": "modern",
+    "level": "beginner",
+    "vrchat": true
+  },
+  "related": {
+    "styles": [],
+    "terms": [
+      "oversize",
+      "layered"
+    ],
+    "items": [
+      "hoodie",
+      "sneakers",
+      "cap",
+      "cargo-pants"
+    ],
+    "techniques": [
+      "oversize-styling",
+      "volume-balance"
+    ]
+  },
+  "sources": [
+    {
+      "title": "Streetwear（Wikipedia英語版）",
+      "url": "https://en.wikipedia.org/wiki/Streetwear",
+      "publisher": "Wikipedia",
+      "accessedAt": "2026-12-06"
+    },
+    {
+      "title": "ストリートファッション（Wikipedia日本語版）",
+      "url": "https://ja.wikipedia.org/wiki/%E3%82%B9%E3%83%88%E3%83%AA%E3%83%BC%E3%83%88%E3%83%95%E3%82%A1%E3%83%83%E3%82%B7%E3%83%A7%E3%83%B3",
+      "publisher": "Wikipedia",
+      "accessedAt": "2026-12-06"
+    }
+  ],
+  "createdAt": "2026-12-06",
+  "updatedAt": "2026-12-06",
+  "verification": "source-linked",
+  "kind": "style",
+  "group": "street",
+  "history": "1970〜80年代のアメリカ西海岸のサーフ・スケート文化や、ニューヨークのヒップホップ文化から広がりました。日本でも1990年代に原宿を中心に独自のストリートブランドが生まれ、世界的な影響力を持つようになりました。",
+  "features": [
+    "オーバーサイズのトップス",
+    "ロゴやグラフィックのプリント",
+    "スニーカーやキャップなどスポーティな小物"
+  ],
+  "silhouettes": [
+    "トップスにボリュームを持たせたAライン・Oライン",
+    "上下ともゆったりしたビッグシルエット"
+  ],
+  "colors": [
+    {
+      "name": "ブラック",
+      "hex": "#1b1b1b"
+    },
+    {
+      "name": "ホワイト",
+      "hex": "#f7f7f5"
+    },
+    {
+      "name": "グレー",
+      "hex": "#9a9a9a"
+    },
+    {
+      "name": "レッド",
+      "hex": "#c0392b"
+    },
+    {
+      "name": "カーキ",
+      "hex": "#6b6b47"
+    }
+  ],
+  "tops": [
+    "ビッグTシャツ",
+    "パーカー",
+    "スウェット",
+    "コーチジャケット"
+  ],
+  "bottoms": [
+    "ワイドパンツ",
+    "カーゴパンツ",
+    "バギーデニム"
+  ],
+  "shoes": [
+    "ハイテクスニーカー",
+    "バスケットボールシューズ"
+  ],
+  "accessories": [
+    "キャップ",
+    "ビーニー",
+    "ショルダーバッグ",
+    "チェーンアクセサリー"
+  ],
+  "points": [
+    "上下どちらかを細めにするとだらしなく見えにくい",
+    "ロゴやグラフィックは1点に絞ると主役が明確になる",
+    "スニーカーをコーデの主役にするのも定番"
+  ],
+  "compatible": [
+    "sports-mix",
+    "skater",
+    "mode-street",
+    "casual"
+  ],
+  "similar": [
+    "skater",
+    "korean-street"
+  ],
+  "confusing": [
+    {
+      "id": "skater",
+      "difference": "スケーターはスケートボード文化に特化した派生で、より動きやすく、スケートブランドやバンズ系スニーカーが中心です。"
+    }
+  ],
+  "vrchatTips": [
+    "オーバーサイズの服はボーンのウェイト調整が難しく、腕を上げたときの破綻に注意します",
+    "パーカーのフードや紐など揺れものを入れると動きが出ます"
+  ]
+}

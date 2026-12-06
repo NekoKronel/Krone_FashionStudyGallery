@@ -1,0 +1,71 @@
+{
+  "id": "main-item",
+  "name": "主役となるアイテムの決め方",
+  "reading": "しゅやくとなるあいてむのきめかた",
+  "aliases": [
+    "主役アイテム"
+  ],
+  "summary": "コーデの中で一番見せたいアイテムを1つ決め、ほかのアイテムをそれを引き立てる役割にする考え方です。",
+  "description": "柄物のスカート、色の鮮やかなコート、デザイン性の高いスニーカーなど、目立つアイテムを複数組み合わせると、互いに主張し合ってまとまりがなくなります。主役を1つに決め、ほかはベーシックなアイテムで脇役として支えると、主役が引き立ち、全体がまとまります。",
+  "tags": [
+    "考え方",
+    "初心者",
+    "基礎"
+  ],
+  "attributes": {
+    "gender": [
+      "unisex"
+    ],
+    "formality": "casual",
+    "era": "modern",
+    "level": "beginner",
+    "vrchat": true
+  },
+  "related": {
+    "styles": [
+      "subculture",
+      "high-fashion"
+    ],
+    "terms": [],
+    "items": [],
+    "techniques": [
+      "theme-unity",
+      "decoration-density",
+      "color-count-balance"
+    ]
+  },
+  "sources": [
+    {
+      "title": "Composition (visual arts)（Wikipedia英語版）",
+      "url": "https://en.wikipedia.org/wiki/Composition_(visual_arts)",
+      "publisher": "Wikipedia",
+      "accessedAt": "2026-12-06"
+    }
+  ],
+  "createdAt": "2026-12-06",
+  "updatedAt": "2026-12-06",
+  "verification": "source-linked",
+  "kind": "technique",
+  "group": "concept",
+  "whatIs": "コーデの主役を1点に絞り、ほかをシンプルにする考え方です。",
+  "howTo": [
+    "今日一番見せたいアイテムを1つ選ぶ",
+    "主役の色を1色拾って、ほかのアイテムに使う（または無彩色で支える）",
+    "ほかのアイテムは無地・ベーシックなものにする",
+    "小物も主役と競合しないように控えめにする"
+  ],
+  "why": "人の目は一番目立つものに最初に向かいます。主役が1つなら、視線がまずそこに集まり、そこから全体へと自然に流れます。",
+  "goodExamples": [
+    "柄スカートが主役：トップスは無地、色は柄の中の1色",
+    "デザインスニーカーが主役：服はシンプルなモノトーン"
+  ],
+  "badExamples": [
+    "柄シャツ＋柄パンツ＋派手なスニーカー（主役が3つ）"
+  ],
+  "combinations": [
+    "主役のコート＋ベーシックなインナー",
+    "主役のアクセサリー＋シンプルなワンピース"
+  ],
+  "vrchat": "アバター改変でも、衣装・髪・アクセサリーのどれを主役にするかを決めると、全体がまとまります。",
+  "palettes": []
+}

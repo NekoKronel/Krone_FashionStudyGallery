@@ -1,0 +1,66 @@
+{
+  "id": "wool",
+  "name": "ウール",
+  "reading": "うーる",
+  "aliases": [
+    "羊毛"
+  ],
+  "summary": "羊の毛から作られる天然繊維で、暖かく、シワになりにくい冬の代表的な素材です。",
+  "description": "保温性が高く、適度な弾力があってシワになりにくいのが特徴です。ニット、コート、スーツなど秋冬の服に幅広く使われます。メリノやカシミヤ（ヤギの毛）など、原料によって肌触りや価格が異なります。",
+  "tags": [
+    "素材",
+    "冬",
+    "天然繊維"
+  ],
+  "attributes": {
+    "gender": [
+      "unisex"
+    ],
+    "formality": "both",
+    "era": "modern",
+    "level": "beginner",
+    "vrchat": false
+  },
+  "related": {
+    "styles": [
+      "trad",
+      "medieval-european"
+    ],
+    "terms": [],
+    "items": [
+      "sweater",
+      "chester-coat"
+    ],
+    "techniques": [
+      "seasonality"
+    ]
+  },
+  "sources": [
+    {
+      "title": "Wool（Wikipedia英語版）",
+      "url": "https://en.wikipedia.org/wiki/Wool",
+      "publisher": "Wikipedia",
+      "accessedAt": "2026-12-06"
+    }
+  ],
+  "createdAt": "2026-12-06",
+  "updatedAt": "2026-12-06",
+  "verification": "source-linked",
+  "kind": "term",
+  "group": "material",
+  "usage": [
+    "ウールのコートで冬らしく",
+    "ウールのスラックスはシワになりにくく上品"
+  ],
+  "similarTerms": [
+    "tweed",
+    "knit"
+  ],
+  "confusingTerms": [
+    {
+      "id": "knit",
+      "difference": "ニットは「編んだ」生地の作り方を指し、ウールは素材（繊維）の名前です。ウールのニットもコットンのニットもあります。"
+    }
+  ],
+  "vrchatUsage": "ウールの起毛感はわずかに柔らかいシェーディングや毛羽のテクスチャで表現します。"
+}

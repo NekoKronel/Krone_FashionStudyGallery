@@ -1,0 +1,137 @@
+{
+  "id": "amekaji",
+  "name": "アメカジ",
+  "reading": "あめかじ",
+  "aliases": [
+    "アメリカンカジュアル"
+  ],
+  "summary": "デニム・ネルシャツ・ワークブーツなど、アメリカの日常着や作業着をルーツにしたカジュアルスタイルです。",
+  "description": "「アメリカン・カジュアル」の略で、ジーンズ、スウェット、ミリタリージャケット、ワークウェアなど、アメリカで生まれた実用的な服を中心に構成します。丈夫な素材と、着込むほど味が出る経年変化を楽しむ文化があります。\nヴィンテージ志向の強いもの、ミリタリー寄り、アウトドア寄りなど細かな派生があり、日本では独自に発展した「ジャパニーズ・アメカジ」も海外から評価されています。",
+  "tags": [
+    "アメリカ",
+    "デニム",
+    "ワーク",
+    "古着"
+  ],
+  "attributes": {
+    "gender": [
+      "unisex"
+    ],
+    "formality": "casual",
+    "era": "modern",
+    "level": "beginner",
+    "vrchat": false
+  },
+  "related": {
+    "styles": [],
+    "terms": [
+      "denim",
+      "stitch"
+    ],
+    "items": [
+      "denim-pants",
+      "denim-jacket",
+      "lace-up-boots",
+      "cap"
+    ],
+    "techniques": [
+      "material-mixing",
+      "texture-unity"
+    ]
+  },
+  "sources": [
+    {
+      "title": "Ametora（Wikipedia英語版）",
+      "url": "https://en.wikipedia.org/wiki/Ametora",
+      "publisher": "Wikipedia",
+      "accessedAt": "2026-12-06"
+    },
+    {
+      "title": "アメリカンカジュアル（Wikipedia日本語版）",
+      "url": "https://ja.wikipedia.org/wiki/%E3%82%A2%E3%83%A1%E3%83%AA%E3%82%AB%E3%83%B3%E3%82%AB%E3%82%B8%E3%83%A5%E3%82%A2%E3%83%AB",
+      "publisher": "Wikipedia",
+      "accessedAt": "2026-12-06"
+    }
+  ],
+  "createdAt": "2026-12-06",
+  "updatedAt": "2026-12-06",
+  "verification": "source-linked",
+  "kind": "style",
+  "group": "casual",
+  "history": "1960年代に日本でアイビーやアメリカ文化への憧れから広まり、1980〜90年代にはヴィンテージジーンズブームとともに大きく流行しました。日本の古着文化やデニムメーカーの発展と深く結びついています。",
+  "features": [
+    "デニム・ネル・キャンバスなど丈夫な素材",
+    "ワーク・ミリタリー・アウトドア由来のディテール",
+    "経年変化（色落ち・アタリ）を楽しむ"
+  ],
+  "silhouettes": [
+    "トップスにゆとり、ボトムスはストレート",
+    "重ね着によるボリュームのあるシルエット"
+  ],
+  "colors": [
+    {
+      "name": "インディゴ",
+      "hex": "#3b4d7a"
+    },
+    {
+      "name": "カーキ",
+      "hex": "#6b6b47"
+    },
+    {
+      "name": "ブラウン",
+      "hex": "#6b4a32"
+    },
+    {
+      "name": "レッド",
+      "hex": "#a8322d"
+    },
+    {
+      "name": "オフホワイト",
+      "hex": "#f1ece1"
+    }
+  ],
+  "tops": [
+    "ネルシャツ",
+    "スウェット",
+    "ヘンリーネックT",
+    "デニムジャケット"
+  ],
+  "bottoms": [
+    "ストレートジーンズ",
+    "チノパン",
+    "ペインターパンツ"
+  ],
+  "shoes": [
+    "ワークブーツ",
+    "キャンバススニーカー"
+  ],
+  "accessories": [
+    "キャップ",
+    "レザーベルト",
+    "バンダナ"
+  ],
+  "points": [
+    "インディゴとブラウンを軸にすると統一感が出る",
+    "ブーツやベルトなど革小物の質感をそろえる",
+    "チェック柄は1点に絞ると子どもっぽくならない"
+  ],
+  "compatible": [
+    "casual",
+    "vintage",
+    "military"
+  ],
+  "similar": [
+    "vintage",
+    "casual"
+  ],
+  "confusing": [
+    {
+      "id": "vintage",
+      "difference": "ヴィンテージは「年代物の服」を軸にした概念で、アメリカ以外の古着も含みます。アメカジは新品でも成立する、アメリカ由来のアイテム構成を指します。"
+    }
+  ],
+  "vrchatTips": [
+    "デニムの色落ちやステッチをテクスチャで描くとリアリティが増します",
+    "ワークブーツなどの重い靴はアバターの足元に安定感を与えます"
+  ]
+}

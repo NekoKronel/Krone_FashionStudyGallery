@@ -1,0 +1,65 @@
+{
+  "id": "tapered",
+  "name": "テーパード",
+  "reading": "てーぱーど",
+  "aliases": [
+    "テーパードシルエット"
+  ],
+  "summary": "腰まわりにゆとりがあり、裾に向かってだんだん細くなる形のことです。",
+  "description": "「先細りの」という意味で、主にパンツの形を指します。腰や太ももにはゆとりがあるため楽で、裾が細いのですっきり見えるのが利点です。きれいめにもカジュアルにも合わせやすい形です。",
+  "tags": [
+    "シルエット",
+    "パンツ",
+    "きれいめ"
+  ],
+  "attributes": {
+    "gender": [
+      "unisex"
+    ],
+    "formality": "both",
+    "era": "modern",
+    "level": "beginner",
+    "vrchat": true
+  },
+  "related": {
+    "styles": [
+      "techwear",
+      "kireime-casual"
+    ],
+    "terms": [],
+    "items": [
+      "slacks",
+      "cargo-pants"
+    ],
+    "techniques": [
+      "volume-balance"
+    ]
+  },
+  "sources": [
+    {
+      "title": "Trousers（Wikipedia英語版）",
+      "url": "https://en.wikipedia.org/wiki/Trousers",
+      "publisher": "Wikipedia",
+      "accessedAt": "2026-12-06"
+    }
+  ],
+  "createdAt": "2026-12-06",
+  "updatedAt": "2026-12-06",
+  "verification": "source-linked",
+  "kind": "term",
+  "group": "silhouette",
+  "usage": [
+    "テーパードパンツにスニーカーを合わせる",
+    "裾がもたつかないので短めの丈にしやすい"
+  ],
+  "similarTerms": [
+    "tight"
+  ],
+  "confusingTerms": [
+    {
+      "id": "wide",
+      "difference": "ワイドは裾まで太い形、テーパードは裾が細くなる形です。"
+    }
+  ],
+  "vrchatUsage": "足首が見える細めの裾は、靴のデザインを見せたいアバターに向いています。"
+}

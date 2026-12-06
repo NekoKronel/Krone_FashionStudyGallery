@@ -1,0 +1,66 @@
+{
+  "id": "blouse",
+  "name": "ブラウス",
+  "reading": "ぶらうす",
+  "aliases": [],
+  "summary": "主に女性向けの、柔らかい素材や装飾的なデザインのトップスです。",
+  "description": "シャツに似た形のものから、フリル・リボン・ギャザーなどの装飾を施したものまで幅広くあります。シフォンやサテンなどの柔らかい素材が多く、フェミニンやガーリー、ロリータのコーディネートに欠かせません。",
+  "tags": [
+    "トップス",
+    "フェミニン",
+    "ガーリー"
+  ],
+  "attributes": {
+    "gender": [
+      "ladies"
+    ],
+    "formality": "both",
+    "era": "modern",
+    "level": "beginner",
+    "vrchat": true
+  },
+  "related": {
+    "styles": [
+      "girly",
+      "feminine",
+      "lolita",
+      "jirai-kei"
+    ],
+    "terms": [
+      "frill",
+      "chiffon",
+      "gather"
+    ],
+    "items": [],
+    "techniques": [
+      "decoration-density"
+    ]
+  },
+  "sources": [
+    {
+      "title": "Blouse（Wikipedia英語版）",
+      "url": "https://en.wikipedia.org/wiki/Blouse",
+      "publisher": "Wikipedia",
+      "accessedAt": "2026-12-06"
+    }
+  ],
+  "createdAt": "2026-12-06",
+  "updatedAt": "2026-12-06",
+  "verification": "source-linked",
+  "kind": "item",
+  "group": "tops",
+  "usage": [
+    "フリルブラウスで甘めに",
+    "ボウタイブラウスで上品に"
+  ],
+  "similarTerms": [
+    "shirt"
+  ],
+  "confusingTerms": [
+    {
+      "id": "shirt",
+      "difference": "シャツは構造的なデザイン、ブラウスは装飾的で柔らかいデザインが多いです。"
+    }
+  ],
+  "vrchatUsage": "袖のパフやフリルは揺れものにすると可愛らしさが増します。"
+}

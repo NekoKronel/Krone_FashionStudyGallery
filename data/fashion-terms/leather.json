@@ -1,0 +1,66 @@
+{
+  "id": "leather",
+  "name": "レザー",
+  "reading": "れざー",
+  "aliases": [
+    "革",
+    "本革"
+  ],
+  "summary": "動物の皮をなめして加工した素材で、丈夫で独特の光沢と風合いがあります。",
+  "description": "牛・羊・山羊などの皮を「なめし」加工して、腐らず柔らかい状態にした素材です。丈夫で使うほどに味が出るのが魅力で、ジャケット、靴、バッグ、ベルトなどに使われます。合成皮革（フェイクレザー）や植物由来の代替素材も広く使われています。",
+  "tags": [
+    "素材",
+    "革",
+    "かっこいい"
+  ],
+  "attributes": {
+    "gender": [
+      "unisex"
+    ],
+    "formality": "both",
+    "era": "modern",
+    "level": "intermediate",
+    "vrchat": true
+  },
+  "related": {
+    "styles": [
+      "punk",
+      "gothic",
+      "steampunk"
+    ],
+    "terms": [],
+    "items": [
+      "lace-up-boots",
+      "belt"
+    ],
+    "techniques": [
+      "material-mixing",
+      "material-unity"
+    ]
+  },
+  "sources": [
+    {
+      "title": "Leather（Wikipedia英語版）",
+      "url": "https://en.wikipedia.org/wiki/Leather",
+      "publisher": "Wikipedia",
+      "accessedAt": "2026-12-06"
+    }
+  ],
+  "createdAt": "2026-12-06",
+  "updatedAt": "2026-12-06",
+  "verification": "source-linked",
+  "kind": "term",
+  "group": "material",
+  "usage": [
+    "ライダースジャケットでかっこよく",
+    "レザーの靴とベルトの色をそろえる"
+  ],
+  "similarTerms": [],
+  "confusingTerms": [
+    {
+      "id": "velvet",
+      "difference": "ベルベットは毛足のある織物、レザーは動物の皮を加工したものです。"
+    }
+  ],
+  "vrchatUsage": "レザーはスペキュラ（光沢）を強めに、表面のシボ（凹凸）をノーマルマップで表現します。"
+}

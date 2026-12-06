@@ -1,0 +1,69 @@
+{
+  "id": "fur",
+  "name": "ファー",
+  "reading": "ふぁー",
+  "aliases": [
+    "毛皮",
+    "フェイクファー"
+  ],
+  "summary": "動物の毛皮や、それに似せた素材（フェイクファー）による、ふわふわした装飾や素材です。",
+  "description": "襟・袖口・フードの縁取りや、コート全体に使われるふわふわした素材です。保温性と華やかさがあります。近年は動物福祉の観点から、合成繊維のフェイクファー（エコファー）が多く使われています。",
+  "tags": [
+    "装飾",
+    "冬",
+    "ボリューム"
+  ],
+  "attributes": {
+    "gender": [
+      "unisex"
+    ],
+    "formality": "both",
+    "era": "modern",
+    "level": "intermediate",
+    "vrchat": true
+  },
+  "related": {
+    "styles": [
+      "high-fashion"
+    ],
+    "terms": [],
+    "items": [
+      "chester-coat"
+    ],
+    "techniques": [
+      "seasonality",
+      "material-mixing"
+    ]
+  },
+  "sources": [
+    {
+      "title": "Fur clothing（Wikipedia英語版）",
+      "url": "https://en.wikipedia.org/wiki/Fur_clothing",
+      "publisher": "Wikipedia",
+      "accessedAt": "2026-12-06"
+    },
+    {
+      "title": "Fake fur（Wikipedia英語版）",
+      "url": "https://en.wikipedia.org/wiki/Fake_fur",
+      "publisher": "Wikipedia",
+      "accessedAt": "2026-12-06"
+    }
+  ],
+  "createdAt": "2026-12-06",
+  "updatedAt": "2026-12-06",
+  "verification": "source-linked",
+  "kind": "term",
+  "group": "detail",
+  "usage": [
+    "ファーの襟で冬らしく",
+    "ファー付きフードでボリュームを出す"
+  ],
+  "similarTerms": [],
+  "confusingTerms": [
+    {
+      "id": "velvet",
+      "difference": "ベルベットは毛足の短い織物、ファーは長い毛足のある素材です。"
+    }
+  ],
+  "vrchatUsage": "ファーはシェル（層を重ねる）表現や毛のテクスチャで表現し、物理で揺らすと柔らかさが出ます。"
+}

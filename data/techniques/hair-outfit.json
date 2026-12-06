@@ -1,0 +1,82 @@
+{
+  "id": "hair-outfit",
+  "name": "髪型と服装の組み合わせ",
+  "reading": "かみがたとふくそうのくみあわせ",
+  "aliases": [
+    "ヘアスタイルと衣装"
+  ],
+  "summary": "髪型の長さ・ボリューム・色を衣装と合わせて、キャラクター全体の印象をまとめる方法です。",
+  "description": "髪型は顔の印象とシルエットを大きく左右します。ボリュームのある髪型には首元がすっきりした衣装、首元に装飾のある衣装にはまとめ髪やショートヘアなど、互いを邪魔しない組み合わせを選びます。髪色と衣装の配色の関係も重要です。",
+  "tags": [
+    "VRChat",
+    "髪型",
+    "アバター改変",
+    "初心者"
+  ],
+  "attributes": {
+    "gender": [
+      "unisex"
+    ],
+    "formality": "casual",
+    "era": "fantasy",
+    "level": "beginner",
+    "vrchat": true
+  },
+  "related": {
+    "styles": [
+      "jirai-kei",
+      "ryosangata",
+      "classical"
+    ],
+    "terms": [],
+    "items": [
+      "cap",
+      "beret"
+    ],
+    "techniques": [
+      "hat-selection",
+      "texture-color-matching"
+    ]
+  },
+  "sources": [
+    {
+      "title": "Avatars（VRChat Creator Documentation）",
+      "url": "https://creators.vrchat.com/avatars/",
+      "publisher": "VRChat",
+      "accessedAt": "2026-12-06"
+    },
+    {
+      "title": "PhysBones（VRChat Creator Documentation）",
+      "url": "https://creators.vrchat.com/common-components/physbones/",
+      "publisher": "VRChat",
+      "accessedAt": "2026-12-06"
+    }
+  ],
+  "createdAt": "2026-12-06",
+  "updatedAt": "2026-12-06",
+  "verification": "source-linked",
+  "kind": "technique",
+  "group": "vrchat",
+  "whatIs": "髪型と衣装を、シルエットと配色の両面から組み合わせる技法です。",
+  "howTo": [
+    "髪の長さとボリュームを確認する",
+    "首元・肩まわりの衣装のデザインとぶつからないか確認する",
+    "髪色と衣装の色を類似色にするか、対比させるかを決める",
+    "帽子やフードとの干渉を確認する"
+  ],
+  "why": "髪型と襟元・肩まわりの衣装は、顔のすぐ近くで重なるため、互いに干渉しやすい部分です。役割を分けると、それぞれが引き立ちます。",
+  "goodExamples": [
+    "ロングヘア＋首元がすっきりした衣装",
+    "ショートヘア＋大きな襟やフリルの衣装"
+  ],
+  "badExamples": [
+    "ボリュームのある髪＋大きなフード＋大きな襟で、顔まわりが混雑する"
+  ],
+  "combinations": [
+    "ツインテール＋量産型・地雷系",
+    "ポニーテール＋スポーツミックス",
+    "まとめ髪＋クラシカル"
+  ],
+  "vrchat": "髪の揺れものと衣装の揺れもの（フードや襟）が干渉しないよう、コライダーを設定します。",
+  "palettes": []
+}

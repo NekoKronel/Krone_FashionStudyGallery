@@ -1,0 +1,64 @@
+{
+  "id": "cardigan",
+  "name": "カーディガン",
+  "reading": "かーでぃがん",
+  "aliases": [],
+  "summary": "前開きでボタンなどで留める、編み物の羽織りです。",
+  "description": "前開きのニットで、羽織り・トップス・肩掛けなど幅広く使えます。体温調整にも便利で、きれいめにもカジュアルにも合わせやすい定番アイテムです。名前はイギリスの伯爵に由来するとされています。",
+  "tags": [
+    "トップス",
+    "羽織り",
+    "定番"
+  ],
+  "attributes": {
+    "gender": [
+      "unisex"
+    ],
+    "formality": "casual",
+    "era": "modern",
+    "level": "beginner",
+    "vrchat": true
+  },
+  "related": {
+    "styles": [
+      "preppy",
+      "french-girly",
+      "mori-girl"
+    ],
+    "terms": [
+      "knit",
+      "layered"
+    ],
+    "items": [],
+    "techniques": [
+      "outer-combination"
+    ]
+  },
+  "sources": [
+    {
+      "title": "Cardigan (sweater)（Wikipedia英語版）",
+      "url": "https://en.wikipedia.org/wiki/Cardigan_(sweater)",
+      "publisher": "Wikipedia",
+      "accessedAt": "2026-12-06"
+    }
+  ],
+  "createdAt": "2026-12-06",
+  "updatedAt": "2026-12-06",
+  "verification": "source-linked",
+  "kind": "item",
+  "group": "tops",
+  "usage": [
+    "カーディガンを肩に掛けてプレッピーに",
+    "ボタンを留めてトップスとして着る"
+  ],
+  "similarTerms": [
+    "sweater"
+  ],
+  "confusingTerms": [
+    {
+      "id": "sweater",
+      "difference": "セーターはかぶって着るもの、カーディガンは前開きのものです。"
+    }
+  ],
+  "vrchatUsage": "羽織りとして重ねることで、ベースの衣装に変化をつけられます。"
+}

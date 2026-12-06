@@ -1,0 +1,133 @@
+{
+  "id": "minimal",
+  "name": "ミニマル",
+  "reading": "みにまる",
+  "aliases": [
+    "ミニマリズム",
+    "ミニマルファッション"
+  ],
+  "summary": "装飾を極力なくし、シンプルな形と少ない色で構成する、すっきりと洗練されたスタイルです。",
+  "description": "「最小限」を意味するミニマリズムの考え方を服に取り入れたもので、ロゴ・柄・装飾を排し、上質な素材と計算されたシルエットだけで美しさを表現します。\nシンプルカジュアルと似ていますが、より構築的で緊張感があり、モードの文脈で語られることが多いのが特徴です。",
+  "tags": [
+    "シンプル",
+    "無地",
+    "洗練"
+  ],
+  "attributes": {
+    "gender": [
+      "unisex"
+    ],
+    "formality": "both",
+    "era": "modern",
+    "level": "intermediate",
+    "vrchat": false
+  },
+  "related": {
+    "styles": [],
+    "terms": [
+      "silhouette-balance"
+    ],
+    "items": [
+      "slacks",
+      "sweater"
+    ],
+    "techniques": [
+      "color-count-balance",
+      "texture-unity"
+    ]
+  },
+  "sources": [
+    {
+      "title": "Minimalism（Wikipedia英語版）",
+      "url": "https://en.wikipedia.org/wiki/Minimalism",
+      "publisher": "Wikipedia",
+      "accessedAt": "2026-12-06"
+    },
+    {
+      "title": "Quiet luxury（Wikipedia英語版）",
+      "url": "https://en.wikipedia.org/wiki/Quiet_luxury",
+      "publisher": "Wikipedia",
+      "accessedAt": "2026-12-06"
+    }
+  ],
+  "createdAt": "2026-12-06",
+  "updatedAt": "2026-12-06",
+  "verification": "source-linked",
+  "kind": "style",
+  "group": "mode",
+  "history": "1990年代、華美なファッションへの反動としてミニマリズムがファッション界で大きな潮流となり、その後も周期的に「クワイエット・ラグジュアリー」などの形で再注目されています。",
+  "features": [
+    "無地・装飾なし",
+    "上質な素材",
+    "色数を最小限に絞る"
+  ],
+  "silhouettes": [
+    "Iライン",
+    "構築的でクリーンなライン"
+  ],
+  "colors": [
+    {
+      "name": "ホワイト",
+      "hex": "#f7f7f5"
+    },
+    {
+      "name": "ブラック",
+      "hex": "#111111"
+    },
+    {
+      "name": "グレー",
+      "hex": "#9a9a9a"
+    },
+    {
+      "name": "キャメル",
+      "hex": "#b58a5a"
+    },
+    {
+      "name": "アイボリー",
+      "hex": "#efe9dd"
+    }
+  ],
+  "tops": [
+    "無地ニット",
+    "クルーネックT",
+    "スタンドカラーシャツ"
+  ],
+  "bottoms": [
+    "スラックス",
+    "ストレートパンツ",
+    "タイトスカート"
+  ],
+  "shoes": [
+    "レザースニーカー",
+    "ミニマルなパンプス"
+  ],
+  "accessories": [
+    "シンプルな腕時計",
+    "小ぶりのアクセサリー"
+  ],
+  "points": [
+    "色は2〜3色に絞る",
+    "縫製やサイズ感など細部の質にこだわる",
+    "アクセサリーは1点まで"
+  ],
+  "compatible": [
+    "mode",
+    "simple-casual",
+    "monotone"
+  ],
+  "similar": [
+    "simple-casual",
+    "normcore",
+    "mode"
+  ],
+  "confusing": [
+    {
+      "id": "normcore",
+      "difference": "ノームコアは「普通」であることを意図した脱ファッション的な考え方、ミニマルは洗練された美意識に基づくものです。"
+    }
+  ],
+  "vrchatTips": [
+    "形がシンプルなほどポリゴンの粗さが目立つため、シルエットを丁寧に作る必要があります",
+    "装飾が少ない分、髪型やアバター本体の魅力を引き立てます"
+  ]
+}

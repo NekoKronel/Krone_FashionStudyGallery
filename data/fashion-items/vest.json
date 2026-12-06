@@ -1,0 +1,67 @@
+{
+  "id": "vest",
+  "name": "ベスト",
+  "reading": "べすと",
+  "aliases": [
+    "ジレ",
+    "チョッキ"
+  ],
+  "summary": "袖のない、上半身に重ねて着るトップスです。",
+  "description": "袖のない前開き、またはかぶりの上着で、シャツやブラウスの上に重ねて使います。スーツの一部としてのベスト、ニットベスト、ダウンベスト、ロング丈のジレなど多様です。重ね着の変化をつけやすいアイテムです。",
+  "tags": [
+    "トップス",
+    "重ね着",
+    "クラシック"
+  ],
+  "attributes": {
+    "gender": [
+      "unisex"
+    ],
+    "formality": "both",
+    "era": "classic",
+    "level": "intermediate",
+    "vrchat": true
+  },
+  "related": {
+    "styles": [
+      "mannish",
+      "classical",
+      "steampunk"
+    ],
+    "terms": [
+      "layered"
+    ],
+    "items": [],
+    "techniques": [
+      "inner-showing",
+      "vertical-line"
+    ]
+  },
+  "sources": [
+    {
+      "title": "Waistcoat（Wikipedia英語版）",
+      "url": "https://en.wikipedia.org/wiki/Waistcoat",
+      "publisher": "Wikipedia",
+      "accessedAt": "2026-12-06"
+    }
+  ],
+  "createdAt": "2026-12-06",
+  "updatedAt": "2026-12-06",
+  "verification": "source-linked",
+  "kind": "item",
+  "group": "tops",
+  "usage": [
+    "シャツにニットベストでクラシカルに",
+    "ロングジレで縦のラインを強調"
+  ],
+  "similarTerms": [
+    "cardigan"
+  ],
+  "confusingTerms": [
+    {
+      "id": "cardigan",
+      "difference": "カーディガンは袖のある編み物の羽織り、ベストは袖のないものです。"
+    }
+  ],
+  "vrchatUsage": "執事風・探偵風・スチームパンク風など、キャラクター性を出しやすいアイテムです。"
+}

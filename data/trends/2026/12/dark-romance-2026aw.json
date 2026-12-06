@@ -1,0 +1,113 @@
+{
+  "id": "dark-romance-2026aw",
+  "name": "ダークロマンス（ゴシック・グラマー）",
+  "reading": "だーくろまんす",
+  "aliases": [
+    "ダークロマンティシズム",
+    "Dark Romance",
+    "ゴシックグラマー"
+  ],
+  "summary": "2026年秋冬のコレクションで、黒を基調にレースやベルベットを使った、暗く美しい「ダークロマンス」の雰囲気が多く見られました。",
+  "description": "2026年秋冬シーズンのファッションウィークでは、レース・サテン・ベルベットなどの女性らしい素材と、きちんとしたシャツやテーラードを組み合わせた、ゴシックな雰囲気のスタイルが多くのブランドで見られたと報じられています。\nほぼ黒を基調としつつ、コルセット、透け感のあるレイヤー、深い赤（オックスブラッド）、アンティーク調のジュエリーなどが特徴として挙げられています。ただし、極端な表現よりも、レースのミディ丈ワンピースやブラウスなど、日常で着やすい形で取り入れられている点も指摘されています。",
+  "tags": [
+    "ゴシック",
+    "2026年秋冬",
+    "ランウェイ",
+    "レース"
+  ],
+  "attributes": {
+    "gender": [
+      "unisex"
+    ],
+    "formality": "both",
+    "era": "classic",
+    "level": "intermediate",
+    "vrchat": true
+  },
+  "related": {
+    "styles": [
+      "gothic",
+      "classical",
+      "dark-fantasy",
+      "lolita"
+    ],
+    "terms": [
+      "lace",
+      "velvet",
+      "satin"
+    ],
+    "items": [
+      "blouse",
+      "choker"
+    ],
+    "techniques": [
+      "material-mixing",
+      "monotone-coordinate"
+    ]
+  },
+  "sources": [
+    {
+      "title": "Dark romanticism trend",
+      "url": "https://coveteur.com/dark-romanticism-trend",
+      "publisher": "Coveteur",
+      "accessedAt": "2026-12-06"
+    },
+    {
+      "title": "Dark romance dominates fall 2026 runways",
+      "url": "https://apparelresources.com/fashion-news/trends/dark-romance-dominates-fall-2026-runways-set-trickle-indian-retail/",
+      "publisher": "Apparel Resources",
+      "accessedAt": "2026-12-06"
+    },
+    {
+      "title": "FW26 fashion trends（Art of Style）",
+      "url": "https://www.net-a-porter.com/en-us/porter/article-c99dca08ba956cfc/fashion/art-of-style/fw26-fashion-trends",
+      "publisher": "NET-A-PORTER",
+      "accessedAt": "2026-12-06"
+    }
+  ],
+  "createdAt": "2026-12-06",
+  "updatedAt": "2026-12-06",
+  "verification": "source-linked",
+  "kind": "trend",
+  "trendType": "genre",
+  "targetMonth": "2026-12",
+  "fetchedAt": "2026-12-06",
+  "status": "current",
+  "confidence": "medium",
+  "archived": false,
+  "reasons": [
+    "複数のメディアが2026年秋冬のランウェイの主要な傾向として取り上げているため",
+    "映画などのエンターテインメント作品で、ゴシックな物語への関心が高まっていると分析されているため",
+    "極端なトレンドから、着やすく感情に訴える服への移行の一つとして説明されているため"
+  ],
+  "features": [
+    "黒を中心にした配色と、深い赤・紫の差し色",
+    "レース・ベルベット・サテンなどの素材の組み合わせ",
+    "コルセットや透け感のあるレイヤー",
+    "きちんとしたシャツやテーラードとの組み合わせ"
+  ],
+  "examples": [
+    "黒のレースブラウス＋テーラードパンツ＋アンティーク調のブローチ",
+    "ベルベットのワンピース＋白いシャツのレイヤード",
+    "アバター衣装では、黒のドレスに深い赤のリボンやレースの透過表現を加える"
+  ],
+  "colors": [
+    {
+      "name": "ブラック",
+      "hex": "#111111"
+    },
+    {
+      "name": "オックスブラッド",
+      "hex": "#4a0f17"
+    },
+    {
+      "name": "ディープパープル",
+      "hex": "#3a2340"
+    },
+    {
+      "name": "アイボリー",
+      "hex": "#efe9dd"
+    }
+  ],
+  "generatedBy": "human"
+}

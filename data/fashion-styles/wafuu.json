@@ -1,0 +1,139 @@
+{
+  "id": "wafuu",
+  "name": "和装・和風",
+  "reading": "わそう・わふう",
+  "aliases": [
+    "着物",
+    "和モダン",
+    "和風ファッション"
+  ],
+  "summary": "着物や袴など日本の伝統衣装、またはその要素を取り入れたスタイルです。",
+  "description": "着物、浴衣、袴、羽織などの伝統的な和装と、それらの要素（合わせ襟、帯、和柄、袖の形）を洋服に取り入れた「和モダン」の両方を含みます。\n和柄（麻の葉、市松、矢絣など）や、季節を表す色・柄の決まりごとを知ると、より本格的な表現ができます。ファンタジー作品では「和風ファンタジー」として巫女・侍・忍者などの衣装にも発展しています。",
+  "tags": [
+    "日本",
+    "着物",
+    "和柄",
+    "伝統"
+  ],
+  "attributes": {
+    "gender": [
+      "unisex"
+    ],
+    "formality": "both",
+    "era": "classic",
+    "level": "intermediate",
+    "vrchat": true
+  },
+  "related": {
+    "styles": [],
+    "terms": [
+      "fashion-culture"
+    ],
+    "items": [
+      "belt"
+    ],
+    "techniques": [
+      "worldview-costume",
+      "seasonality"
+    ]
+  },
+  "sources": [
+    {
+      "title": "Kimono（Wikipedia英語版）",
+      "url": "https://en.wikipedia.org/wiki/Kimono",
+      "publisher": "Wikipedia",
+      "accessedAt": "2026-12-06"
+    },
+    {
+      "title": "Hakama（Wikipedia英語版）",
+      "url": "https://en.wikipedia.org/wiki/Hakama",
+      "publisher": "Wikipedia",
+      "accessedAt": "2026-12-06"
+    },
+    {
+      "title": "着物（Wikipedia日本語版）",
+      "url": "https://ja.wikipedia.org/wiki/%E7%9D%80%E7%89%A9",
+      "publisher": "Wikipedia",
+      "accessedAt": "2026-12-06"
+    }
+  ],
+  "createdAt": "2026-12-06",
+  "updatedAt": "2026-12-06",
+  "verification": "source-linked",
+  "kind": "style",
+  "group": "fantasy",
+  "history": "着物の原型は平安時代以降に形づくられ、江戸時代に現在に近い形が完成しました。明治以降は洋服が広まり、現在では礼装や行事、趣味の装いとして受け継がれています。",
+  "features": [
+    "合わせ襟（右前）と帯",
+    "和柄・季節を表す柄",
+    "直線裁ちの平面的な形"
+  ],
+  "silhouettes": [
+    "直線的なIライン",
+    "袴によるAライン"
+  ],
+  "colors": [
+    {
+      "name": "藍",
+      "hex": "#1f3a6b"
+    },
+    {
+      "name": "朱",
+      "hex": "#c8452d"
+    },
+    {
+      "name": "生成り",
+      "hex": "#efe6d2"
+    },
+    {
+      "name": "墨",
+      "hex": "#2b2b2b"
+    },
+    {
+      "name": "若竹色",
+      "hex": "#6aa36a"
+    }
+  ],
+  "tops": [
+    "着物",
+    "羽織",
+    "和柄シャツ"
+  ],
+  "bottoms": [
+    "袴",
+    "もんぺ風ワイドパンツ"
+  ],
+  "shoes": [
+    "草履",
+    "下駄",
+    "ブーツ（和洋折衷）"
+  ],
+  "accessories": [
+    "帯",
+    "かんざし",
+    "巾着"
+  ],
+  "points": [
+    "襟の合わせは「右前」（着る人から見て右側の衿を先に合わせる）が基本",
+    "柄物は1点にして帯で引き締める",
+    "和洋折衷ならブーツや洋服のインナーを合わせても可"
+  ],
+  "compatible": [
+    "classical",
+    "fantasy",
+    "vintage"
+  ],
+  "similar": [
+    "ethnic"
+  ],
+  "confusing": [
+    {
+      "id": "ethnic",
+      "difference": "民族衣装風は世界各地の伝統衣装を指す広い言葉で、和装・和風は日本の伝統衣装に限定されます。"
+    }
+  ],
+  "vrchatTips": [
+    "襟の合わせが逆（左前）になると死装束の意味になるため、ミラーリング時に注意します",
+    "袖（振袖・たもと）の揺れは物理ボーンで表現すると和装らしさが出ます"
+  ]
+}

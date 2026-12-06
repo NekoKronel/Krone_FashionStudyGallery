@@ -1,0 +1,127 @@
+{
+  "id": "sf-futuristic",
+  "name": "SF・近未来",
+  "reading": "えすえふ・きんみらい",
+  "aliases": [
+    "フューチャリスティック",
+    "近未来ファッション"
+  ],
+  "summary": "宇宙服やボディスーツ、光沢素材などで未来の世界を表現する、すっきりとした衣装スタイルです。",
+  "description": "未来社会や宇宙を舞台にした作品の衣装をイメージしたスタイルです。ボディスーツ、幾何学的なカッティング、白や銀などの光沢素材、パネル状の装飾、発光ラインなどが特徴です。\n清潔で明るい未来像（ユートピア的）と、サイバーパンクのような暗い未来像の両方がありますが、ここでは主に前者を扱います。",
+  "tags": [
+    "SF",
+    "未来",
+    "宇宙",
+    "光沢"
+  ],
+  "attributes": {
+    "gender": [
+      "unisex"
+    ],
+    "formality": "both",
+    "era": "fantasy",
+    "level": "intermediate",
+    "vrchat": true
+  },
+  "related": {
+    "styles": [],
+    "terms": [
+      "tight"
+    ],
+    "items": [],
+    "techniques": [
+      "material-unity",
+      "worldview-costume"
+    ]
+  },
+  "sources": [
+    {
+      "title": "Space Age（Wikipedia英語版）",
+      "url": "https://en.wikipedia.org/wiki/Space_Age",
+      "publisher": "Wikipedia",
+      "accessedAt": "2026-12-06"
+    },
+    {
+      "title": "Futurism（Wikipedia英語版）",
+      "url": "https://en.wikipedia.org/wiki/Futurism",
+      "publisher": "Wikipedia",
+      "accessedAt": "2026-12-06"
+    }
+  ],
+  "createdAt": "2026-12-06",
+  "updatedAt": "2026-12-06",
+  "verification": "source-linked",
+  "kind": "style",
+  "group": "fantasy",
+  "history": "1960年代の宇宙開発ブームの時期に、デザイナーが宇宙時代を意識した未来的なコレクションを発表し、「スペースエイジ」ファッションとして流行しました。",
+  "features": [
+    "白・銀などの光沢素材",
+    "幾何学的なカットとパネル",
+    "体に沿ったボディスーツ"
+  ],
+  "silhouettes": [
+    "体に沿ったIライン",
+    "肩や襟を構築的に強調したシルエット"
+  ],
+  "colors": [
+    {
+      "name": "ホワイト",
+      "hex": "#f4f6f8"
+    },
+    {
+      "name": "シルバー",
+      "hex": "#c0c4c8"
+    },
+    {
+      "name": "ライトブルー",
+      "hex": "#9fd3f0"
+    },
+    {
+      "name": "ブラック",
+      "hex": "#111111"
+    },
+    {
+      "name": "オレンジ",
+      "hex": "#e0641b"
+    }
+  ],
+  "tops": [
+    "ボディスーツ",
+    "パネル切り替えのジャケット"
+  ],
+  "bottoms": [
+    "スリムパンツ",
+    "ミニスカート"
+  ],
+  "shoes": [
+    "ホワイトブーツ",
+    "ハイテクスニーカー"
+  ],
+  "accessories": [
+    "バイザー",
+    "発光ライン",
+    "グローブ"
+  ],
+  "points": [
+    "色数を絞り、白か黒のどちらかを基調にする",
+    "直線とカーブの切り替えでデザイン性を出す"
+  ],
+  "compatible": [
+    "cyberpunk",
+    "techwear",
+    "y2k"
+  ],
+  "similar": [
+    "cyberpunk"
+  ],
+  "confusing": [
+    {
+      "id": "cyberpunk",
+      "difference": "サイバーパンクは退廃的な未来都市、SF・近未来はより清潔で明るい未来像も含みます。"
+    }
+  ],
+  "vrchatTips": [
+    "パネルの境目にエミッションラインを入れると未来感が出ます",
+    "体に沿った衣装はアバターの素体に合わせたシェイプ調整が重要です"
+  ]
+}

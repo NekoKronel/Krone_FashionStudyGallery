@@ -1,0 +1,66 @@
+{
+  "id": "scarf",
+  "name": "スカーフ・マフラー",
+  "reading": "すかーふ・まふらー",
+  "aliases": [
+    "ストール",
+    "スカーフ",
+    "マフラー"
+  ],
+  "summary": "首や頭に巻く布の小物で、色や柄を取り入れたり、防寒に使ったりします。",
+  "description": "薄手の布（スカーフ）、厚手の防寒用（マフラー）、大判の布（ストール）などがあります。顔の近くに色や柄を足せるため、差し色として使いやすいアイテムです。",
+  "tags": [
+    "アクセサリー",
+    "差し色",
+    "冬"
+  ],
+  "attributes": {
+    "gender": [
+      "unisex"
+    ],
+    "formality": "casual",
+    "era": "modern",
+    "level": "beginner",
+    "vrchat": true
+  },
+  "related": {
+    "styles": [
+      "french-casual",
+      "feminine",
+      "ethnic"
+    ],
+    "terms": [
+      "sashiiro"
+    ],
+    "items": [],
+    "techniques": [
+      "accent-color-usage",
+      "seasonality"
+    ]
+  },
+  "sources": [
+    {
+      "title": "Scarf（Wikipedia英語版）",
+      "url": "https://en.wikipedia.org/wiki/Scarf",
+      "publisher": "Wikipedia",
+      "accessedAt": "2026-12-06"
+    }
+  ],
+  "createdAt": "2026-12-06",
+  "updatedAt": "2026-12-06",
+  "verification": "source-linked",
+  "kind": "item",
+  "group": "accessory",
+  "usage": [
+    "スカーフを首に巻いて差し色に",
+    "バッグの持ち手にスカーフを結ぶ"
+  ],
+  "similarTerms": [],
+  "confusingTerms": [
+    {
+      "id": "necklace",
+      "difference": "ネックレスは装飾品、スカーフは布の小物です。"
+    }
+  ],
+  "vrchatUsage": "マフラーの端を揺らすと動きのある表現になります。"
+}

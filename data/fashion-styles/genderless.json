@@ -1,0 +1,130 @@
+{
+  "id": "genderless",
+  "name": "ジェンダーレス",
+  "reading": "じぇんだーれす",
+  "aliases": [
+    "ジェンダーニュートラル",
+    "ノンバイナリーファッション"
+  ],
+  "summary": "男女の区別にとらわれず、誰もが自由に選べる服や着こなしを楽しむスタイルです。",
+  "description": "性別によって服を分けるという前提から離れ、体型や好みに合わせて自由に服を選ぶ考え方とその表現です。ゆったりしたシルエット、中性的な色使い、スカートやメイクを性別に関係なく取り入れるなど、表現は多様です。\nユニセックス（男女兼用の商品設計）とは似ていますが、ジェンダーレスは着る人の価値観・自己表現に重点があります。",
+  "tags": [
+    "多様性",
+    "中性的",
+    "自由"
+  ],
+  "attributes": {
+    "gender": [
+      "unisex"
+    ],
+    "formality": "casual",
+    "era": "modern",
+    "level": "intermediate",
+    "vrchat": true
+  },
+  "related": {
+    "styles": [],
+    "terms": [
+      "oversize"
+    ],
+    "items": [
+      "shirt",
+      "wide-pants"
+    ],
+    "techniques": [
+      "oversize-styling",
+      "avatar-body-type"
+    ]
+  },
+  "sources": [
+    {
+      "title": "Gender-neutral clothing（Wikipedia英語版）",
+      "url": "https://en.wikipedia.org/wiki/Gender-neutral_clothing",
+      "publisher": "Wikipedia",
+      "accessedAt": "2026-12-06"
+    },
+    {
+      "title": "Androgyny（Wikipedia英語版）",
+      "url": "https://en.wikipedia.org/wiki/Androgyny",
+      "publisher": "Wikipedia",
+      "accessedAt": "2026-12-06"
+    }
+  ],
+  "createdAt": "2026-12-06",
+  "updatedAt": "2026-12-06",
+  "verification": "source-linked",
+  "kind": "style",
+  "group": "gender",
+  "history": "男女の服装の境界を越える試みはデザイナーや音楽家によって長く行われてきました。2010年代後半以降、多様性への意識の高まりとともに、ブランドの売り場やコレクションでも性別を区別しない展開が増えました。",
+  "features": [
+    "性別にとらわれないアイテム選び",
+    "中性的なシルエットと色",
+    "自己表現としての服"
+  ],
+  "silhouettes": [
+    "ゆったりしたIライン",
+    "ロング丈を重ねたシルエット"
+  ],
+  "colors": [
+    {
+      "name": "ホワイト",
+      "hex": "#f7f7f5"
+    },
+    {
+      "name": "ブラック",
+      "hex": "#1b1b1b"
+    },
+    {
+      "name": "グレー",
+      "hex": "#9a9a9a"
+    },
+    {
+      "name": "ラベンダー",
+      "hex": "#c8b6e2"
+    },
+    {
+      "name": "ベージュ",
+      "hex": "#d8c3a5"
+    }
+  ],
+  "tops": [
+    "オーバーサイズシャツ",
+    "ロングカーディガン",
+    "ニット"
+  ],
+  "bottoms": [
+    "ワイドパンツ",
+    "ロングスカート"
+  ],
+  "shoes": [
+    "厚底シューズ",
+    "ローファー"
+  ],
+  "accessories": [
+    "シルバーアクセサリー",
+    "ショルダーバッグ"
+  ],
+  "points": [
+    "体型を拾いにくいシルエットを選ぶ",
+    "アクセサリーやメイクで個性を出す",
+    "男女どちらの売り場の服も候補に入れる"
+  ],
+  "compatible": [
+    "korean-street",
+    "mode",
+    "unisex-style"
+  ],
+  "similar": [
+    "unisex-style"
+  ],
+  "confusing": [
+    {
+      "id": "unisex-style",
+      "difference": "ユニセックスは「男女兼用」という商品やデザインの性質、ジェンダーレスは性別の区別にとらわれない考え方・表現です。"
+    }
+  ],
+  "vrchatTips": [
+    "アバターでは性別や体型を自由に選べるため、ジェンダーレスな着こなしは特に自然に取り入れられます",
+    "男性型・女性型どちらの素体にも合うよう、シルエットに余裕を持たせた衣装が向いています"
+  ]
+}

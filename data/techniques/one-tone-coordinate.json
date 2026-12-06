@@ -1,0 +1,116 @@
+{
+  "id": "one-tone-coordinate",
+  "name": "ワントーンコーデ",
+  "reading": "わんとーんこーで",
+  "aliases": [
+    "ワンカラーコーデ"
+  ],
+  "summary": "同じ色の系統の濃淡だけで全身をまとめ、統一感と洗練を出す方法です。",
+  "description": "ベージュ〜ブラウン、ライトグレー〜チャコールのように、同じ色相で明るさだけが違う色を組み合わせる配色です。全身が一体に見えるため縦長で上品な印象になり、素材感の違いが引き立ちます。",
+  "tags": [
+    "配色",
+    "初心者",
+    "統一感"
+  ],
+  "attributes": {
+    "gender": [
+      "unisex"
+    ],
+    "formality": "casual",
+    "era": "modern",
+    "level": "beginner",
+    "vrchat": true
+  },
+  "related": {
+    "styles": [
+      "minimal",
+      "korean-street"
+    ],
+    "terms": [
+      "one-tone"
+    ],
+    "items": [],
+    "techniques": [
+      "analogous-colors",
+      "value-saturation",
+      "texture-unity"
+    ]
+  },
+  "sources": [
+    {
+      "title": "Monochromatic color（Wikipedia英語版）",
+      "url": "https://en.wikipedia.org/wiki/Monochromatic_color",
+      "publisher": "Wikipedia",
+      "accessedAt": "2026-12-06"
+    }
+  ],
+  "createdAt": "2026-12-06",
+  "updatedAt": "2026-12-06",
+  "verification": "source-linked",
+  "kind": "technique",
+  "group": "color",
+  "whatIs": "一つの色相を選び、その濃淡（明度の違い）だけで全身を組み立てる配色技法です。",
+  "howTo": [
+    "テーマの色（例：ベージュ）を決める",
+    "明るいもの・中間・暗いものを1点ずつ用意する",
+    "顔に近い場所は明るめ、足元は暗めにすると安定する",
+    "ニット・レザー・コットンなど素材を変えて単調さを防ぐ"
+  ],
+  "why": "色相が一つなので必ず調和し、色の境目が目立たないため、体のラインが縦につながって見え、すらりとした印象になります。",
+  "goodExamples": [
+    "アイボリーのニット＋ベージュのパンツ＋ブラウンのブーツ",
+    "ライトグレーのシャツ＋グレーのスラックス＋チャコールのコート"
+  ],
+  "badExamples": [
+    "すべてまったく同じ色・同じ素材（パジャマのように見える）"
+  ],
+  "combinations": [
+    "ベージュのワントーン",
+    "くすみブルーのワントーン",
+    "カーキのワントーン"
+  ],
+  "vrchat": "衣装をワントーンにすると、髪や瞳の色がはっきり目立ち、キャラクターの個性が引き立ちます。",
+  "palettes": [
+    {
+      "label": "ベージュの濃淡",
+      "good": true,
+      "colors": [
+        {
+          "name": "アイボリー",
+          "hex": "#efe9dd"
+        },
+        {
+          "name": "ベージュ",
+          "hex": "#d8c3a5"
+        },
+        {
+          "name": "キャメル",
+          "hex": "#b58a5a"
+        },
+        {
+          "name": "ブラウン",
+          "hex": "#6b4a32"
+        }
+      ]
+    },
+    {
+      "label": "濃淡のない単色",
+      "good": false,
+      "colors": [
+        {
+          "name": "ベージュ",
+          "hex": "#d8c3a5"
+        },
+        {
+          "name": "ベージュ",
+          "hex": "#d8c3a5"
+        },
+        {
+          "name": "ベージュ",
+          "hex": "#d8c3a5"
+        }
+      ],
+      "note": "メリハリがない"
+    }
+  ]
+}

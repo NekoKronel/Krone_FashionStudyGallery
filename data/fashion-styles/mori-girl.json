@@ -1,0 +1,125 @@
+{
+  "id": "mori-girl",
+  "name": "森ガール",
+  "reading": "もりがーる",
+  "aliases": [
+    "森ガール系"
+  ],
+  "summary": "「森にいそうな女の子」をイメージした、ゆったりした重ね着と自然素材・アースカラーのスタイルです。",
+  "description": "リネンやコットンなどの天然素材、ゆったりしたワンピース、重ね着、刺繍や手編みの小物、アースカラーなどが特徴です。素朴でナチュラルな雰囲気を大切にします。\n派生として、より民族調の「山ガール」と区別されることもあります（山ガールは登山ファッションを指す別の言葉です）。",
+  "tags": [
+    "ナチュラル",
+    "アースカラー",
+    "重ね着"
+  ],
+  "attributes": {
+    "gender": [
+      "ladies"
+    ],
+    "formality": "casual",
+    "era": "modern",
+    "level": "beginner",
+    "vrchat": true
+  },
+  "related": {
+    "styles": [],
+    "terms": [
+      "linen",
+      "cotton",
+      "layered",
+      "embroidery"
+    ],
+    "items": [
+      "cardigan"
+    ],
+    "techniques": [
+      "length-difference",
+      "texture-unity"
+    ]
+  },
+  "sources": [
+    {
+      "title": "Mori girl（Wikipedia英語版）",
+      "url": "https://en.wikipedia.org/wiki/Mori_girl",
+      "publisher": "Wikipedia",
+      "accessedAt": "2026-12-06"
+    }
+  ],
+  "createdAt": "2026-12-06",
+  "updatedAt": "2026-12-06",
+  "verification": "source-linked",
+  "kind": "style",
+  "group": "girly",
+  "history": "2000年代後半に日本のSNSコミュニティから生まれた言葉で、雑誌などで取り上げられ大きなブームになりました。",
+  "features": [
+    "天然素材と手仕事感",
+    "ゆったりした重ね着",
+    "アースカラー・生成り"
+  ],
+  "silhouettes": [
+    "Aライン",
+    "ロング丈を重ねたゆったりしたシルエット"
+  ],
+  "colors": [
+    {
+      "name": "生成り",
+      "hex": "#efe6d2"
+    },
+    {
+      "name": "ブラウン",
+      "hex": "#7a5a3a"
+    },
+    {
+      "name": "モスグリーン",
+      "hex": "#6b7a4a"
+    },
+    {
+      "name": "マスタード",
+      "hex": "#c9a14a"
+    },
+    {
+      "name": "ベージュ",
+      "hex": "#d8c3a5"
+    }
+  ],
+  "tops": [
+    "リネンブラウス",
+    "手編みカーディガン"
+  ],
+  "bottoms": [
+    "ロングスカート",
+    "ワイドパンツ"
+  ],
+  "shoes": [
+    "ショートブーツ",
+    "レザーサンダル"
+  ],
+  "accessories": [
+    "かごバッグ",
+    "刺繍の小物",
+    "ニット帽"
+  ],
+  "points": [
+    "素材感（リネン・コットン・ウール）を大切にする",
+    "重ね着は丈の違いを見せる",
+    "色はアースカラーで統一"
+  ],
+  "compatible": [
+    "ethnic",
+    "vintage",
+    "girly"
+  ],
+  "similar": [
+    "ethnic"
+  ],
+  "confusing": [
+    {
+      "id": "ethnic",
+      "difference": "民族衣装風は特定の地域の伝統衣装の要素を取り入れたもの、森ガールはナチュラル素材とゆったりした重ね着で素朴さを表現するものです。"
+    }
+  ],
+  "vrchatTips": [
+    "自然系ワールドや写真撮影に向いています",
+    "重ね着のレイヤーごとにメッシュを分けると、貫通が起きにくくなります"
+  ]
+}

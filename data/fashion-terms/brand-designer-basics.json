@@ -1,0 +1,67 @@
+{
+  "id": "brand-designer-basics",
+  "name": "ブランド・デザイナーの基礎知識",
+  "reading": "ぶらんど・でざいなーのきそちしき",
+  "aliases": [
+    "ファッションブランド"
+  ],
+  "summary": "ファッションブランドの種類（ハイブランド・デザイナーズ・ファストファッションなど）と、デザイナーの役割についての基礎知識です。",
+  "description": "ブランドには、高級品を扱うラグジュアリーブランド、デザイナーの個性を前面に出すデザイナーズブランド、手頃な価格で流行を素早く提供するファストファッション、特定の分野に特化したスポーツ・アウトドアブランドなどがあります。\nデザイナーはシーズンごとのコレクションでテーマを設定し、服を通じてメッセージを発信します。ブランドのクリエイティブディレクターが交代すると、デザインの方向性が大きく変わることもあります。",
+  "tags": [
+    "ブランド",
+    "デザイナー",
+    "知識"
+  ],
+  "attributes": {
+    "gender": [
+      "unisex"
+    ],
+    "formality": "both",
+    "era": "modern",
+    "level": "advanced",
+    "vrchat": false
+  },
+  "related": {
+    "styles": [
+      "high-fashion",
+      "mode"
+    ],
+    "terms": [],
+    "items": [],
+    "techniques": []
+  },
+  "sources": [
+    {
+      "title": "Fashion design（Wikipedia英語版）",
+      "url": "https://en.wikipedia.org/wiki/Fashion_design",
+      "publisher": "Wikipedia",
+      "accessedAt": "2026-12-06"
+    },
+    {
+      "title": "Fast fashion（Wikipedia英語版）",
+      "url": "https://en.wikipedia.org/wiki/Fast_fashion",
+      "publisher": "Wikipedia",
+      "accessedAt": "2026-12-06"
+    }
+  ],
+  "createdAt": "2026-12-06",
+  "updatedAt": "2026-12-06",
+  "verification": "source-linked",
+  "kind": "term",
+  "group": "culture",
+  "usage": [
+    "コレクションのテーマを知ると服の意図が分かる",
+    "ファストファッションとデザイナーズブランドを組み合わせる"
+  ],
+  "similarTerms": [
+    "haute-couture",
+    "pret-a-porter"
+  ],
+  "confusingTerms": [
+    {
+      "id": "haute-couture",
+      "difference": "オートクチュールは注文服の最高峰という「制度・カテゴリー」、ブランドは服を作る「会社・名前」です。"
+    }
+  ],
+  "vrchatUsage": "実在ブランドのロゴやデザインをそのまま衣装に使うと権利侵害になるおそれがあるため、オリジナルのデザインにします。"
+}

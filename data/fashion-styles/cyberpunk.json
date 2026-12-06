@@ -1,0 +1,132 @@
+{
+  "id": "cyberpunk",
+  "name": "サイバーパンク",
+  "reading": "さいばーぱんく",
+  "aliases": [
+    "サイバー系"
+  ],
+  "summary": "SF作品の退廃的な未来都市をイメージした、ネオンカラー・機械的な装飾・黒を組み合わせたスタイルです。",
+  "description": "高度な技術と荒廃した社会が共存するSFジャンル「サイバーパンク」の世界観をファッションで表現したものです。黒やレザーを基調に、ネオンカラー（蛍光の青・ピンク・緑）、ゴーグル、ホログラム素材、機械やケーブルを思わせる装飾、テックウェア的な機能ディテールを組み合わせます。\n現実のテックウェアと創作的な表現の中間に位置し、アバター衣装として特に人気があります。",
+  "tags": [
+    "SF",
+    "ネオン",
+    "近未来",
+    "黒"
+  ],
+  "attributes": {
+    "gender": [
+      "unisex"
+    ],
+    "formality": "casual",
+    "era": "fantasy",
+    "level": "advanced",
+    "vrchat": true
+  },
+  "related": {
+    "styles": [],
+    "terms": [
+      "leather"
+    ],
+    "items": [
+      "harness"
+    ],
+    "techniques": [
+      "material-unity",
+      "accent-color-usage",
+      "worldview-costume"
+    ]
+  },
+  "sources": [
+    {
+      "title": "Cyberpunk（Wikipedia英語版）",
+      "url": "https://en.wikipedia.org/wiki/Cyberpunk",
+      "publisher": "Wikipedia",
+      "accessedAt": "2026-12-06"
+    },
+    {
+      "title": "Cyberpunk derivatives（Wikipedia英語版）",
+      "url": "https://en.wikipedia.org/wiki/Cyberpunk_derivatives",
+      "publisher": "Wikipedia",
+      "accessedAt": "2026-12-06"
+    }
+  ],
+  "createdAt": "2026-12-06",
+  "updatedAt": "2026-12-06",
+  "verification": "source-linked",
+  "kind": "style",
+  "group": "subculture",
+  "history": "1980年代のSF小説や映画、日本のアニメ・漫画を通じてサイバーパンクの美学が確立され、その後クラブカルチャーやゲームを通じてファッションにも取り入れられました。",
+  "features": [
+    "黒＋ネオンカラー",
+    "ゴーグル・マスク・ケーブル風の装飾",
+    "光沢素材やホログラム素材"
+  ],
+  "silhouettes": [
+    "シャープなIライン",
+    "上半身にボリュームのあるジャケット＋細身パンツのYライン"
+  ],
+  "colors": [
+    {
+      "name": "ブラック",
+      "hex": "#0d0d12"
+    },
+    {
+      "name": "ネオンシアン",
+      "hex": "#00e5ff"
+    },
+    {
+      "name": "ネオンピンク",
+      "hex": "#ff2fa8"
+    },
+    {
+      "name": "パープル",
+      "hex": "#6a2cff"
+    },
+    {
+      "name": "シルバー",
+      "hex": "#c0c4c8"
+    }
+  ],
+  "tops": [
+    "テックジャケット",
+    "ハイネックインナー",
+    "レザージャケット"
+  ],
+  "bottoms": [
+    "テーパードカーゴパンツ",
+    "レザーパンツ"
+  ],
+  "shoes": [
+    "厚底ブーツ",
+    "ハイテクスニーカー"
+  ],
+  "accessories": [
+    "ゴーグル",
+    "マスク",
+    "ハーネス",
+    "発光アクセサリー"
+  ],
+  "points": [
+    "黒を7割以上にして、ネオンカラーは線や小面積で使う",
+    "光る素材は1か所に集中させる"
+  ],
+  "compatible": [
+    "techwear",
+    "sf-futuristic",
+    "punk"
+  ],
+  "similar": [
+    "techwear",
+    "sf-futuristic"
+  ],
+  "confusing": [
+    {
+      "id": "sf-futuristic",
+      "difference": "SF・近未来は清潔で明るい未来像も含むのに対し、サイバーパンクは退廃的で暗い都市が前提です。"
+    }
+  ],
+  "vrchatTips": [
+    "エミッション（発光）マテリアルでネオンを表現すると、暗いワールドで映えます",
+    "光る面積が大きすぎると画面がうるさくなるので、ラインや縁取りで使います"
+  ]
+}

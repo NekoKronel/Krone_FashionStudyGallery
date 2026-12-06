@@ -1,0 +1,65 @@
+{
+  "id": "choker",
+  "name": "チョーカー",
+  "reading": "ちょーかー",
+  "aliases": [],
+  "summary": "首にぴったり沿うように巻く、短い首飾りです。",
+  "description": "首に密着する短いアクセサリーで、レース、ベルベット、レザー、金属などで作られます。ゴシック、パンク、地雷系、Y2Kなどで定番のアイテムです。",
+  "tags": [
+    "アクセサリー",
+    "ゴシック",
+    "首元"
+  ],
+  "attributes": {
+    "gender": [
+      "unisex"
+    ],
+    "formality": "casual",
+    "era": "modern",
+    "level": "beginner",
+    "vrchat": true
+  },
+  "related": {
+    "styles": [
+      "gothic",
+      "jirai-kei",
+      "punk"
+    ],
+    "terms": [
+      "lace",
+      "velvet"
+    ],
+    "items": [],
+    "techniques": [
+      "accessory-usage",
+      "accessory-genre-adjust"
+    ]
+  },
+  "sources": [
+    {
+      "title": "Choker（Wikipedia英語版）",
+      "url": "https://en.wikipedia.org/wiki/Choker",
+      "publisher": "Wikipedia",
+      "accessedAt": "2026-12-06"
+    }
+  ],
+  "createdAt": "2026-12-06",
+  "updatedAt": "2026-12-06",
+  "verification": "source-linked",
+  "kind": "item",
+  "group": "accessory",
+  "usage": [
+    "黒のレースチョーカーでゴシックに",
+    "ネックレスと重ね付け"
+  ],
+  "similarTerms": [
+    "necklace"
+  ],
+  "confusingTerms": [
+    {
+      "id": "necklace",
+      "difference": "ネックレスは垂れ下がるもの、チョーカーは首に沿うものです。"
+    }
+  ],
+  "vrchatUsage": "首に沿うパーツは首のボーンに合わせてウェイトを付けると、首を回しても浮きにくいです。"
+}

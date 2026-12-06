@@ -1,0 +1,136 @@
+{
+  "id": "preppy",
+  "name": "プレッピー",
+  "reading": "ぷれっぴー",
+  "aliases": [
+    "プレップスタイル"
+  ],
+  "summary": "アメリカの名門私立校の学生をイメージした、ブレザーやポロシャツ、チェック柄を使った明るく上品なスタイルです。",
+  "description": "大学進学準備校（プレパラトリースクール）の学生の装いに由来するスタイルで、トラッドを土台にしつつ、明るい色使いや重ね着、肩に掛けたニットなどの若々しい要素を加えます。\n制服風のコーディネートにも通じ、学生らしさ・育ちの良さ・スポーティさを同時に表現できます。",
+  "tags": [
+    "学生",
+    "制服",
+    "アメリカ",
+    "チェック"
+  ],
+  "attributes": {
+    "gender": [
+      "unisex"
+    ],
+    "formality": "casual",
+    "era": "classic",
+    "level": "beginner",
+    "vrchat": true
+  },
+  "related": {
+    "styles": [],
+    "terms": [
+      "pleats",
+      "layered"
+    ],
+    "items": [
+      "pleated-skirt",
+      "loafers",
+      "sweater",
+      "tailored-jacket"
+    ],
+    "techniques": [
+      "collar-sleeve-hem",
+      "accent-color-usage"
+    ]
+  },
+  "sources": [
+    {
+      "title": "Preppy（Wikipedia英語版）",
+      "url": "https://en.wikipedia.org/wiki/Preppy",
+      "publisher": "Wikipedia",
+      "accessedAt": "2026-12-06"
+    },
+    {
+      "title": "The Official Preppy Handbook（Wikipedia英語版）",
+      "url": "https://en.wikipedia.org/wiki/The_Official_Preppy_Handbook",
+      "publisher": "Wikipedia",
+      "accessedAt": "2026-12-06"
+    }
+  ],
+  "createdAt": "2026-12-06",
+  "updatedAt": "2026-12-06",
+  "verification": "source-linked",
+  "kind": "style",
+  "group": "casual",
+  "history": "20世紀半ばのアメリカ東海岸の学生の服装が起源です。1980年代には書籍などを通じて「プレッピー」という言葉が広く知られるようになり、その後も周期的にリバイバルしています。",
+  "features": [
+    "ブレザー・ポロシャツ・ケーブルニット",
+    "チェックやストライプ、明るい色の組み合わせ",
+    "重ね着や肩掛けニットなど遊び心のある着方"
+  ],
+  "silhouettes": [
+    "Iライン",
+    "ジャストサイズのトップス＋プリーツスカートやチノ"
+  ],
+  "colors": [
+    {
+      "name": "ネイビー",
+      "hex": "#1f2a44"
+    },
+    {
+      "name": "ホワイト",
+      "hex": "#f7f7f5"
+    },
+    {
+      "name": "グリーン",
+      "hex": "#2f6b4a"
+    },
+    {
+      "name": "レッド",
+      "hex": "#b23a3a"
+    },
+    {
+      "name": "イエロー",
+      "hex": "#e3c14d"
+    }
+  ],
+  "tops": [
+    "ポロシャツ",
+    "ブレザー",
+    "ケーブルニット",
+    "ボタンダウンシャツ"
+  ],
+  "bottoms": [
+    "プリーツスカート",
+    "チノパン",
+    "ショートパンツ"
+  ],
+  "shoes": [
+    "ローファー",
+    "デッキシューズ"
+  ],
+  "accessories": [
+    "ハイソックス",
+    "トートバッグ",
+    "カチューシャ"
+  ],
+  "points": [
+    "ネイビーを軸に、差し色として赤・緑・黄を使う",
+    "襟付きシャツの上にニットを重ねて襟を見せる",
+    "靴下やカチューシャで学生らしさを演出"
+  ],
+  "compatible": [
+    "trad",
+    "girly",
+    "classical"
+  ],
+  "similar": [
+    "trad"
+  ],
+  "confusing": [
+    {
+      "id": "trad",
+      "difference": "トラッドはより大人っぽく落ち着いた正統派、プレッピーは若々しく色使いが明るいのが違いです。"
+    }
+  ],
+  "vrchatTips": [
+    "制服風アバター衣装と相性が良く、エンブレムやチェック柄で世界観を作れます",
+    "ハイソックスやローファーは足元の印象を大きく左右します"
+  ]
+}

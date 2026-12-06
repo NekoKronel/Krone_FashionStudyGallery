@@ -1,0 +1,83 @@
+{
+  "id": "collar-sleeve-hem",
+  "name": "襟・袖・裾の見せ方",
+  "reading": "えり・そで・すそのみせかた",
+  "aliases": [
+    "3首見せ",
+    "襟袖裾"
+  ],
+  "summary": "襟・袖口・裾の見せ方を工夫して、きちんと感や抜け感、重ね着のアクセントを作る方法です。",
+  "description": "服の「端」にあたる襟・袖口・裾は、コーディネートの印象を大きく左右します。シャツの襟をニットから出す、袖をまくって手首を見せる、パンツの裾をロールアップして足首を見せる（首・手首・足首の「3首」を見せる）などで、抜け感や軽さが生まれます。",
+  "tags": [
+    "レイヤード",
+    "抜け感",
+    "初心者"
+  ],
+  "attributes": {
+    "gender": [
+      "unisex"
+    ],
+    "formality": "casual",
+    "era": "modern",
+    "level": "beginner",
+    "vrchat": true
+  },
+  "related": {
+    "styles": [
+      "preppy",
+      "french-casual"
+    ],
+    "terms": [
+      "nukekan"
+    ],
+    "items": [
+      "shirt",
+      "sweater",
+      "mock-neck"
+    ],
+    "techniques": [
+      "inner-showing"
+    ]
+  },
+  "sources": [
+    {
+      "title": "Collar (clothing)（Wikipedia英語版）",
+      "url": "https://en.wikipedia.org/wiki/Collar_(clothing)",
+      "publisher": "Wikipedia",
+      "accessedAt": "2026-12-06"
+    },
+    {
+      "title": "Cuff（Wikipedia英語版）",
+      "url": "https://en.wikipedia.org/wiki/Cuff",
+      "publisher": "Wikipedia",
+      "accessedAt": "2026-12-06"
+    }
+  ],
+  "createdAt": "2026-12-06",
+  "updatedAt": "2026-12-06",
+  "verification": "source-linked",
+  "kind": "technique",
+  "group": "layered",
+  "whatIs": "服の端の処理で印象を調整する技法です。",
+  "howTo": [
+    "シャツの襟をニットやジャケットの外に出す",
+    "袖をまくる、またはインナーの袖口をのぞかせる",
+    "パンツの裾をロールアップする、またはくるぶしの見える丈を選ぶ",
+    "裾をすべてインするか、前だけインするかで印象を変える"
+  ],
+  "why": "首・手首・足首は体の中で細い部分なので、そこが見えると全体がすっきり軽やかに見えます。端の処理は面積が小さいため、取り入れやすいのも利点です。",
+  "goodExamples": [
+    "ニットの上にシャツの襟を出す",
+    "袖をまくって腕時計を見せる",
+    "パンツをロールアップして足首を見せる"
+  ],
+  "badExamples": [
+    "すべての端を隠して重たく見える（冬場など意図している場合は別）"
+  ],
+  "combinations": [
+    "シャツ＋ニットベスト（襟と裾を見せる）",
+    "前だけインして脚長に"
+  ],
+  "vrchat": "袖や裾の端を少し折り返した形にモデリングすると、こなれた印象の衣装になります。",
+  "palettes": []
+}

@@ -1,0 +1,78 @@
+{
+  "id": "decoration-density",
+  "name": "装飾の密度と配置",
+  "reading": "そうしょくのみつどとはいち",
+  "aliases": [
+    "装飾のバランス"
+  ],
+  "summary": "フリル・リボン・刺繍・スタッズなどの装飾を、どこにどれだけ置くかを考えて、まとまりを作る方法です。",
+  "description": "装飾が多いジャンル（ロリータ、ゴシック、ファンタジー、パンクなど）では、装飾の量と配置がコーデの完成度を左右します。装飾を集中させる場所と、休ませる（装飾を減らす）場所を作ることで、主役がはっきりし、まとまりが出ます。",
+  "tags": [
+    "装飾",
+    "上級者",
+    "ロリータ",
+    "ファンタジー"
+  ],
+  "attributes": {
+    "gender": [
+      "unisex"
+    ],
+    "formality": "casual",
+    "era": "modern",
+    "level": "advanced",
+    "vrchat": true
+  },
+  "related": {
+    "styles": [
+      "lolita",
+      "gothic",
+      "fantasy",
+      "punk"
+    ],
+    "terms": [
+      "frill",
+      "ribbon",
+      "lace",
+      "embroidery"
+    ],
+    "items": [],
+    "techniques": [
+      "main-item",
+      "theme-unity"
+    ]
+  },
+  "sources": [
+    {
+      "title": "Ornament (art)（Wikipedia英語版）",
+      "url": "https://en.wikipedia.org/wiki/Ornament_(art)",
+      "publisher": "Wikipedia",
+      "accessedAt": "2026-12-06"
+    }
+  ],
+  "createdAt": "2026-12-06",
+  "updatedAt": "2026-12-06",
+  "verification": "source-linked",
+  "kind": "technique",
+  "group": "accessory",
+  "whatIs": "装飾の「密」と「疎」を配置して、視線の誘導とまとまりを作る技法です。",
+  "howTo": [
+    "装飾を集中させる場所（顔まわり、ウエスト、裾など）を決める",
+    "装飾の少ない「休み」の場所を作る",
+    "装飾の種類（フリル、リボン、レースなど）は2〜3種類に絞る",
+    "左右対称にするとクラシックに、非対称にするとモードな印象に"
+  ],
+  "why": "すべてに装飾があると、視線がどこにも定まらず、ごちゃごちゃした印象になります。密と疎のメリハリがあることで、装飾が引き立ちます。",
+  "goodExamples": [
+    "襟元とスカートの裾にフリルを集中し、胴体はシンプルに",
+    "肩とベルトにスタッズを集中"
+  ],
+  "badExamples": [
+    "全身のすべての部分に違う種類の装飾がある"
+  ],
+  "combinations": [
+    "ロリータ：ヘッドドレス・胸元・裾に装飾",
+    "ファンタジー：肩当てとベルトに金属装飾"
+  ],
+  "vrchat": "装飾はポリゴン数とマテリアル数を増やすため、見える場所に集中させることは負荷対策にもなります。",
+  "palettes": []
+}

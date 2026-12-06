@@ -1,0 +1,62 @@
+{
+  "id": "tweed",
+  "name": "ツイード",
+  "reading": "ついーど",
+  "aliases": [],
+  "summary": "太い羊毛の糸を織った、ざっくりとした風合いの厚手の生地です。",
+  "description": "スコットランドやアイルランドが発祥とされる、太い羊毛の糸を使った厚手で丈夫な織物です。色の混ざった糸による複雑な表情と、ざらっとした質感が特徴で、ジャケット、コート、スカート、ハンチングなどに使われます。",
+  "tags": [
+    "素材",
+    "トラッド",
+    "秋冬"
+  ],
+  "attributes": {
+    "gender": [
+      "unisex"
+    ],
+    "formality": "both",
+    "era": "classic",
+    "level": "intermediate",
+    "vrchat": false
+  },
+  "related": {
+    "styles": [
+      "trad",
+      "classical"
+    ],
+    "terms": [],
+    "items": [
+      "tailored-jacket"
+    ],
+    "techniques": [
+      "texture-unity"
+    ]
+  },
+  "sources": [
+    {
+      "title": "Tweed (cloth)（Wikipedia英語版）",
+      "url": "https://en.wikipedia.org/wiki/Tweed_(cloth)",
+      "publisher": "Wikipedia",
+      "accessedAt": "2026-12-06"
+    }
+  ],
+  "createdAt": "2026-12-06",
+  "updatedAt": "2026-12-06",
+  "verification": "source-linked",
+  "kind": "term",
+  "group": "material",
+  "usage": [
+    "ツイードジャケットでトラッドに",
+    "ツイードのスカートでクラシカルに"
+  ],
+  "similarTerms": [
+    "wool"
+  ],
+  "confusingTerms": [
+    {
+      "id": "wool",
+      "difference": "ウールは繊維の名前、ツイードはそのウールで織った生地の種類です。"
+    }
+  ],
+  "vrchatUsage": "ツイードの混色の糸感は高解像度のテクスチャが必要で、遠目では単色でも構いません。"
+}

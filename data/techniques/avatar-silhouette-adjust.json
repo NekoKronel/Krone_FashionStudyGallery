@@ -1,0 +1,82 @@
+{
+  "id": "avatar-silhouette-adjust",
+  "name": "服のシルエット調整",
+  "reading": "ふくのしるえっとちょうせい",
+  "aliases": [
+    "衣装の形の調整",
+    "シェイプキー調整"
+  ],
+  "summary": "アバター衣装のシルエットを、ボーンの調整・シェイプキー・物理設定などで整える方法です。",
+  "description": "アバター衣装は、着せ替えたときに体と服の貫通、服の浮き、動いたときの破綻が起きることがあります。ボーンのスケールや位置、シェイプキー（ブレンドシェイプ）、PhysBonesなどの揺れの設定を調整して、自然なシルエットを作ります。",
+  "tags": [
+    "VRChat",
+    "アバター改変",
+    "シルエット",
+    "中級者"
+  ],
+  "attributes": {
+    "gender": [
+      "unisex"
+    ],
+    "formality": "casual",
+    "era": "fantasy",
+    "level": "intermediate",
+    "vrchat": true
+  },
+  "related": {
+    "styles": [
+      "fantasy"
+    ],
+    "terms": [
+      "silhouette-balance",
+      "drape"
+    ],
+    "items": [
+      "cape"
+    ],
+    "techniques": [
+      "avatar-body-type",
+      "accessory-placement"
+    ]
+  },
+  "sources": [
+    {
+      "title": "Avatars（VRChat Creator Documentation）",
+      "url": "https://creators.vrchat.com/avatars/",
+      "publisher": "VRChat",
+      "accessedAt": "2026-12-06"
+    },
+    {
+      "title": "PhysBones（VRChat Creator Documentation）",
+      "url": "https://creators.vrchat.com/common-components/physbones/",
+      "publisher": "VRChat",
+      "accessedAt": "2026-12-06"
+    }
+  ],
+  "createdAt": "2026-12-06",
+  "updatedAt": "2026-12-06",
+  "verification": "source-linked",
+  "kind": "technique",
+  "group": "vrchat",
+  "whatIs": "3Dの衣装の形を、アバターの体と動きに合わせて調整する技法です。",
+  "howTo": [
+    "着せた状態で、静止時の貫通や浮きを確認する",
+    "衣装に用意されたシェイプキーで、体型に合わせて調整する",
+    "スカートやマントなど揺れものは、揺れの強さとコライダー（衝突判定）を設定する",
+    "腕を上げる、座る、歩くなどの動作で破綻がないか確認する"
+  ],
+  "why": "現実の服と違い、3Dの衣装は体と別のメッシュなので、調整しないと貫通や浮きが起きます。調整によって、現実の服のような自然な見た目に近づけられます。",
+  "goodExamples": [
+    "スカートにコライダーを設定し、脚の貫通を防ぐ",
+    "シェイプキーで胸やお腹の形に衣装を合わせる"
+  ],
+  "badExamples": [
+    "揺れものの揺れが強すぎて、体を貫通したり不自然に跳ねたりする"
+  ],
+  "combinations": [
+    "マント＋コライダー",
+    "ロングスカート＋PhysBones"
+  ],
+  "vrchat": "調整後は、パフォーマンスランク（負荷の目安）も確認すると、ほかのユーザーにも見てもらいやすくなります。",
+  "palettes": []
+}

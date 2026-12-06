@@ -1,0 +1,60 @@
+{
+  "id": "backpack",
+  "name": "リュック",
+  "reading": "りゅっく",
+  "aliases": [
+    "バックパック",
+    "リュックサック"
+  ],
+  "summary": "両肩で背負うタイプのバッグで、たくさんの荷物を運べます。",
+  "description": "両肩のストラップで背負うバッグで、荷物の重さが分散されるため疲れにくいのが特徴です。アウトドアやスポーツ由来のものが多く、ストリートやテックウェアのコーディネートにも使われます。",
+  "tags": [
+    "バッグ",
+    "アウトドア"
+  ],
+  "attributes": {
+    "gender": [
+      "unisex"
+    ],
+    "formality": "casual",
+    "era": "modern",
+    "level": "beginner",
+    "vrchat": true
+  },
+  "related": {
+    "styles": [
+      "techwear",
+      "casual"
+    ],
+    "terms": [],
+    "items": [],
+    "techniques": [
+      "bag-balance"
+    ]
+  },
+  "sources": [
+    {
+      "title": "Backpack（Wikipedia英語版）",
+      "url": "https://en.wikipedia.org/wiki/Backpack",
+      "publisher": "Wikipedia",
+      "accessedAt": "2026-12-06"
+    }
+  ],
+  "createdAt": "2026-12-06",
+  "updatedAt": "2026-12-06",
+  "verification": "source-linked",
+  "kind": "item",
+  "group": "bag",
+  "usage": [
+    "テックウェアに機能的なリュック",
+    "きれいめなコーデにはレザーのリュック"
+  ],
+  "similarTerms": [],
+  "confusingTerms": [
+    {
+      "id": "shoulder-bag",
+      "difference": "ショルダーバッグは片方の肩、リュックは両肩で背負います。"
+    }
+  ],
+  "vrchatUsage": "背中の小物は後ろ姿の印象を大きく変えます。"
+}

@@ -1,0 +1,65 @@
+{
+  "id": "silhouette-balance",
+  "name": "シルエットバランス",
+  "reading": "しるえっとばらんす",
+  "aliases": [
+    "ボリュームバランス"
+  ],
+  "summary": "服全体の輪郭（シルエット）の、上下や前後のボリュームの釣り合いのことです。",
+  "description": "トップスとボトムスのボリューム、丈の長さ、重心の位置などの組み合わせで生まれる全体の形の釣り合いを指します。「上がゆったりなら下は細く」などの基本を押さえると、体型に関係なくまとまった印象になります。A・I・X・Yなどのアルファベットで分類されることが多いです。",
+  "tags": [
+    "シルエット",
+    "初心者",
+    "バランス"
+  ],
+  "attributes": {
+    "gender": [
+      "unisex"
+    ],
+    "formality": "casual",
+    "era": "modern",
+    "level": "beginner",
+    "vrchat": true
+  },
+  "related": {
+    "styles": [
+      "casual",
+      "simple-casual"
+    ],
+    "terms": [],
+    "items": [],
+    "techniques": [
+      "volume-balance",
+      "center-of-gravity"
+    ]
+  },
+  "sources": [
+    {
+      "title": "Silhouette (clothing)（Wikipedia英語版）",
+      "url": "https://en.wikipedia.org/wiki/Silhouette_(clothing)",
+      "publisher": "Wikipedia",
+      "accessedAt": "2026-12-06"
+    }
+  ],
+  "createdAt": "2026-12-06",
+  "updatedAt": "2026-12-06",
+  "verification": "source-linked",
+  "diagram": "balance",
+  "kind": "term",
+  "group": "jargon",
+  "usage": [
+    "ビッグトップスには細身のパンツでシルエットバランスを取る",
+    "ロングスカートには短め丈のトップス"
+  ],
+  "similarTerms": [
+    "a-line",
+    "i-line"
+  ],
+  "confusingTerms": [
+    {
+      "id": "oversize",
+      "difference": "オーバーサイズは服の大きさ、シルエットバランスは全体の組み合わせの釣り合いを指します。"
+    }
+  ],
+  "vrchatUsage": "アバターの頭身（等身）によって最適なバランスが変わるので、鏡や写真で全身を確認します。"
+}

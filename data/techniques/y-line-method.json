@@ -1,0 +1,75 @@
+{
+  "id": "y-line-method",
+  "name": "Yラインの作り方",
+  "reading": "わいらいんのつくりかた",
+  "aliases": [],
+  "summary": "上半身にボリュームを持たせ、下半身を細くまとめて、Yラインを作る方法です。",
+  "description": "ビッグシルエットのトップスや肩の張ったジャケット、ボリュームのあるアウターに、スキニーパンツやテーパードパンツ、タイトスカートを合わせます。脚が細く長く見え、ストリートやモード、ミリタリーなどで多用されます。",
+  "tags": [
+    "シルエット",
+    "Yライン",
+    "ストリート"
+  ],
+  "attributes": {
+    "gender": [
+      "unisex"
+    ],
+    "formality": "casual",
+    "era": "modern",
+    "level": "beginner",
+    "vrchat": true
+  },
+  "related": {
+    "styles": [
+      "street",
+      "mode-street",
+      "military"
+    ],
+    "terms": [
+      "y-line",
+      "oversize"
+    ],
+    "items": [
+      "hoodie",
+      "ma-1"
+    ],
+    "techniques": [
+      "volume-balance",
+      "oversize-styling"
+    ]
+  },
+  "sources": [
+    {
+      "title": "Silhouette (clothing)（Wikipedia英語版）",
+      "url": "https://en.wikipedia.org/wiki/Silhouette_(clothing)",
+      "publisher": "Wikipedia",
+      "accessedAt": "2026-12-06"
+    }
+  ],
+  "createdAt": "2026-12-06",
+  "updatedAt": "2026-12-06",
+  "verification": "source-linked",
+  "diagram": "y-line",
+  "kind": "technique",
+  "group": "silhouette",
+  "whatIs": "上を大きく、下を細くすることで逆三角形のシルエットを作る技法です。",
+  "howTo": [
+    "ボリュームのあるトップスやアウターを選ぶ",
+    "ボトムスは細身のもの（スキニー、テーパード、タイトスカート）にする",
+    "靴はすっきりしたものか、あえてボリュームのあるスニーカーでバランスを取る"
+  ],
+  "why": "上半身のボリュームとの対比で、脚が実際より細く長く見えます。肩幅が強調されるため、力強い印象も生まれます。",
+  "goodExamples": [
+    "ビッグパーカー＋スキニーパンツ",
+    "MA-1＋スラックス"
+  ],
+  "badExamples": [
+    "ボリュームのあるトップス＋ワイドパンツ（全身が膨らんで見える）"
+  ],
+  "combinations": [
+    "オーバーサイズのニット＋タイトスカート",
+    "肩の張ったジャケット＋細身のパンツ"
+  ],
+  "vrchat": "肩パーツや大きな襟のある衣装は、Yラインで力強いキャラクター性を出せます。",
+  "palettes": []
+}

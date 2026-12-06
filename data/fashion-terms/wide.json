@@ -1,0 +1,64 @@
+{
+  "id": "wide",
+  "name": "ワイド",
+  "reading": "わいど",
+  "aliases": [
+    "ワイドシルエット"
+  ],
+  "summary": "幅が広く、ゆったりとした形のことで、主にパンツに使われます。",
+  "description": "太ももから裾まで幅が広いシルエットを指し、ワイドパンツが代表的です。体型を拾いにくく、リラックス感とトレンド感を出せます。トップスをコンパクトにまとめるとバランスが取りやすくなります。",
+  "tags": [
+    "シルエット",
+    "パンツ"
+  ],
+  "attributes": {
+    "gender": [
+      "unisex"
+    ],
+    "formality": "casual",
+    "era": "modern",
+    "level": "beginner",
+    "vrchat": true
+  },
+  "related": {
+    "styles": [
+      "korean-street",
+      "street"
+    ],
+    "terms": [],
+    "items": [
+      "wide-pants"
+    ],
+    "techniques": [
+      "volume-balance"
+    ]
+  },
+  "sources": [
+    {
+      "title": "Palazzo pants（Wikipedia英語版）",
+      "url": "https://en.wikipedia.org/wiki/Palazzo_pants",
+      "publisher": "Wikipedia",
+      "accessedAt": "2026-12-06"
+    }
+  ],
+  "createdAt": "2026-12-06",
+  "updatedAt": "2026-12-06",
+  "verification": "source-linked",
+  "kind": "term",
+  "group": "silhouette",
+  "usage": [
+    "ワイドパンツ＋短め丈のトップス",
+    "ワイドデニムでストリートな印象に"
+  ],
+  "similarTerms": [
+    "oversize",
+    "flare"
+  ],
+  "confusingTerms": [
+    {
+      "id": "tapered",
+      "difference": "テーパードは裾に向かって細くなる形、ワイドは裾まで太いままの形です。"
+    }
+  ],
+  "vrchatUsage": "ワイドパンツは脚の動きで布が交差しやすいため、内股部分のウェイトに注意します。"
+}

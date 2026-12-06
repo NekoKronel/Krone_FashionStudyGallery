@@ -1,0 +1,133 @@
+{
+  "id": "medieval-european",
+  "name": "中世ヨーロッパ風",
+  "reading": "ちゅうせいよーろっぱふう",
+  "aliases": [
+    "中世風",
+    "ミディーバル"
+  ],
+  "summary": "中世ヨーロッパの庶民や貴族の服装を参考にした、チュニックやドレス、マントを使ったスタイルです。",
+  "description": "おおむね5〜15世紀頃のヨーロッパの服装を参考にしたスタイルで、チュニック、ガウン、コット、マント、フード、革のベルトやブーツなどが代表的です。身分によって素材や色が大きく異なり、庶民は麻や羊毛の素朴な服、貴族は染色された高価な布や毛皮を使いました。\nファンタジー作品の衣装の土台となることが多く、時代考証を意識すると説得力のある衣装になります。",
+  "tags": [
+    "中世",
+    "歴史衣装",
+    "ヨーロッパ"
+  ],
+  "attributes": {
+    "gender": [
+      "unisex"
+    ],
+    "formality": "both",
+    "era": "classic",
+    "level": "advanced",
+    "vrchat": true
+  },
+  "related": {
+    "styles": [],
+    "terms": [
+      "linen",
+      "wool",
+      "fashion-history"
+    ],
+    "items": [
+      "cape",
+      "belt"
+    ],
+    "techniques": [
+      "worldview-costume",
+      "texture-unity"
+    ]
+  },
+  "sources": [
+    {
+      "title": "English medieval clothing（Wikipedia英語版）",
+      "url": "https://en.wikipedia.org/wiki/English_medieval_clothing",
+      "publisher": "Wikipedia",
+      "accessedAt": "2026-12-06"
+    },
+    {
+      "title": "1100–1200 in European fashion（Wikipedia英語版）",
+      "url": "https://en.wikipedia.org/wiki/1100%E2%80%931200_in_European_fashion",
+      "publisher": "Wikipedia",
+      "accessedAt": "2026-12-06"
+    }
+  ],
+  "createdAt": "2026-12-06",
+  "updatedAt": "2026-12-06",
+  "verification": "source-linked",
+  "kind": "style",
+  "group": "fantasy",
+  "history": "中世ヨーロッパでは長い期間の中で服装が大きく変化しました。初期はゆったりしたチュニック型が中心で、後期になると体に沿った仕立ての服が発達しました。",
+  "features": [
+    "チュニックやガウンなどの長い衣服",
+    "麻・羊毛・革などの天然素材",
+    "身分による素材・色の違い"
+  ],
+  "silhouettes": [
+    "ゆったりしたIライン",
+    "ウエストをベルトで締めたXライン"
+  ],
+  "colors": [
+    {
+      "name": "生成り",
+      "hex": "#efe6d2"
+    },
+    {
+      "name": "ブラウン",
+      "hex": "#6b4a32"
+    },
+    {
+      "name": "フォレストグリーン",
+      "hex": "#2f5a3a"
+    },
+    {
+      "name": "ワイン",
+      "hex": "#6b2235"
+    },
+    {
+      "name": "ダークブルー",
+      "hex": "#2a3a6b"
+    }
+  ],
+  "tops": [
+    "チュニック",
+    "リネンシャツ",
+    "ボディス"
+  ],
+  "bottoms": [
+    "ホーズ（タイツ状の脚衣）",
+    "ロングスカート"
+  ],
+  "shoes": [
+    "革のブーツ",
+    "ターンシューズ"
+  ],
+  "accessories": [
+    "フード",
+    "マント",
+    "革のベルト",
+    "ポーチ"
+  ],
+  "points": [
+    "素材を天然素材風にそろえる",
+    "役割（農民・騎士・貴族）によって色と装飾の量を変える"
+  ],
+  "compatible": [
+    "fantasy",
+    "adventurer",
+    "wizard"
+  ],
+  "similar": [
+    "fantasy"
+  ],
+  "confusing": [
+    {
+      "id": "fantasy",
+      "difference": "ファンタジーは歴史を自由にアレンジ、中世ヨーロッパ風は史実の服装を参考にした再現寄りの表現です。"
+    }
+  ],
+  "vrchatTips": [
+    "リネンやウールの質感は粗めのノーマルマップで表現します",
+    "ゆったりした服はポリゴンの破綻が少なく、アバターに着せやすいです"
+  ]
+}

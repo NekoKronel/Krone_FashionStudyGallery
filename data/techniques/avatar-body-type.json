@@ -1,0 +1,75 @@
+{
+  "id": "avatar-body-type",
+  "name": "アバターの体型に合う服装の考え方",
+  "reading": "あばたーのたいけいにあうふくそうのかんがえかた",
+  "aliases": [
+    "アバター体型とシルエット"
+  ],
+  "summary": "アバターの頭身・体型・プロポーションに合わせて、似合うシルエットや丈を選ぶ考え方です。",
+  "description": "アバターは現実の人間よりも頭が大きい、脚が長い、体が細いなど、デフォルメされたプロポーションのものが多くあります。そのため、現実の着こなしのルールをそのまま当てはめるのではなく、アバターの頭身に合わせて、ボリュームや丈の位置を調整する必要があります。",
+  "tags": [
+    "VRChat",
+    "アバター",
+    "体型",
+    "初心者"
+  ],
+  "attributes": {
+    "gender": [
+      "unisex"
+    ],
+    "formality": "casual",
+    "era": "fantasy",
+    "level": "beginner",
+    "vrchat": true
+  },
+  "related": {
+    "styles": [
+      "genderless",
+      "unisex-style"
+    ],
+    "terms": [
+      "silhouette-balance"
+    ],
+    "items": [],
+    "techniques": [
+      "volume-balance",
+      "center-of-gravity",
+      "avatar-silhouette-adjust"
+    ]
+  },
+  "sources": [
+    {
+      "title": "Avatars（VRChat Creator Documentation）",
+      "url": "https://creators.vrchat.com/avatars/",
+      "publisher": "VRChat",
+      "accessedAt": "2026-12-06"
+    }
+  ],
+  "createdAt": "2026-12-06",
+  "updatedAt": "2026-12-06",
+  "verification": "source-linked",
+  "diagram": "balance",
+  "kind": "technique",
+  "group": "vrchat",
+  "whatIs": "アバターのプロポーションを観察し、そこに合うシルエットと丈を選ぶ考え方です。",
+  "howTo": [
+    "アバターの頭身（頭の大きさと全身の比率）を確認する",
+    "頭が大きいアバターは、足元にボリュームを置いて重心を安定させる",
+    "脚の長いアバターは、ハイウエストやロング丈のボトムスで長さを生かす",
+    "華奢なアバターはオーバーサイズで可愛らしさを、高頭身のアバターはIラインでスタイルの良さを強調する"
+  ],
+  "why": "服のシルエットは体のプロポーションとの関係で見え方が決まります。アバターの特徴的なプロポーションに合わせることで、魅力を最大限に引き出せます。",
+  "goodExamples": [
+    "低頭身アバター＋厚底ブーツ＋ゆったりしたトップス",
+    "高頭身アバター＋ロングコート＋細身のパンツ"
+  ],
+  "badExamples": [
+    "低頭身アバターにロングコートを着せて、脚が見えなくなる"
+  ],
+  "combinations": [
+    "低頭身：Aライン＋ボリュームのある靴",
+    "高頭身：Iライン＋ロング丈"
+  ],
+  "vrchat": "衣装の対応アバターを確認し、未対応のアバターに着せる場合は、ボーンの位置やシェイプキーで体型に合わせる調整が必要です。",
+  "palettes": []
+}

@@ -1,0 +1,73 @@
+{
+  "id": "accessory-usage",
+  "name": "アクセサリーの使い方",
+  "reading": "あくせさりーのつかいかた",
+  "aliases": [
+    "アクセの付け方"
+  ],
+  "summary": "ネックレス・ピアス・リング・ブレスレットなどを、量や素材をそろえて効果的に使う方法です。",
+  "description": "アクセサリーは小さな面積でもコーデの印象を変えられるアイテムです。ゴールドとシルバーをそろえる、大ぶりなものは1点に絞る、顔まわり・手元のどちらを主役にするか決める、などのルールで、まとまりのある使い方ができます。",
+  "tags": [
+    "小物",
+    "アクセサリー",
+    "初心者"
+  ],
+  "attributes": {
+    "gender": [
+      "unisex"
+    ],
+    "formality": "casual",
+    "era": "modern",
+    "level": "beginner",
+    "vrchat": true
+  },
+  "related": {
+    "styles": [
+      "minimal",
+      "mode"
+    ],
+    "terms": [],
+    "items": [
+      "necklace",
+      "choker"
+    ],
+    "techniques": [
+      "decoration-density",
+      "accessory-placement"
+    ]
+  },
+  "sources": [
+    {
+      "title": "Jewellery（Wikipedia英語版）",
+      "url": "https://en.wikipedia.org/wiki/Jewellery",
+      "publisher": "Wikipedia",
+      "accessedAt": "2026-12-06"
+    }
+  ],
+  "createdAt": "2026-12-06",
+  "updatedAt": "2026-12-06",
+  "verification": "source-linked",
+  "kind": "technique",
+  "group": "accessory",
+  "whatIs": "アクセサリーの素材・量・配置を調整して、コーデを仕上げる技法です。",
+  "howTo": [
+    "金属の色（ゴールド／シルバー）を全身でそろえる",
+    "主役となるアクセサリーを1点決め、ほかは控えめにする",
+    "首元が開いた服にはネックレス、詰まった服にはピアスやイヤリングで調整",
+    "服装がシンプルなほど、アクセサリーで個性を出しやすい"
+  ],
+  "why": "金属の色や大きさがそろっていると統一感があり、主役が1点に決まっていると視線がそこに集まり、メリハリが出ます。",
+  "goodExamples": [
+    "シンプルなニットに大ぶりのピアスを1点",
+    "シルバーのリングとブレスレットで統一"
+  ],
+  "badExamples": [
+    "ゴールドとシルバー、大ぶりのものを何個も付けて、まとまりがない"
+  ],
+  "combinations": [
+    "華奢なネックレスの重ね付け（細いもの同士）",
+    "モノトーン＋シルバーアクセサリー"
+  ],
+  "vrchat": "アクセサリーは別パーツで作ると、ほかの衣装にも付け替えて使えます。",
+  "palettes": []
+}

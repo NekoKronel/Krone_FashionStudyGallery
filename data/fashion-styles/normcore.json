@@ -1,0 +1,118 @@
+{
+  "id": "normcore",
+  "name": "ノームコア",
+  "reading": "のーむこあ",
+  "aliases": [],
+  "summary": "「究極の普通」を意味し、あえてありふれた服を選ぶことで個性を表現するスタイルです。",
+  "description": "「ノーマル」と「ハードコア」を組み合わせた造語で、無地のTシャツ、ストレートジーンズ、白いスニーカー、フリースなど、ごく普通の服をあえて選ぶスタイルです。\n流行やブランドを誇示することから距離を置き、「普通であること」を意識的に選ぶ点が、単なるシンプルな服装とは異なります。",
+  "tags": [
+    "普通",
+    "シンプル",
+    "2010年代"
+  ],
+  "attributes": {
+    "gender": [
+      "unisex"
+    ],
+    "formality": "casual",
+    "era": "modern",
+    "level": "intermediate",
+    "vrchat": false
+  },
+  "related": {
+    "styles": [],
+    "terms": [],
+    "items": [
+      "t-shirt",
+      "denim-pants",
+      "sneakers"
+    ],
+    "techniques": [
+      "theme-unity"
+    ]
+  },
+  "sources": [
+    {
+      "title": "Normcore（Wikipedia英語版）",
+      "url": "https://en.wikipedia.org/wiki/Normcore",
+      "publisher": "Wikipedia",
+      "accessedAt": "2026-12-06"
+    }
+  ],
+  "createdAt": "2026-12-06",
+  "updatedAt": "2026-12-06",
+  "verification": "source-linked",
+  "kind": "style",
+  "group": "mode",
+  "history": "2013年頃にアメリカのトレンド予測グループが提唱し、2014年にメディアで大きく取り上げられて広まりました。",
+  "features": [
+    "ブランドロゴのない定番アイテム",
+    "地味で目立たない配色",
+    "意図的な「普通さ」"
+  ],
+  "silhouettes": [
+    "ストレートで標準的なシルエット"
+  ],
+  "colors": [
+    {
+      "name": "ネイビー",
+      "hex": "#1f2a44"
+    },
+    {
+      "name": "グレー",
+      "hex": "#9a9a9a"
+    },
+    {
+      "name": "ホワイト",
+      "hex": "#f7f7f5"
+    },
+    {
+      "name": "ベージュ",
+      "hex": "#d8c3a5"
+    },
+    {
+      "name": "ブルー",
+      "hex": "#5b7db1"
+    }
+  ],
+  "tops": [
+    "無地Tシャツ",
+    "フリース",
+    "タートルネック"
+  ],
+  "bottoms": [
+    "ストレートジーンズ",
+    "チノパン"
+  ],
+  "shoes": [
+    "白スニーカー",
+    "ランニングシューズ"
+  ],
+  "accessories": [
+    "キャップ",
+    "ショルダーバッグ"
+  ],
+  "points": [
+    "定番品のサイズ感をそろえる",
+    "あえて特徴のないアイテムを選ぶ",
+    "清潔感を保つことで「ダサい」との差を作る"
+  ],
+  "compatible": [
+    "simple-casual",
+    "minimal",
+    "casual"
+  ],
+  "similar": [
+    "simple-casual",
+    "minimal"
+  ],
+  "confusing": [
+    {
+      "id": "simple-casual",
+      "difference": "シンプルカジュアルは「飾らない着こなし」、ノームコアは「あえて普通」を選ぶ意図のある考え方です。"
+    }
+  ],
+  "vrchatTips": [
+    "日常系ワールドに溶け込む自然なアバター表現に向いています"
+  ]
+}

@@ -1,0 +1,66 @@
+{
+  "id": "denim-jacket",
+  "name": "デニムジャケット",
+  "reading": "でにむじゃけっと",
+  "aliases": [
+    "Gジャン",
+    "ジージャン"
+  ],
+  "summary": "デニム生地で作られた短い丈のジャケットで、カジュアルの定番です。",
+  "description": "作業着として生まれたデニムのジャケットで、日本では「Gジャン」とも呼ばれます。胸ポケットとステッチが特徴で、色落ちによって表情が変わります。ワンピースやスカートに合わせて甘辛ミックスにするなど、幅広く使えます。",
+  "tags": [
+    "アウター",
+    "デニム",
+    "カジュアル"
+  ],
+  "attributes": {
+    "gender": [
+      "unisex"
+    ],
+    "formality": "casual",
+    "era": "modern",
+    "level": "beginner",
+    "vrchat": true
+  },
+  "related": {
+    "styles": [
+      "amekaji",
+      "casual"
+    ],
+    "terms": [
+      "denim",
+      "stitch"
+    ],
+    "items": [],
+    "techniques": [
+      "hazushi-technique"
+    ]
+  },
+  "sources": [
+    {
+      "title": "Jean jacket（Wikipedia英語版）",
+      "url": "https://en.wikipedia.org/wiki/Jean_jacket",
+      "publisher": "Wikipedia",
+      "accessedAt": "2026-12-06"
+    }
+  ],
+  "createdAt": "2026-12-06",
+  "updatedAt": "2026-12-06",
+  "verification": "source-linked",
+  "kind": "item",
+  "group": "outer",
+  "usage": [
+    "ワンピースにデニムジャケットを羽織る",
+    "デニムオンデニムは色の濃さを変える"
+  ],
+  "similarTerms": [
+    "ma-1"
+  ],
+  "confusingTerms": [
+    {
+      "id": "ma-1",
+      "difference": "MA-1はナイロン製の軍用ジャケット、デニムジャケットはデニム製の作業着由来のジャケットです。"
+    }
+  ],
+  "vrchatUsage": "色落ちやステッチをテクスチャで描くと雰囲気が出ます。"
+}

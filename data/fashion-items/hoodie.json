@@ -1,0 +1,68 @@
+{
+  "id": "hoodie",
+  "name": "パーカー",
+  "reading": "ぱーかー",
+  "aliases": [
+    "フーディー",
+    "フーディ"
+  ],
+  "summary": "フード付きのスウェット素材などのトップスで、カジュアル・ストリートの定番です。",
+  "description": "フードの付いたトップスで、日本では「パーカー」、英語では主に「フーディー」と呼ばれます。プルオーバー（かぶり）型とジップアップ型があります。もとは作業着やスポーツウェアでしたが、ストリートファッションの代表的なアイテムになりました。",
+  "tags": [
+    "トップス",
+    "ストリート",
+    "カジュアル"
+  ],
+  "attributes": {
+    "gender": [
+      "unisex"
+    ],
+    "formality": "casual",
+    "era": "modern",
+    "level": "beginner",
+    "vrchat": true
+  },
+  "related": {
+    "styles": [
+      "street",
+      "mode-street",
+      "casual"
+    ],
+    "terms": [
+      "oversize",
+      "layered"
+    ],
+    "items": [],
+    "techniques": [
+      "oversize-styling",
+      "outer-combination"
+    ]
+  },
+  "sources": [
+    {
+      "title": "Hoodie（Wikipedia英語版）",
+      "url": "https://en.wikipedia.org/wiki/Hoodie",
+      "publisher": "Wikipedia",
+      "accessedAt": "2026-12-06"
+    }
+  ],
+  "createdAt": "2026-12-06",
+  "updatedAt": "2026-12-06",
+  "verification": "source-linked",
+  "kind": "item",
+  "group": "tops",
+  "usage": [
+    "オーバーサイズのパーカーでストリートに",
+    "ジャケットのインナーにパーカーを重ねる"
+  ],
+  "similarTerms": [
+    "sweater"
+  ],
+  "confusingTerms": [
+    {
+      "id": "sweater",
+      "difference": "セーターは編み物のトップス、パーカーはフード付きのスウェット素材のトップスです。"
+    }
+  ],
+  "vrchatUsage": "フードは頭の動きで破綻しやすいので、物理ボーンや形状の固定で調整します。"
+}

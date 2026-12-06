@@ -1,0 +1,65 @@
+{
+  "id": "ma-1",
+  "name": "MA-1",
+  "reading": "えむえーわん",
+  "aliases": [
+    "フライトジャケット",
+    "ボンバージャケット"
+  ],
+  "summary": "米軍のパイロット用ジャケットに由来する、ナイロン製の短い丈のブルゾンです。",
+  "description": "米空軍のフライトジャケットのモデル名に由来します。ナイロンの表地、中綿、リブの襟・袖口・裾、裏地のオレンジ色が特徴です。ミリタリーやストリートの定番アウターで、短い丈なので脚を長く見せやすいです。",
+  "tags": [
+    "アウター",
+    "ミリタリー",
+    "ストリート"
+  ],
+  "attributes": {
+    "gender": [
+      "unisex"
+    ],
+    "formality": "casual",
+    "era": "modern",
+    "level": "beginner",
+    "vrchat": true
+  },
+  "related": {
+    "styles": [
+      "military",
+      "street"
+    ],
+    "terms": [
+      "fashion-history"
+    ],
+    "items": [],
+    "techniques": [
+      "y-line-method"
+    ]
+  },
+  "sources": [
+    {
+      "title": "Flight jacket（Wikipedia英語版）",
+      "url": "https://en.wikipedia.org/wiki/Flight_jacket",
+      "publisher": "Wikipedia",
+      "accessedAt": "2026-12-06"
+    }
+  ],
+  "createdAt": "2026-12-06",
+  "updatedAt": "2026-12-06",
+  "verification": "source-linked",
+  "kind": "item",
+  "group": "outer",
+  "usage": [
+    "MA-1にスラックスで大人のミリタリー",
+    "オーバーサイズでストリートに"
+  ],
+  "similarTerms": [
+    "denim-jacket"
+  ],
+  "confusingTerms": [
+    {
+      "id": "denim-jacket",
+      "difference": "デニムジャケットはデニム生地のワーク由来、MA-1はナイロン生地の軍用由来です。"
+    }
+  ],
+  "vrchatUsage": "ナイロンの光沢とリブの質感の違いで、リアルさを出せます。"
+}

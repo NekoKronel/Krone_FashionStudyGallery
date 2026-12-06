@@ -1,0 +1,100 @@
+{
+  "id": "fw26-deep-colors",
+  "name": "深みのあるカラー（ボトルグリーン・オーカー・レッド・パープル）",
+  "reading": "ふかみのあるからー",
+  "aliases": [
+    "2026年秋冬のカラー"
+  ],
+  "summary": "2026年秋冬は、ボトルグリーン、オーカー（黄土色）、鮮やかなレッド、パープルなど、深みのある色が注目されています。",
+  "description": "海外の大手通販メディアは、春夏の明るい色から、ボトルグリーン・オーカー・スカーレット・パープルといった落ち着きと深みのある色への移行を伝えています。日本のメンズトレンドの記事でも「鮮烈なレッド」が特徴として挙げられています。\nいずれも、ベーシックカラーのコーデに1点取り入れる「差し色」として使いやすい色です。",
+  "tags": [
+    "カラー",
+    "2026年秋冬",
+    "差し色"
+  ],
+  "attributes": {
+    "gender": [
+      "unisex"
+    ],
+    "formality": "casual",
+    "era": "modern",
+    "level": "beginner",
+    "vrchat": true
+  },
+  "related": {
+    "styles": [
+      "trad",
+      "classical"
+    ],
+    "terms": [
+      "sashiiro"
+    ],
+    "items": [
+      "scarf",
+      "sweater"
+    ],
+    "techniques": [
+      "accent-color-usage",
+      "warm-cool",
+      "analogous-colors"
+    ]
+  },
+  "sources": [
+    {
+      "title": "FW26 fashion trends（Art of Style）",
+      "url": "https://www.net-a-porter.com/en-us/porter/article-c99dca08ba956cfc/fashion/art-of-style/fw26-fashion-trends",
+      "publisher": "NET-A-PORTER",
+      "accessedAt": "2026-12-06"
+    },
+    {
+      "title": "26AW メンズキートレンド（FASHIONSNAP）",
+      "url": "https://www.fashionsnap.com/article/26aw-key-trend-mens/",
+      "publisher": "FASHIONSNAP",
+      "accessedAt": "2026-12-06"
+    }
+  ],
+  "createdAt": "2026-12-06",
+  "updatedAt": "2026-12-06",
+  "verification": "source-linked",
+  "kind": "trend",
+  "trendType": "color",
+  "targetMonth": "2026-12",
+  "fetchedAt": "2026-12-06",
+  "status": "current",
+  "confidence": "medium",
+  "archived": false,
+  "reasons": [
+    "複数のメディアが2026年秋冬の注目色として取り上げているため",
+    "差し色を決め手とするコーディネートが提案されているため"
+  ],
+  "features": [
+    "ボトルグリーン（深い緑）",
+    "オーカー（黄土色）",
+    "スカーレット・レッド",
+    "パープル"
+  ],
+  "examples": [
+    "チャコールのコート＋ボトルグリーンのニット",
+    "ネイビーのコーデに赤のマフラーを差し色に",
+    "オーカーのスカート＋ブラウンのブーツで秋らしい類似色コーデ"
+  ],
+  "colors": [
+    {
+      "name": "ボトルグリーン",
+      "hex": "#1f4d3a"
+    },
+    {
+      "name": "オーカー",
+      "hex": "#c08a2b"
+    },
+    {
+      "name": "スカーレット",
+      "hex": "#b3202a"
+    },
+    {
+      "name": "パープル",
+      "hex": "#5b2a6e"
+    }
+  ],
+  "generatedBy": "human"
+}

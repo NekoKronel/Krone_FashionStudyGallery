@@ -1,0 +1,97 @@
+{
+  "id": "plush-texture-fur-2026aw",
+  "name": "起毛・シャギー素材とファー",
+  "reading": "きもう・しゃぎーそざいとふぁー",
+  "aliases": [
+    "テクスチャー素材"
+  ],
+  "summary": "2026年秋冬は、ふわふわのシャギーニットや起毛素材、ファーなど、触り心地を感じさせる素材が多く見られます。",
+  "description": "2026年秋冬のランウェイでは、チェック柄やファー、豊かなテクスチャー（質感）が目立ったと報じられており、特にファーの復活が大きく取り上げられています。小売向けの分析でも、シャギーなニット、起毛した表面、ループ状のウール、パイル地などの素材が挙げられています。\n動物福祉の観点から、フェイクファー（エコファー）を選ぶ動きも引き続き広がっています。",
+  "tags": [
+    "素材",
+    "2026年秋冬",
+    "ファー",
+    "ニット"
+  ],
+  "attributes": {
+    "gender": [
+      "unisex"
+    ],
+    "formality": "casual",
+    "era": "modern",
+    "level": "beginner",
+    "vrchat": true
+  },
+  "related": {
+    "styles": [
+      "high-fashion"
+    ],
+    "terms": [
+      "fur",
+      "knit",
+      "wool"
+    ],
+    "items": [
+      "sweater"
+    ],
+    "techniques": [
+      "material-mixing",
+      "texture-unity",
+      "seasonality"
+    ]
+  },
+  "sources": [
+    {
+      "title": "Fall winter 2026 runway trends",
+      "url": "https://coveteur.com/fall-winter-2026-runway-trends",
+      "publisher": "Coveteur",
+      "accessedAt": "2026-12-06"
+    },
+    {
+      "title": "Fall/winter 2026 fashion trends: what will be a hit in stores",
+      "url": "https://fashionunited.com/news/fashion/fall-winter-2026-fashion-trends-what-will-be-a-hit-in-stores/2026080673889",
+      "publisher": "FashionUnited",
+      "accessedAt": "2026-12-06"
+    }
+  ],
+  "createdAt": "2026-12-06",
+  "updatedAt": "2026-12-06",
+  "verification": "source-linked",
+  "kind": "trend",
+  "trendType": "material",
+  "targetMonth": "2026-12",
+  "fetchedAt": "2026-12-06",
+  "status": "current",
+  "confidence": "medium",
+  "archived": false,
+  "reasons": [
+    "ランウェイの報道と小売向けの分析の両方で取り上げられているため",
+    "心を落ち着かせる、心地よさを重視する服への関心が背景にあると分析されているため"
+  ],
+  "features": [
+    "シャギー（長い毛足）のニット",
+    "起毛・ブラッシュ加工の素材",
+    "ファー（フェイクファー含む）の襟や小物",
+    "パイル地・ループウール"
+  ],
+  "examples": [
+    "シャギーニット＋スラックスで、素材の対比を楽しむ",
+    "フェイクファーの襟付きコート",
+    "アバター衣装では、ファーの毛先を透過テクスチャで表現する"
+  ],
+  "colors": [
+    {
+      "name": "ミルクベージュ",
+      "hex": "#e8dccb"
+    },
+    {
+      "name": "ブラウン",
+      "hex": "#6b4a32"
+    },
+    {
+      "name": "グレー",
+      "hex": "#9a9a9a"
+    }
+  ],
+  "generatedBy": "human"
+}

@@ -1,0 +1,69 @@
+{
+  "id": "jumpsuit",
+  "name": "オールインワン",
+  "reading": "おーるいんわん",
+  "aliases": [
+    "サロペット",
+    "ジャンプスーツ"
+  ],
+  "summary": "トップスとパンツがつながった一体型の服です。",
+  "description": "上下がつながった服で、袖付きのものをジャンプスーツ、肩ひもで吊るものをサロペット（オーバーオール）と呼ぶことが多いです。一枚でコーディネートが完成し、作業着由来のカジュアルさと、すっきりしたIラインを両立します。",
+  "tags": [
+    "ワンピース",
+    "つなぎ",
+    "一枚で完成"
+  ],
+  "attributes": {
+    "gender": [
+      "unisex"
+    ],
+    "formality": "casual",
+    "era": "modern",
+    "level": "beginner",
+    "vrchat": true
+  },
+  "related": {
+    "styles": [
+      "casual",
+      "sf-futuristic"
+    ],
+    "terms": [
+      "i-line"
+    ],
+    "items": [],
+    "techniques": [
+      "i-line-method"
+    ]
+  },
+  "sources": [
+    {
+      "title": "Jumpsuit（Wikipedia英語版）",
+      "url": "https://en.wikipedia.org/wiki/Jumpsuit",
+      "publisher": "Wikipedia",
+      "accessedAt": "2026-12-06"
+    },
+    {
+      "title": "Overall（Wikipedia英語版）",
+      "url": "https://en.wikipedia.org/wiki/Overall",
+      "publisher": "Wikipedia",
+      "accessedAt": "2026-12-06"
+    }
+  ],
+  "createdAt": "2026-12-06",
+  "updatedAt": "2026-12-06",
+  "verification": "source-linked",
+  "kind": "item",
+  "group": "onepiece",
+  "usage": [
+    "サロペット＋Tシャツでカジュアルに",
+    "黒のジャンプスーツでモードに"
+  ],
+  "similarTerms": [],
+  "confusingTerms": [
+    {
+      "id": "shirt-dress",
+      "difference": "シャツワンピースはスカート型、オールインワンはパンツ型の一体服です。"
+    }
+  ],
+  "vrchatUsage": "つなぎ型の衣装は上下の継ぎ目がないため、ウェイトの調整がしやすいです。"
+}

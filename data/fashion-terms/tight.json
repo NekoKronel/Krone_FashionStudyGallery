@@ -1,0 +1,65 @@
+{
+  "id": "tight",
+  "name": "タイト",
+  "reading": "たいと",
+  "aliases": [
+    "スリム",
+    "フィット"
+  ],
+  "summary": "体のラインに沿った、細身でぴったりとした形のことです。",
+  "description": "体に沿うように細身に作られた服の形を指します。体の線が出るため、すっきり・シャープに見える一方、全身をタイトにすると窮屈な印象になることがあります。ゆったりしたアイテムと組み合わせてメリハリをつけるのが一般的です。",
+  "tags": [
+    "シルエット",
+    "細身"
+  ],
+  "attributes": {
+    "gender": [
+      "unisex"
+    ],
+    "formality": "both",
+    "era": "modern",
+    "level": "beginner",
+    "vrchat": true
+  },
+  "related": {
+    "styles": [
+      "mode",
+      "sf-futuristic"
+    ],
+    "terms": [],
+    "items": [
+      "tight-skirt"
+    ],
+    "techniques": [
+      "y-line-method",
+      "volume-balance"
+    ]
+  },
+  "sources": [
+    {
+      "title": "Clothing sizes（Wikipedia英語版）",
+      "url": "https://en.wikipedia.org/wiki/Clothing_sizes",
+      "publisher": "Wikipedia",
+      "accessedAt": "2026-12-06"
+    }
+  ],
+  "createdAt": "2026-12-06",
+  "updatedAt": "2026-12-06",
+  "verification": "source-linked",
+  "kind": "term",
+  "group": "silhouette",
+  "usage": [
+    "タイトスカートで大人っぽく",
+    "ビッグトップスにタイトなパンツを合わせてYラインに"
+  ],
+  "similarTerms": [
+    "i-line"
+  ],
+  "confusingTerms": [
+    {
+      "id": "oversize",
+      "difference": "オーバーサイズは大きめのゆったりした形で、タイトの反対です。"
+    }
+  ],
+  "vrchatUsage": "タイトな衣装はアバター素体の形がそのまま出るため、シェイプキーで体型に合わせる調整が重要です。"
+}

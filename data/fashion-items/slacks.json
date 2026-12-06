@@ -1,0 +1,69 @@
+{
+  "id": "slacks",
+  "name": "スラックス",
+  "reading": "すらっくす",
+  "aliases": [
+    "トラウザーズ"
+  ],
+  "summary": "センタープレス（折り目）が入った、きれいめのパンツです。",
+  "description": "ウールやポリエステルなどで作られたきれいめのパンツで、スーツの下衣としても使われます。前中心の折り目（センタープレス）が脚をまっすぐ長く見せます。テーパード、ストレート、ワイドなどのシルエットがあります。",
+  "tags": [
+    "ボトムス",
+    "きれいめ",
+    "定番"
+  ],
+  "attributes": {
+    "gender": [
+      "unisex"
+    ],
+    "formality": "formal",
+    "era": "modern",
+    "level": "beginner",
+    "vrchat": true
+  },
+  "related": {
+    "styles": [
+      "kireime-casual",
+      "dress-casual",
+      "mannish",
+      "mode"
+    ],
+    "terms": [
+      "tapered",
+      "tuck",
+      "setup"
+    ],
+    "items": [],
+    "techniques": [
+      "vertical-line",
+      "casual-formal-balance"
+    ]
+  },
+  "sources": [
+    {
+      "title": "Trousers（Wikipedia英語版）",
+      "url": "https://en.wikipedia.org/wiki/Trousers",
+      "publisher": "Wikipedia",
+      "accessedAt": "2026-12-06"
+    }
+  ],
+  "createdAt": "2026-12-06",
+  "updatedAt": "2026-12-06",
+  "verification": "source-linked",
+  "kind": "item",
+  "group": "bottoms",
+  "usage": [
+    "スラックス＋スニーカーできれいめカジュアル",
+    "センタープレスで縦のラインを強調"
+  ],
+  "similarTerms": [
+    "wide-pants"
+  ],
+  "confusingTerms": [
+    {
+      "id": "denim-pants",
+      "difference": "デニムパンツはカジュアル、スラックスはきれいめのパンツです。"
+    }
+  ],
+  "vrchatUsage": "センタープレスの折り目をテクスチャや形状で表現すると、きちんと感が出ます。"
+}

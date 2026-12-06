@@ -1,0 +1,76 @@
+{
+  "id": "texture-color-matching",
+  "name": "テクスチャの色合わせ",
+  "reading": "てくすちゃのいろあわせ",
+  "aliases": [
+    "テクスチャの色調整",
+    "カラー改変"
+  ],
+  "summary": "アバター衣装のテクスチャの色を、配色の基本に沿って調整し、全体をまとめる方法です。",
+  "description": "衣装の色を変える「カラー改変」は、アバター改変の中でも取り組みやすい作業です。色相・明度・彩度を分けて調整し、ベースカラー・アソートカラー・アクセントカラーの比率や、髪・瞳の色との関係を考えることで、統一感のある配色にできます。",
+  "tags": [
+    "VRChat",
+    "アバター改変",
+    "配色",
+    "初心者"
+  ],
+  "attributes": {
+    "gender": [
+      "unisex"
+    ],
+    "formality": "casual",
+    "era": "fantasy",
+    "level": "beginner",
+    "vrchat": true
+  },
+  "related": {
+    "styles": [
+      "monotone"
+    ],
+    "terms": [
+      "sashiiro",
+      "stitch"
+    ],
+    "items": [],
+    "techniques": [
+      "base-assort-accent",
+      "hue-basics",
+      "value-saturation",
+      "accent-color-usage"
+    ]
+  },
+  "sources": [
+    {
+      "title": "Avatars（VRChat Creator Documentation）",
+      "url": "https://creators.vrchat.com/avatars/",
+      "publisher": "VRChat",
+      "accessedAt": "2026-12-06"
+    }
+  ],
+  "createdAt": "2026-12-06",
+  "updatedAt": "2026-12-06",
+  "verification": "source-linked",
+  "kind": "technique",
+  "group": "vrchat",
+  "whatIs": "配色の理論を、衣装のテクスチャの色調整に応用する技法です。",
+  "howTo": [
+    "髪・瞳・肌の色と、衣装の色の関係（類似色／補色）を決める",
+    "テクスチャの色を、色相・明度・彩度を分けて調整する",
+    "ワールドの照明（明るい・暗い・色付き）で見え方を確認する",
+    "衣装ごとに色の基準（白の明るさなど）をそろえる"
+  ],
+  "why": "異なる作者の衣装やアクセサリーを組み合わせると、色の基準がばらばらになりがちです。配色の理論で調整すると、一つの衣装のようなまとまりが出ます。",
+  "goodExamples": [
+    "髪のインナーカラーと衣装の差し色をそろえる",
+    "白の明るさを全パーツでそろえる"
+  ],
+  "badExamples": [
+    "パーツごとに白の色味（青白い・黄色っぽい）がばらばら"
+  ],
+  "combinations": [
+    "金髪＋ネイビーの衣装（補色寄りの対比）",
+    "黒髪＋モノトーン衣装＋赤い瞳の差し色"
+  ],
+  "vrchat": "テクスチャを直接編集せず、シェーダーの色調整機能を使うと、元に戻しやすく、何パターンも試せます。",
+  "palettes": []
+}

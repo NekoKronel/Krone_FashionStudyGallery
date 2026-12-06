@@ -1,0 +1,72 @@
+{
+  "id": "fashion-history",
+  "name": "ファッションの歴史",
+  "reading": "ふぁっしょんのれきし",
+  "aliases": [
+    "服飾史"
+  ],
+  "summary": "人類がどのように服を着てきたか、その形や意味の移り変わりのことです。",
+  "description": "服は体を守る道具であると同時に、身分・職業・所属・美意識を表すものとして発展してきました。西洋では中世のチュニックから、ルネサンスやバロックの装飾的な宮廷衣装、19世紀のコルセットとクリノリン、20世紀の既製服の普及へと変化しました。日本では着物が長く主流でしたが、明治以降に洋装が広まりました。\n現代の多くのアイテム（トレンチコート、ジーンズ、スニーカーなど）は、軍服・作業着・スポーツ着に起源を持ちます。",
+  "tags": [
+    "歴史",
+    "文化",
+    "知識"
+  ],
+  "attributes": {
+    "gender": [
+      "unisex"
+    ],
+    "formality": "both",
+    "era": "classic",
+    "level": "intermediate",
+    "vrchat": true
+  },
+  "related": {
+    "styles": [
+      "medieval-european",
+      "classical",
+      "military"
+    ],
+    "terms": [],
+    "items": [
+      "trench-coat",
+      "denim-pants"
+    ],
+    "techniques": [
+      "worldview-costume"
+    ]
+  },
+  "sources": [
+    {
+      "title": "History of clothing and textiles（Wikipedia英語版）",
+      "url": "https://en.wikipedia.org/wiki/History_of_clothing_and_textiles",
+      "publisher": "Wikipedia",
+      "accessedAt": "2026-12-06"
+    },
+    {
+      "title": "History of Western fashion（Wikipedia英語版）",
+      "url": "https://en.wikipedia.org/wiki/History_of_Western_fashion",
+      "publisher": "Wikipedia",
+      "accessedAt": "2026-12-06"
+    }
+  ],
+  "createdAt": "2026-12-06",
+  "updatedAt": "2026-12-06",
+  "verification": "source-linked",
+  "kind": "term",
+  "group": "culture",
+  "usage": [
+    "トレンチコートの起源を知るとミリタリーの要素が理解できる",
+    "時代衣装の再現に服飾史の知識を使う"
+  ],
+  "similarTerms": [
+    "era-trends"
+  ],
+  "confusingTerms": [
+    {
+      "id": "era-trends",
+      "difference": "ファッションの歴史は長期的な服の変遷、時代ごとの流行は特定の年代に流行したスタイルを指します。"
+    }
+  ],
+  "vrchatUsage": "時代衣装のアバターを作るとき、服飾史を参考にすると説得力のある衣装になります。"
+}

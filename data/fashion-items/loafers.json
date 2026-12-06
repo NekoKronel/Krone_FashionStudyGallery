@@ -1,0 +1,64 @@
+{
+  "id": "loafers",
+  "name": "ローファー",
+  "reading": "ろーふぁー",
+  "aliases": [
+    "コインローファー"
+  ],
+  "summary": "靴紐のない、脱ぎ履きしやすい革靴です。",
+  "description": "「怠け者」を意味する英語に由来する、紐のないスリッポン型の革靴です。甲にあるストラップの切れ込みにコインを挟む習慣から「コインローファー」とも呼ばれます。トラッドや制服、きれいめカジュアルの定番です。",
+  "tags": [
+    "靴",
+    "革靴",
+    "トラッド"
+  ],
+  "attributes": {
+    "gender": [
+      "unisex"
+    ],
+    "formality": "both",
+    "era": "classic",
+    "level": "beginner",
+    "vrchat": true
+  },
+  "related": {
+    "styles": [
+      "trad",
+      "preppy",
+      "kireime-casual"
+    ],
+    "terms": [
+      "leather"
+    ],
+    "items": [],
+    "techniques": [
+      "shoes-matching",
+      "casual-formal-balance"
+    ]
+  },
+  "sources": [
+    {
+      "title": "Loafer（Wikipedia英語版）",
+      "url": "https://en.wikipedia.org/wiki/Loafer",
+      "publisher": "Wikipedia",
+      "accessedAt": "2026-12-06"
+    }
+  ],
+  "createdAt": "2026-12-06",
+  "updatedAt": "2026-12-06",
+  "verification": "source-linked",
+  "kind": "item",
+  "group": "shoes",
+  "usage": [
+    "ローファー＋白ソックスでプレッピーに",
+    "スラックスにローファーできれいめに"
+  ],
+  "similarTerms": [],
+  "confusingTerms": [
+    {
+      "id": "sneakers",
+      "difference": "スニーカーはカジュアル、ローファーは革靴でよりきれいめです。"
+    }
+  ],
+  "vrchatUsage": "学生服・制服系の衣装と相性の良い靴です。"
+}

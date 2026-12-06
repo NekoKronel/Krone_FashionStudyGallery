@@ -1,0 +1,75 @@
+{
+  "id": "cape",
+  "name": "マント・ケープ",
+  "reading": "まんと・けーぷ",
+  "aliases": [
+    "ケープ",
+    "クローク",
+    "マント"
+  ],
+  "summary": "袖がなく、肩から体を覆うように羽織る外套です。",
+  "description": "袖のない外套で、短いものをケープ、長いものをマントやクロークと呼ぶことが多いです。古くから旅や防寒に使われ、ファンタジー衣装では欠かせないアイテムです。現代のファッションでもポンチョやケープコートとして取り入れられています。",
+  "tags": [
+    "アウター",
+    "ファンタジー",
+    "クラシック"
+  ],
+  "attributes": {
+    "gender": [
+      "unisex"
+    ],
+    "formality": "both",
+    "era": "fantasy",
+    "level": "beginner",
+    "vrchat": true
+  },
+  "related": {
+    "styles": [
+      "fantasy",
+      "wizard",
+      "adventurer",
+      "medieval-european",
+      "dark-fantasy"
+    ],
+    "terms": [
+      "velvet",
+      "wool"
+    ],
+    "items": [],
+    "techniques": [
+      "worldview-costume",
+      "avatar-silhouette-adjust"
+    ]
+  },
+  "sources": [
+    {
+      "title": "Cape（Wikipedia英語版）",
+      "url": "https://en.wikipedia.org/wiki/Cape",
+      "publisher": "Wikipedia",
+      "accessedAt": "2026-12-06"
+    },
+    {
+      "title": "Cloak（Wikipedia英語版）",
+      "url": "https://en.wikipedia.org/wiki/Cloak",
+      "publisher": "Wikipedia",
+      "accessedAt": "2026-12-06"
+    }
+  ],
+  "createdAt": "2026-12-06",
+  "updatedAt": "2026-12-06",
+  "verification": "source-linked",
+  "kind": "item",
+  "group": "outer",
+  "usage": [
+    "ショートケープでクラシカルに",
+    "フード付きのマントで冒険者風に"
+  ],
+  "similarTerms": [],
+  "confusingTerms": [
+    {
+      "id": "duffle-coat",
+      "difference": "コートは袖があるもの、マントやケープは袖がないものです。"
+    }
+  ],
+  "vrchatUsage": "マントは物理ボーンで揺らすと印象的ですが、揺れすぎると体を貫通するため、コライダーを設定します。"
+}

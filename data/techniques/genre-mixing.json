@@ -1,0 +1,73 @@
+{
+  "id": "genre-mixing",
+  "name": "異なるジャンルの組み合わせ",
+  "reading": "ことなるじゃんるのくみあわせ",
+  "aliases": [
+    "ジャンルミックス",
+    "テイストミックス"
+  ],
+  "summary": "ストリート×きれいめ、ガーリー×パンクなど、異なるジャンルを組み合わせて新鮮な印象を作る方法です。",
+  "description": "異なるジャンルのアイテムを組み合わせると、どちらか一方だけでは出せない個性が生まれます。成功させるコツは、メインのジャンルとサブのジャンルの比率（7:3など）を決めること、色や素材などの共通点を作ることです。",
+  "tags": [
+    "考え方",
+    "ミックス",
+    "上級者"
+  ],
+  "attributes": {
+    "gender": [
+      "unisex"
+    ],
+    "formality": "casual",
+    "era": "modern",
+    "level": "advanced",
+    "vrchat": true
+  },
+  "related": {
+    "styles": [
+      "sports-mix",
+      "mode-street"
+    ],
+    "terms": [
+      "hazushi"
+    ],
+    "items": [],
+    "techniques": [
+      "hazushi-technique",
+      "casual-formal-balance"
+    ]
+  },
+  "sources": [
+    {
+      "title": "Fashion（Wikipedia英語版）",
+      "url": "https://en.wikipedia.org/wiki/Fashion",
+      "publisher": "Wikipedia",
+      "accessedAt": "2026-12-06"
+    }
+  ],
+  "createdAt": "2026-12-06",
+  "updatedAt": "2026-12-06",
+  "verification": "source-linked",
+  "kind": "technique",
+  "group": "concept",
+  "whatIs": "2つのジャンルを比率と共通点を意識して混ぜる考え方です。",
+  "howTo": [
+    "メインのジャンルとサブのジャンルを決める",
+    "比率を7:3程度にして、メインを明確にする",
+    "色や素材などの共通点を作って、つなぎ役にする",
+    "サブのジャンルは小物や1アイテムで取り入れると失敗しにくい"
+  ],
+  "why": "異なるジャンルの組み合わせは意外性を生みますが、共通点や主従関係がないと、ただのちぐはぐな組み合わせに見えます。比率と共通点が「意図して混ぜた」ことを伝えます。",
+  "goodExamples": [
+    "ガーリーなワンピース＋レザージャケット（甘辛ミックス）",
+    "スーツ＋スニーカー（ドレス×スポーツ）"
+  ],
+  "badExamples": [
+    "5つのジャンルのアイテムを均等に混ぜる"
+  ],
+  "combinations": [
+    "ストリート7：モード3",
+    "ゴシック7：スポーツ3"
+  ],
+  "vrchat": "ファンタジー衣装に現代的なスニーカーやパーカーを合わせる「現代×ファンタジー」は、アバター改変で人気の組み合わせです。",
+  "palettes": []
+}

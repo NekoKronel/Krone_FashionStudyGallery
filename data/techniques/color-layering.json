@@ -1,0 +1,76 @@
+{
+  "id": "color-layering",
+  "name": "色の重ね方",
+  "reading": "いろのかさねかた",
+  "aliases": [
+    "配色レイヤード"
+  ],
+  "summary": "重ね着したときに見える色の順番や量を考えて、配色をきれいに見せる方法です。",
+  "description": "重ね着では、外側の色が最も大きな面積を占め、内側の色は少しだけ見えます。この性質を利用して、外側にベースカラー、内側にアクセントカラーを置くと、自然に差し色を取り入れられます。また、外から内に向かって明るさを段階的に変えると、グラデーションのような奥行きが出ます。",
+  "tags": [
+    "レイヤード",
+    "配色"
+  ],
+  "attributes": {
+    "gender": [
+      "unisex"
+    ],
+    "formality": "casual",
+    "era": "modern",
+    "level": "intermediate",
+    "vrchat": true
+  },
+  "related": {
+    "styles": [
+      "preppy"
+    ],
+    "terms": [
+      "layered",
+      "sashiiro"
+    ],
+    "items": [],
+    "techniques": [
+      "inner-showing",
+      "base-assort-accent"
+    ]
+  },
+  "sources": [
+    {
+      "title": "Layered clothing（Wikipedia英語版）",
+      "url": "https://en.wikipedia.org/wiki/Layered_clothing",
+      "publisher": "Wikipedia",
+      "accessedAt": "2026-12-06"
+    },
+    {
+      "title": "Color scheme（Wikipedia英語版）",
+      "url": "https://en.wikipedia.org/wiki/Color_scheme",
+      "publisher": "Wikipedia",
+      "accessedAt": "2026-12-06"
+    }
+  ],
+  "createdAt": "2026-12-06",
+  "updatedAt": "2026-12-06",
+  "verification": "source-linked",
+  "kind": "technique",
+  "group": "layered",
+  "whatIs": "重ね着の層ごとの色の配置を設計する技法です。",
+  "howTo": [
+    "外側（アウター）にベースカラーを置く",
+    "内側に見せたい色（アクセント）を置く",
+    "明るさを外から内へ段階的に変えるか、内側だけを明るくして顔まわりを明るく見せる"
+  ],
+  "why": "重ね着では内側の服ほど見える面積が小さくなるため、強い色でもうるさくなりません。顔に近い場所が明るいと、表情も明るく見えます。",
+  "goodExamples": [
+    "ネイビーのコート＋グレーのニット＋白シャツの襟",
+    "黒のジャケット＋赤のインナー（少しだけ見せる）"
+  ],
+  "badExamples": [
+    "外側に強い色、内側に暗い色で、顔まわりが暗くなる（意図していない場合）"
+  ],
+  "combinations": [
+    "キャメル→ベージュ→白のグラデーション",
+    "黒→黒→差し色"
+  ],
+  "vrchat": "インナーの色だけを変えたバリエーションを作ると、同じ衣装でも印象を手軽に変えられます。",
+  "palettes": []
+}

@@ -1,0 +1,62 @@
+{
+  "id": "shirt-dress",
+  "name": "シャツワンピース",
+  "reading": "しゃつわんぴーす",
+  "aliases": [
+    "シャツドレス"
+  ],
+  "summary": "シャツを長くしたような形の、前開きのワンピースです。",
+  "description": "シャツの襟と前開きのボタンを持つワンピースで、一枚で着るほか、ボタンを開けてコートのように羽織ることもできます。ベルトでウエストマークするとXラインが作れます。",
+  "tags": [
+    "ワンピース",
+    "着回し"
+  ],
+  "attributes": {
+    "gender": [
+      "ladies"
+    ],
+    "formality": "casual",
+    "era": "modern",
+    "level": "beginner",
+    "vrchat": true
+  },
+  "related": {
+    "styles": [
+      "french-casual",
+      "kireime-casual"
+    ],
+    "terms": [
+      "layered"
+    ],
+    "items": [],
+    "techniques": [
+      "belt-usage",
+      "x-line-method"
+    ]
+  },
+  "sources": [
+    {
+      "title": "Shirtwaist（Wikipedia英語版）",
+      "url": "https://en.wikipedia.org/wiki/Shirtwaist",
+      "publisher": "Wikipedia",
+      "accessedAt": "2026-12-06"
+    }
+  ],
+  "createdAt": "2026-12-06",
+  "updatedAt": "2026-12-06",
+  "verification": "source-linked",
+  "kind": "item",
+  "group": "onepiece",
+  "usage": [
+    "ベルトでウエストを絞る",
+    "前を開けてパンツの上に羽織る"
+  ],
+  "similarTerms": [],
+  "confusingTerms": [
+    {
+      "id": "jumper-skirt",
+      "difference": "ジャンパースカートは袖なしでブラウスの上に着るもの、シャツワンピースは袖のある一枚で完結するものです。"
+    }
+  ],
+  "vrchatUsage": "羽織りとしても使える形は、衣装のバリエーションを増やすのに便利です。"
+}

@@ -1,0 +1,62 @@
+{
+  "id": "necklace",
+  "name": "ネックレス",
+  "reading": "ねっくれす",
+  "aliases": [
+    "ペンダント"
+  ],
+  "summary": "首に掛けるアクセサリーで、顔まわりの印象を変えられます。",
+  "description": "チェーンやビーズ、パールなどで作られた首飾りです。長さによって印象が変わり、短いものは顔まわりを華やかに、長いものは縦のラインを強調します。",
+  "tags": [
+    "アクセサリー",
+    "首元"
+  ],
+  "attributes": {
+    "gender": [
+      "unisex"
+    ],
+    "formality": "both",
+    "era": "modern",
+    "level": "beginner",
+    "vrchat": true
+  },
+  "related": {
+    "styles": [
+      "feminine",
+      "minimal"
+    ],
+    "terms": [],
+    "items": [],
+    "techniques": [
+      "accessory-usage",
+      "vertical-line"
+    ]
+  },
+  "sources": [
+    {
+      "title": "Necklace（Wikipedia英語版）",
+      "url": "https://en.wikipedia.org/wiki/Necklace",
+      "publisher": "Wikipedia",
+      "accessedAt": "2026-12-06"
+    }
+  ],
+  "createdAt": "2026-12-06",
+  "updatedAt": "2026-12-06",
+  "verification": "source-linked",
+  "kind": "item",
+  "group": "accessory",
+  "usage": [
+    "華奢なネックレスで上品に",
+    "ロングネックレスで縦長効果"
+  ],
+  "similarTerms": [
+    "choker"
+  ],
+  "confusingTerms": [
+    {
+      "id": "choker",
+      "difference": "チョーカーは首に沿う短いもの、ネックレスは首から垂らすものです。"
+    }
+  ],
+  "vrchatUsage": "揺れるペンダントトップに物理ボーンを入れると動きが出ます。"
+}

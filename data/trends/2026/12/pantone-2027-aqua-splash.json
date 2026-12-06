@@ -1,0 +1,107 @@
+{
+  "id": "pantone-2027-aqua-splash",
+  "name": "2027年のカラー「アクア・スプラッシュ」",
+  "reading": "あくあ・すぷらっしゅ",
+  "aliases": [
+    "Aqua Splash",
+    "PANTONE 14-4812"
+  ],
+  "summary": "色の企業パントンが2026年12月に発表した「2027年の色」は、水辺を思わせる明るい青緑「アクア・スプラッシュ」です。",
+  "description": "パントンは毎年、翌年を象徴する色「カラー・オブ・ザ・イヤー」を発表しており、ファッション・インテリア・デザイン業界で参照されています。2027年の色は「PANTONE 14-4812 Aqua Splash」で、2026年12月1日に発表されました。\n近年はベージュや白などの落ち着いた中間色が続いていたのに対し、鮮やかさのある青緑が選ばれたことが、各メディアで「色が戻ってきた」変化として報じられています。",
+  "tags": [
+    "カラー",
+    "2027年",
+    "パントン",
+    "差し色"
+  ],
+  "attributes": {
+    "gender": [
+      "unisex"
+    ],
+    "formality": "casual",
+    "era": "modern",
+    "level": "beginner",
+    "vrchat": true
+  },
+  "related": {
+    "styles": [],
+    "terms": [
+      "sashiiro"
+    ],
+    "items": [
+      "scarf",
+      "beanie"
+    ],
+    "techniques": [
+      "accent-color-usage",
+      "complementary-colors",
+      "warm-cool"
+    ]
+  },
+  "sources": [
+    {
+      "title": "Pantone Color of the Year（公式）",
+      "url": "https://www.pantone.com/na/en-us/color-of-the-year",
+      "publisher": "Pantone",
+      "accessedAt": "2026-12-06"
+    },
+    {
+      "title": "What is Pantone's Color of the Year 2027? Meet Aqua Splash",
+      "url": "https://fashionunited.com/news/fashion/what-is-pantones-color-of-the-year-2027-meet-aqua-splash/2026120176035",
+      "publisher": "FashionUnited",
+      "accessedAt": "2026-12-06"
+    },
+    {
+      "title": "Pantone 2027 color of the year: Aqua Splash",
+      "url": "https://fastcompany.com/91648674/pantone-2027-color-of-the-year-aqua-splash",
+      "publisher": "Fast Company",
+      "accessedAt": "2026-12-06"
+    },
+    {
+      "title": "Pantone names Aqua Splash its Colour of the Year for 2027",
+      "url": "https://www.creativeboom.com/news/pantones-colour-of-the-year-for-2027/",
+      "publisher": "Creative Boom",
+      "accessedAt": "2026-12-06"
+    }
+  ],
+  "createdAt": "2026-12-06",
+  "updatedAt": "2026-12-06",
+  "verification": "source-linked",
+  "kind": "trend",
+  "trendType": "color",
+  "targetMonth": "2026-12",
+  "fetchedAt": "2026-12-06",
+  "status": "current",
+  "confidence": "high",
+  "archived": false,
+  "reasons": [
+    "パントンの年間カラーは、ファッションやデザイン業界で翌年の色使いの参考にされるため",
+    "2024年以降のピーチ、ブラウン、白といった中間色の流れから、鮮やかな色への転換として注目されたため",
+    "デジタル中心の生活の中で、気持ちを前向きにする色として説明されているため"
+  ],
+  "features": [
+    "明るく爽やかな青緑（アクア）",
+    "寒色だが彩度が高めで、差し色として使いやすい",
+    "白・ネイビー・ベージュなどのベーシックカラーと相性が良い"
+  ],
+  "examples": [
+    "ネイビーやグレーのコーデに、アクアのニット帽やマフラーを差し色として加える",
+    "白のシャツ＋アクアのスカートで、夏に向けた爽やかな配色にする",
+    "アバター衣装のアクセントカラーをアクアにして、瞳や髪のメッシュと色をそろえる"
+  ],
+  "colors": [
+    {
+      "name": "アクア・スプラッシュ（近似色）",
+      "hex": "#5cc8c5"
+    },
+    {
+      "name": "ホワイト",
+      "hex": "#f7f7f5"
+    },
+    {
+      "name": "ネイビー",
+      "hex": "#1f2a44"
+    }
+  ],
+  "generatedBy": "human"
+}

@@ -1,0 +1,72 @@
+{
+  "id": "theme-unity",
+  "name": "テーマを統一する方法",
+  "reading": "てーまをとういつするほうほう",
+  "aliases": [
+    "世界観の統一"
+  ],
+  "summary": "「どんな雰囲気・場面・キャラクターか」というテーマを先に決め、色・素材・アイテムをそれに合わせて選ぶ方法です。",
+  "description": "「秋のピクニック」「90年代のロック」「魔法学校の生徒」など、テーマを言葉で決めると、選ぶべきアイテムが明確になります。色・素材・シルエット・小物のすべてをテーマに照らして選ぶことで、統一感のあるコーディネートになります。",
+  "tags": [
+    "考え方",
+    "世界観",
+    "中級者"
+  ],
+  "attributes": {
+    "gender": [
+      "unisex"
+    ],
+    "formality": "casual",
+    "era": "modern",
+    "level": "intermediate",
+    "vrchat": true
+  },
+  "related": {
+    "styles": [
+      "lolita",
+      "retro",
+      "fantasy"
+    ],
+    "terms": [
+      "era-trends"
+    ],
+    "items": [],
+    "techniques": [
+      "worldview-costume",
+      "main-item"
+    ]
+  },
+  "sources": [
+    {
+      "title": "Theme (narrative)（Wikipedia英語版）",
+      "url": "https://en.wikipedia.org/wiki/Theme_(narrative)",
+      "publisher": "Wikipedia",
+      "accessedAt": "2026-12-06"
+    }
+  ],
+  "createdAt": "2026-12-06",
+  "updatedAt": "2026-12-06",
+  "verification": "source-linked",
+  "kind": "technique",
+  "group": "concept",
+  "whatIs": "テーマを言語化して、すべてのアイテム選びの基準にする考え方です。",
+  "howTo": [
+    "テーマを一言で決める（例：「パリの休日」）",
+    "テーマに合う色・素材・アイテムを書き出す",
+    "書き出したものの中からコーデを組み立てる",
+    "最後に、テーマから外れているアイテムがないか確認する"
+  ],
+  "why": "テーマという共通の基準があると、個々のアイテムに一貫性が生まれ、見る人にも「何を表現したいか」が伝わります。",
+  "goodExamples": [
+    "テーマ「森の散歩」：アースカラー、リネン、かごバッグ"
+  ],
+  "badExamples": [
+    "テーマなしに好きなアイテムを寄せ集めて、ばらばらな印象になる"
+  ],
+  "combinations": [
+    "テーマ「雨の日の探偵」：トレンチ、ハット、ブーツ",
+    "テーマ「真夏の海辺」：リネン、白、サンダル"
+  ],
+  "vrchat": "アバター改変では、キャラクター設定（性格・職業・世界観）をテーマにすると、衣装選びに一貫性が出ます。",
+  "palettes": []
+}

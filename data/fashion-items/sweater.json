@@ -1,0 +1,68 @@
+{
+  "id": "sweater",
+  "name": "ニット・セーター",
+  "reading": "にっと・せーたー",
+  "aliases": [
+    "セーター",
+    "プルオーバー"
+  ],
+  "summary": "糸を編んで作られた、暖かいトップスです。",
+  "description": "日本では編み物のトップスを「ニット」と呼ぶことが多く、厚手のものを「セーター」とも言います。クルーネック、Vネック、タートルネックなどの襟の形や、ケーブル編み・リブ編みなどの編み方によって印象が変わります。",
+  "tags": [
+    "トップス",
+    "冬",
+    "ニット"
+  ],
+  "attributes": {
+    "gender": [
+      "unisex"
+    ],
+    "formality": "casual",
+    "era": "modern",
+    "level": "beginner",
+    "vrchat": true
+  },
+  "related": {
+    "styles": [
+      "trad",
+      "preppy",
+      "minimal"
+    ],
+    "terms": [
+      "knit",
+      "wool"
+    ],
+    "items": [],
+    "techniques": [
+      "seasonality",
+      "collar-sleeve-hem"
+    ]
+  },
+  "sources": [
+    {
+      "title": "Sweater（Wikipedia英語版）",
+      "url": "https://en.wikipedia.org/wiki/Sweater",
+      "publisher": "Wikipedia",
+      "accessedAt": "2026-12-06"
+    }
+  ],
+  "createdAt": "2026-12-06",
+  "updatedAt": "2026-12-06",
+  "verification": "source-linked",
+  "kind": "item",
+  "group": "tops",
+  "usage": [
+    "ケーブルニットでトラッドに",
+    "シャツの上にニットを重ねて襟を見せる"
+  ],
+  "similarTerms": [
+    "cardigan"
+  ],
+  "confusingTerms": [
+    {
+      "id": "cardigan",
+      "difference": "カーディガンは前開きの編み物、セーターはかぶって着る編み物です。"
+    }
+  ],
+  "vrchatUsage": "編み目のテクスチャとふっくらした形状で暖かさを表現できます。"
+}

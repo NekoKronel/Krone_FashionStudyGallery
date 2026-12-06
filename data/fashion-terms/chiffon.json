@@ -1,0 +1,64 @@
+{
+  "id": "chiffon",
+  "name": "シフォン",
+  "reading": "しふぉん",
+  "aliases": [
+    "シフォン生地"
+  ],
+  "summary": "薄く、透け感のある軽やかな生地で、ふわりと揺れるのが特徴です。",
+  "description": "細い糸を平織りにした薄手の生地で、透け感と柔らかい揺れが特徴です。ブラウスやスカート、ワンピースの重ね（レイヤー）に使われ、軽やかで女性らしい印象を作ります。",
+  "tags": [
+    "素材",
+    "透け感",
+    "軽やか"
+  ],
+  "attributes": {
+    "gender": [
+      "ladies"
+    ],
+    "formality": "both",
+    "era": "modern",
+    "level": "beginner",
+    "vrchat": true
+  },
+  "related": {
+    "styles": [
+      "feminine",
+      "girly"
+    ],
+    "terms": [],
+    "items": [
+      "blouse"
+    ],
+    "techniques": [
+      "material-mixing"
+    ]
+  },
+  "sources": [
+    {
+      "title": "Chiffon (fabric)（Wikipedia英語版）",
+      "url": "https://en.wikipedia.org/wiki/Chiffon_(fabric)",
+      "publisher": "Wikipedia",
+      "accessedAt": "2026-12-06"
+    }
+  ],
+  "createdAt": "2026-12-06",
+  "updatedAt": "2026-12-06",
+  "verification": "source-linked",
+  "kind": "term",
+  "group": "material",
+  "usage": [
+    "シフォンのブラウスで軽やかに",
+    "シフォンスカートを重ねて透け感を出す"
+  ],
+  "similarTerms": [
+    "lace"
+  ],
+  "confusingTerms": [
+    {
+      "id": "satin",
+      "difference": "サテンは光沢が強く透けない生地、シフォンは光沢が控えめで透ける生地です。"
+    }
+  ],
+  "vrchatUsage": "シフォンは半透明（アルファ）のマテリアルで表現します。重なり部分の描画順に注意します。"
+}

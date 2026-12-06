@@ -1,0 +1,65 @@
+{
+  "id": "embroidery",
+  "name": "刺繍",
+  "reading": "ししゅう",
+  "aliases": [
+    "エンブロイダリー"
+  ],
+  "summary": "布の上に糸を縫い付けて、模様や絵柄を描く装飾のことです。",
+  "description": "針と糸で布に模様を描く装飾技法で、世界各地に独自の伝統があります。ワンポイントのロゴ刺繍から、全体を覆う華やかな花柄、民族衣装の幾何学模様まで多様です。手仕事の温かみや高級感を加えられます。",
+  "tags": [
+    "装飾",
+    "手仕事",
+    "民族"
+  ],
+  "attributes": {
+    "gender": [
+      "unisex"
+    ],
+    "formality": "both",
+    "era": "classic",
+    "level": "intermediate",
+    "vrchat": true
+  },
+  "related": {
+    "styles": [
+      "ethnic",
+      "mori-girl",
+      "fantasy"
+    ],
+    "terms": [],
+    "items": [
+      "blouse"
+    ],
+    "techniques": [
+      "decoration-density"
+    ]
+  },
+  "sources": [
+    {
+      "title": "Embroidery（Wikipedia英語版）",
+      "url": "https://en.wikipedia.org/wiki/Embroidery",
+      "publisher": "Wikipedia",
+      "accessedAt": "2026-12-06"
+    }
+  ],
+  "createdAt": "2026-12-06",
+  "updatedAt": "2026-12-06",
+  "verification": "source-linked",
+  "kind": "term",
+  "group": "detail",
+  "usage": [
+    "胸元のワンポイント刺繍",
+    "民族調の刺繍ブラウス"
+  ],
+  "similarTerms": [
+    "stitch"
+  ],
+  "confusingTerms": [
+    {
+      "id": "stitch",
+      "difference": "ステッチは縫い目、刺繍は糸で模様を描く装飾です。"
+    }
+  ],
+  "vrchatUsage": "刺繍は凹凸のあるノーマルマップと糸の光沢で表現すると立体感が出ます。"
+}

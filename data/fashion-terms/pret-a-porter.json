@@ -1,0 +1,60 @@
+{
+  "id": "pret-a-porter",
+  "name": "プレタポルテ",
+  "reading": "ぷれたぽるて",
+  "aliases": [
+    "既製服",
+    "レディ・トゥ・ウェア"
+  ],
+  "summary": "あらかじめ決まったサイズで作られ、店頭ですぐに買える既製服のことです。",
+  "description": "フランス語で「すぐに着られる」を意味し、英語ではレディ・トゥ・ウェアと呼ばれます。ファッションウィークで発表される多くのコレクションはプレタポルテで、デザイナーの作品性と量産を両立した服です。",
+  "tags": [
+    "ブランド",
+    "既製服",
+    "コレクション"
+  ],
+  "attributes": {
+    "gender": [
+      "unisex"
+    ],
+    "formality": "both",
+    "era": "modern",
+    "level": "advanced",
+    "vrchat": false
+  },
+  "related": {
+    "styles": [
+      "high-fashion",
+      "mode"
+    ],
+    "terms": [],
+    "items": [],
+    "techniques": []
+  },
+  "sources": [
+    {
+      "title": "Ready-to-wear（Wikipedia英語版）",
+      "url": "https://en.wikipedia.org/wiki/Ready-to-wear",
+      "publisher": "Wikipedia",
+      "accessedAt": "2026-12-06"
+    }
+  ],
+  "createdAt": "2026-12-06",
+  "updatedAt": "2026-12-06",
+  "verification": "source-linked",
+  "kind": "term",
+  "group": "culture",
+  "usage": [
+    "パリ・コレクションのプレタポルテ部門"
+  ],
+  "similarTerms": [
+    "haute-couture"
+  ],
+  "confusingTerms": [
+    {
+      "id": "haute-couture",
+      "difference": "オートクチュールは一点物の注文服、プレタポルテは量産される既製服です。"
+    }
+  ],
+  "vrchatUsage": "既製服の「サイズ展開」は、複数アバター対応衣装の考え方と似ています。"
+}

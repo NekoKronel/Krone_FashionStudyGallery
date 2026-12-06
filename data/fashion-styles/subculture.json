@@ -1,0 +1,130 @@
+{
+  "id": "subculture",
+  "name": "サブカル",
+  "reading": "さぶかる",
+  "aliases": [
+    "サブカル系",
+    "サブカルファッション"
+  ],
+  "summary": "音楽・漫画・アート・古着など、主流ではない文化への関心を服装で表現する、個性的なスタイルの総称です。",
+  "description": "「サブカルチャー」に由来し、バンドTシャツ、古着、個性的な柄、レトロな眼鏡、缶バッジなど、自分の好きな文化を服装で表現するスタイルです。特定の型があるというより、趣味や価値観が服装に表れる点が特徴です。\n日本では高円寺・下北沢などの街の文化と結びつけて語られることが多いです。",
+  "tags": [
+    "個性派",
+    "古着",
+    "音楽"
+  ],
+  "attributes": {
+    "gender": [
+      "unisex"
+    ],
+    "formality": "casual",
+    "era": "modern",
+    "level": "intermediate",
+    "vrchat": true
+  },
+  "related": {
+    "styles": [],
+    "terms": [
+      "fashion-culture"
+    ],
+    "items": [
+      "t-shirt",
+      "tote-bag"
+    ],
+    "techniques": [
+      "main-item",
+      "theme-unity"
+    ]
+  },
+  "sources": [
+    {
+      "title": "Subculture（Wikipedia英語版）",
+      "url": "https://en.wikipedia.org/wiki/Subculture",
+      "publisher": "Wikipedia",
+      "accessedAt": "2026-12-06"
+    },
+    {
+      "title": "Shimokitazawa（Wikipedia英語版）",
+      "url": "https://en.wikipedia.org/wiki/Shimokitazawa",
+      "publisher": "Wikipedia",
+      "accessedAt": "2026-12-06"
+    }
+  ],
+  "createdAt": "2026-12-06",
+  "updatedAt": "2026-12-06",
+  "verification": "source-linked",
+  "kind": "style",
+  "group": "subculture",
+  "history": "若者文化の多様化とともに、主流のファッションとは異なる表現を好む層の装いとして広まりました。",
+  "features": [
+    "趣味（音楽・漫画・アート）を表すアイテム",
+    "古着や個性的な柄",
+    "缶バッジ・眼鏡など小物で個性を出す"
+  ],
+  "silhouettes": [
+    "ゆったりしたAライン",
+    "古着らしいサイズ感のばらつき"
+  ],
+  "colors": [
+    {
+      "name": "マスタード",
+      "hex": "#c9a14a"
+    },
+    {
+      "name": "ボルドー",
+      "hex": "#6b2235"
+    },
+    {
+      "name": "グリーン",
+      "hex": "#3f6b4a"
+    },
+    {
+      "name": "ブラウン",
+      "hex": "#6b4a32"
+    },
+    {
+      "name": "ブラック",
+      "hex": "#1b1b1b"
+    }
+  ],
+  "tops": [
+    "バンドTシャツ",
+    "古着のシャツ",
+    "ニットベスト"
+  ],
+  "bottoms": [
+    "ロングスカート",
+    "ワイドパンツ"
+  ],
+  "shoes": [
+    "ドクターマーチン風ブーツ",
+    "キャンバススニーカー"
+  ],
+  "accessories": [
+    "缶バッジ",
+    "丸眼鏡",
+    "トートバッグ"
+  ],
+  "points": [
+    "好きなものを1つ主役にする",
+    "古着とベーシックな服を混ぜると取り入れやすい"
+  ],
+  "compatible": [
+    "vintage",
+    "retro",
+    "grunge",
+    "punk"
+  ],
+  "similar": [
+    "vintage"
+  ],
+  "confusing": [
+    {
+      "id": "vintage",
+      "difference": "ヴィンテージは年代物の服そのものの価値を重視し、サブカルは趣味や価値観の表現を重視します。"
+    }
+  ],
+  "vrchatTips": [
+    "缶バッジやステッカーなどの小物は、アバターの個性を出すのに手軽です"
+  ]
+}

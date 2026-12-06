@@ -1,0 +1,134 @@
+{
+  "id": "skater",
+  "name": "スケーター",
+  "reading": "すけーたー",
+  "aliases": [
+    "スケーターファッション",
+    "スケートスタイル"
+  ],
+  "summary": "スケートボードをする若者の服装から生まれた、ゆったりした動きやすい服とスケートシューズが特徴のスタイルです。",
+  "description": "スケートボードの動きやすさと耐久性から生まれた服装がファッションとして定着したものです。ゆったりしたTシャツ、チノやワークパンツ、キャップやビーニー、ソールの平らなスケートシューズが基本です。\n擦り切れや汚れも「味」として受け入れる気取らない雰囲気があり、スケートブランドのロゴTシャツはストリートファッションの定番になっています。",
+  "tags": [
+    "スケートボード",
+    "アメリカ",
+    "動きやすさ"
+  ],
+  "attributes": {
+    "gender": [
+      "unisex"
+    ],
+    "formality": "casual",
+    "era": "modern",
+    "level": "intermediate",
+    "vrchat": true
+  },
+  "related": {
+    "styles": [],
+    "terms": [
+      "oversize"
+    ],
+    "items": [
+      "sneakers",
+      "beanie",
+      "cap",
+      "t-shirt"
+    ],
+    "techniques": [
+      "volume-balance"
+    ]
+  },
+  "sources": [
+    {
+      "title": "Skate culture（Wikipedia英語版）",
+      "url": "https://en.wikipedia.org/wiki/Skate_culture",
+      "publisher": "Wikipedia",
+      "accessedAt": "2026-12-06"
+    },
+    {
+      "title": "Streetwear（Wikipedia英語版）",
+      "url": "https://en.wikipedia.org/wiki/Streetwear",
+      "publisher": "Wikipedia",
+      "accessedAt": "2026-12-06"
+    }
+  ],
+  "createdAt": "2026-12-06",
+  "updatedAt": "2026-12-06",
+  "verification": "source-linked",
+  "kind": "style",
+  "group": "street",
+  "history": "1970年代のカリフォルニアで、サーフィンの陸上版としてスケートボードが広まり、パンクやハードコアの音楽とともに独自のファッション文化が育ちました。",
+  "features": [
+    "動きやすいゆったりしたシルエット",
+    "丈夫なワーク系パンツ",
+    "フラットソールのスケートシューズ"
+  ],
+  "silhouettes": [
+    "トップス・ボトムスともにゆったりしたシルエット",
+    "太めのパンツの裾をくしゃっとためる"
+  ],
+  "colors": [
+    {
+      "name": "ブラック",
+      "hex": "#1b1b1b"
+    },
+    {
+      "name": "ホワイト",
+      "hex": "#f7f7f5"
+    },
+    {
+      "name": "ネイビー",
+      "hex": "#1f2a44"
+    },
+    {
+      "name": "ベージュ",
+      "hex": "#d8c3a5"
+    },
+    {
+      "name": "オリーブ",
+      "hex": "#6b6b47"
+    }
+  ],
+  "tops": [
+    "ロゴTシャツ",
+    "ロングスリーブT",
+    "フランネルシャツ",
+    "パーカー"
+  ],
+  "bottoms": [
+    "ワークパンツ",
+    "チノパン",
+    "ハーフパンツ"
+  ],
+  "shoes": [
+    "スケートシューズ",
+    "ハイカットスニーカー"
+  ],
+  "accessories": [
+    "キャップ",
+    "ビーニー",
+    "ソックス"
+  ],
+  "points": [
+    "パンツは太め、靴はボリュームのあるスケートシューズでバランスを取る",
+    "ソックスを見せる丈で遊ぶ",
+    "ロゴTシャツはブランドの世界観を理解して選ぶ"
+  ],
+  "compatible": [
+    "street",
+    "grunge",
+    "casual"
+  ],
+  "similar": [
+    "street"
+  ],
+  "confusing": [
+    {
+      "id": "street",
+      "difference": "ストリートは街の若者文化全般から生まれた総称、スケーターはその中でスケートボード文化に根ざしたものです。"
+    }
+  ],
+  "vrchatTips": [
+    "スケートボードをアクセサリーとして持たせると世界観が伝わりやすいです",
+    "裾のたまり（くしゃっとした布）はモデリングで表現すると雰囲気が出ます"
+  ]
+}

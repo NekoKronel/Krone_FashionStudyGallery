@@ -1,0 +1,64 @@
+{
+  "id": "sneakers",
+  "name": "スニーカー",
+  "reading": "すにーかー",
+  "aliases": [
+    "運動靴"
+  ],
+  "summary": "ゴム底の運動靴で、カジュアルからきれいめまで幅広く合わせられる定番の靴です。",
+  "description": "ゴム底で足音が静かなことが名前の由来とされます。キャンバス、レザー、ハイテク素材など種類が豊富で、ローカット・ハイカット、厚底などの形があります。ストリートでは主役になり、きれいめなコーデでは外しとしても活躍します。",
+  "tags": [
+    "靴",
+    "定番",
+    "初心者"
+  ],
+  "attributes": {
+    "gender": [
+      "unisex"
+    ],
+    "formality": "casual",
+    "era": "modern",
+    "level": "beginner",
+    "vrchat": true
+  },
+  "related": {
+    "styles": [
+      "street",
+      "casual",
+      "sports-mix"
+    ],
+    "terms": [
+      "hazushi"
+    ],
+    "items": [],
+    "techniques": [
+      "shoes-matching",
+      "hazushi-technique"
+    ]
+  },
+  "sources": [
+    {
+      "title": "Sneakers（Wikipedia英語版）",
+      "url": "https://en.wikipedia.org/wiki/Sneakers",
+      "publisher": "Wikipedia",
+      "accessedAt": "2026-12-06"
+    }
+  ],
+  "createdAt": "2026-12-06",
+  "updatedAt": "2026-12-06",
+  "verification": "source-linked",
+  "kind": "item",
+  "group": "shoes",
+  "usage": [
+    "白スニーカーでどんなコーデにも合わせる",
+    "スーツにスニーカーで外す"
+  ],
+  "similarTerms": [],
+  "confusingTerms": [
+    {
+      "id": "loafers",
+      "difference": "ローファーは紐のない革靴、スニーカーはゴム底の運動靴です。"
+    }
+  ],
+  "vrchatUsage": "靴はアバターの印象を大きく左右します。足の形やヒールの高さに合わせて調整が必要です。"
+}

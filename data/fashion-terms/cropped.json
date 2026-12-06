@@ -1,0 +1,68 @@
+{
+  "id": "cropped",
+  "name": "クロップド",
+  "reading": "くろっぷど",
+  "aliases": [
+    "クロップド丈",
+    "ショート丈"
+  ],
+  "summary": "通常より短い丈に切りそろえた形のことです。",
+  "description": "「切り取られた」という意味で、短い丈のトップス（クロップドT、クロップドジャケット）や、くるぶしが見える丈のパンツ（クロップドパンツ）を指します。重心が上がって脚が長く見える効果があります。",
+  "tags": [
+    "丈",
+    "脚長効果"
+  ],
+  "attributes": {
+    "gender": [
+      "unisex"
+    ],
+    "formality": "casual",
+    "era": "modern",
+    "level": "beginner",
+    "vrchat": true
+  },
+  "related": {
+    "styles": [
+      "y2k"
+    ],
+    "terms": [],
+    "items": [
+      "t-shirt"
+    ],
+    "techniques": [
+      "center-of-gravity",
+      "length-difference"
+    ]
+  },
+  "sources": [
+    {
+      "title": "Crop top（Wikipedia英語版）",
+      "url": "https://en.wikipedia.org/wiki/Crop_top",
+      "publisher": "Wikipedia",
+      "accessedAt": "2026-12-06"
+    },
+    {
+      "title": "Capri pants（Wikipedia英語版）",
+      "url": "https://en.wikipedia.org/wiki/Capri_pants",
+      "publisher": "Wikipedia",
+      "accessedAt": "2026-12-06"
+    }
+  ],
+  "createdAt": "2026-12-06",
+  "updatedAt": "2026-12-06",
+  "verification": "source-linked",
+  "kind": "term",
+  "group": "silhouette",
+  "usage": [
+    "クロップド丈のトップス＋ハイウエストのボトムス",
+    "クロップドパンツで足首を見せて抜け感を出す"
+  ],
+  "similarTerms": [],
+  "confusingTerms": [
+    {
+      "id": "tapered",
+      "difference": "テーパードは形（細くなる）を、クロップドは丈（短い）を表す言葉です。"
+    }
+  ],
+  "vrchatUsage": "へそ出しのクロップドトップスはアバター素体の腹部のテクスチャや形がそのまま見えるため、素体との相性を確認します。"
+}

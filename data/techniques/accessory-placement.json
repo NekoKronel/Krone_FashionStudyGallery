@@ -1,0 +1,83 @@
+{
+  "id": "accessory-placement",
+  "name": "アクセサリーの配置",
+  "reading": "あくせさりーのはいち",
+  "aliases": [
+    "小物の付け方"
+  ],
+  "summary": "アバターにアクセサリーや小物を、動きや見え方を考えて配置する方法です。",
+  "description": "アクセサリーは、アバターの骨（ボーン）に追従させて配置します。体のどの部分に付けるかによって、動いたときの見え方や、貫通のしやすさが変わります。装飾の密度の考え方と同様に、付ける場所を集中させ、主役のアクセサリーを決めると、まとまりが出ます。",
+  "tags": [
+    "VRChat",
+    "アクセサリー",
+    "アバター改変"
+  ],
+  "attributes": {
+    "gender": [
+      "unisex"
+    ],
+    "formality": "casual",
+    "era": "fantasy",
+    "level": "intermediate",
+    "vrchat": true
+  },
+  "related": {
+    "styles": [
+      "adventurer",
+      "wizard"
+    ],
+    "terms": [
+      "ribbon"
+    ],
+    "items": [
+      "necklace",
+      "choker",
+      "shoulder-bag",
+      "harness"
+    ],
+    "techniques": [
+      "accessory-usage",
+      "decoration-density"
+    ]
+  },
+  "sources": [
+    {
+      "title": "Avatars（VRChat Creator Documentation）",
+      "url": "https://creators.vrchat.com/avatars/",
+      "publisher": "VRChat",
+      "accessedAt": "2026-12-06"
+    },
+    {
+      "title": "PhysBones（VRChat Creator Documentation）",
+      "url": "https://creators.vrchat.com/common-components/physbones/",
+      "publisher": "VRChat",
+      "accessedAt": "2026-12-06"
+    }
+  ],
+  "createdAt": "2026-12-06",
+  "updatedAt": "2026-12-06",
+  "verification": "source-linked",
+  "kind": "technique",
+  "group": "vrchat",
+  "whatIs": "アクセサリーを、ボーンの追従と見え方を考えて配置する技法です。",
+  "howTo": [
+    "アクセサリーを追従させるボーン（頭・首・胸・腰・手など）を決める",
+    "動いたときに貫通しないか、ポーズを変えて確認する",
+    "顔まわり・腰まわりなど、装飾を集中させる場所を決める",
+    "揺れるアクセサリーには、揺れの強さを控えめに設定する"
+  ],
+  "why": "アクセサリーは視線を集めるポイントになるため、配置によって全体の印象が変わります。また、ボーンへの追従が適切でないと、動きの中で不自然に見えてしまいます。",
+  "goodExamples": [
+    "イヤリングは頭のボーンに追従させ、軽く揺らす",
+    "ベルトポーチは腰のボーンに追従させる"
+  ],
+  "badExamples": [
+    "胸のアクセサリーを腰のボーンに追従させ、体を曲げると貫通する"
+  ],
+  "combinations": [
+    "チョーカー＋イヤリング（顔まわりに集中）",
+    "ベルト＋ポーチ（腰まわりに集中）"
+  ],
+  "vrchat": "アクセサリーの数が多いとメッシュやマテリアルが増え、負荷が上がるため、必要なものを厳選します。",
+  "palettes": []
+}

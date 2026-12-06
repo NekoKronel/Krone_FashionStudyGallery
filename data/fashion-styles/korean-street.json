@@ -1,0 +1,136 @@
+{
+  "id": "korean-street",
+  "name": "韓国ストリート",
+  "reading": "かんこくすとりーと",
+  "aliases": [
+    "韓国ファッション",
+    "韓国系"
+  ],
+  "summary": "韓国の若者に人気のスタイルで、ゆったりしたシルエットとくすみカラー、きれいめとストリートのミックスが特徴です。",
+  "description": "K-POPアイドルやソウルの若者の装いから広まったスタイルで、オーバーサイズのトップス、ワイドパンツ、くすみカラーやモノトーンの配色、ロゴ入りのキャップなどが代表的です。\nストリートの要素にきれいめのシャツやスラックスを合わせるなど、性別を問わない中性的な雰囲気も特徴です。",
+  "tags": [
+    "韓国",
+    "K-POP",
+    "くすみカラー",
+    "オーバーサイズ"
+  ],
+  "attributes": {
+    "gender": [
+      "unisex"
+    ],
+    "formality": "casual",
+    "era": "modern",
+    "level": "beginner",
+    "vrchat": true
+  },
+  "related": {
+    "styles": [],
+    "terms": [
+      "oversize",
+      "wide"
+    ],
+    "items": [
+      "wide-pants",
+      "cap",
+      "sneakers"
+    ],
+    "techniques": [
+      "value-saturation",
+      "oversize-styling"
+    ]
+  },
+  "sources": [
+    {
+      "title": "Korean fashion（Wikipedia英語版）",
+      "url": "https://en.wikipedia.org/wiki/Korean_fashion",
+      "publisher": "Wikipedia",
+      "accessedAt": "2026-12-06"
+    },
+    {
+      "title": "Korean wave（Wikipedia英語版）",
+      "url": "https://en.wikipedia.org/wiki/Korean_wave",
+      "publisher": "Wikipedia",
+      "accessedAt": "2026-12-06"
+    }
+  ],
+  "createdAt": "2026-12-06",
+  "updatedAt": "2026-12-06",
+  "verification": "source-linked",
+  "kind": "style",
+  "group": "street",
+  "history": "2010年代以降、K-POPや韓国ドラマの世界的な人気とSNSの普及により、韓国のファッションが日本を含むアジア各国の若者に大きな影響を与えました。",
+  "features": [
+    "オーバーサイズ＋ワイドの組み合わせ",
+    "くすみカラー・ニュアンスカラー",
+    "ストリートときれいめのミックス"
+  ],
+  "silhouettes": [
+    "トップス・ボトムスともにゆったりしたAライン",
+    "ショート丈トップス＋ワイドパンツ"
+  ],
+  "colors": [
+    {
+      "name": "アイボリー",
+      "hex": "#efe9dd"
+    },
+    {
+      "name": "グレー",
+      "hex": "#9a9a9a"
+    },
+    {
+      "name": "ブラック",
+      "hex": "#1b1b1b"
+    },
+    {
+      "name": "ダスティブルー",
+      "hex": "#8aa0b8"
+    },
+    {
+      "name": "モカ",
+      "hex": "#9c7b63"
+    }
+  ],
+  "tops": [
+    "オーバーサイズシャツ",
+    "スウェット",
+    "ショート丈ニット"
+  ],
+  "bottoms": [
+    "ワイドスラックス",
+    "ワイドデニム",
+    "プリーツスカート"
+  ],
+  "shoes": [
+    "厚底スニーカー",
+    "ローファー"
+  ],
+  "accessories": [
+    "キャップ",
+    "ショルダーバッグ",
+    "シルバーリング"
+  ],
+  "points": [
+    "くすみカラー同士を合わせると柔らかい印象になる",
+    "オーバーサイズでもシャツなどのきれいめ要素を1点入れる",
+    "小物はシルバーで統一する"
+  ],
+  "compatible": [
+    "street",
+    "genderless",
+    "kireime-casual"
+  ],
+  "similar": [
+    "street",
+    "genderless"
+  ],
+  "confusing": [
+    {
+      "id": "street",
+      "difference": "ストリートは主にアメリカ発の若者文化に根ざし、韓国ストリートはK-POPなどの影響を受け、くすみカラーやきれいめとのミックスが特徴です。"
+    }
+  ],
+  "vrchatTips": [
+    "アイドル風アバター改変の定番です。くすみカラーはテクスチャの彩度を少し下げると再現しやすいです",
+    "ワイドパンツは裾の広がりが動きで破綻しやすいので注意します"
+  ]
+}

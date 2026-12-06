@@ -1,0 +1,76 @@
+{
+  "id": "photo-coordinate",
+  "name": "撮影時に映えるコーディネート",
+  "reading": "さつえいじにはえるこーでぃねーと",
+  "aliases": [
+    "写真映え",
+    "VRChatの撮影"
+  ],
+  "summary": "VRChatのカメラで撮影したときに、きれいに映る色・シルエット・小物の選び方です。",
+  "description": "写真では、全身のシルエットがはっきり見えること、背景との色の対比があること、顔まわりに視線が集まることが重要です。ワールドの背景や照明に対して、衣装の色が溶け込まないか、反対に浮きすぎないかを考えます。",
+  "tags": [
+    "VRChat",
+    "写真",
+    "撮影",
+    "中級者"
+  ],
+  "attributes": {
+    "gender": [
+      "unisex"
+    ],
+    "formality": "casual",
+    "era": "fantasy",
+    "level": "intermediate",
+    "vrchat": true
+  },
+  "related": {
+    "styles": [
+      "cyberpunk",
+      "gothic"
+    ],
+    "terms": [
+      "sashiiro"
+    ],
+    "items": [],
+    "techniques": [
+      "accent-color-usage",
+      "value-saturation",
+      "monotone-coordinate"
+    ]
+  },
+  "sources": [
+    {
+      "title": "Avatars（VRChat Creator Documentation）",
+      "url": "https://creators.vrchat.com/avatars/",
+      "publisher": "VRChat",
+      "accessedAt": "2026-12-06"
+    }
+  ],
+  "createdAt": "2026-12-06",
+  "updatedAt": "2026-12-06",
+  "verification": "source-linked",
+  "kind": "technique",
+  "group": "vrchat",
+  "whatIs": "写真という平面の中で、キャラクターが引き立つ衣装の考え方です。",
+  "howTo": [
+    "撮影するワールドの背景色と照明を確認する",
+    "背景と対比のある色を衣装に入れる（暗い背景なら明るい色や発光）",
+    "シルエットがはっきり分かる衣装にする（黒い背景に黒い服は避ける）",
+    "顔まわりにアクセサリーや明るい色を置いて視線を集める"
+  ],
+  "why": "写真は小さな画面で見られることが多いため、細かいディテールより、シルエットと色の対比がはっきりしていることが大切です。",
+  "goodExamples": [
+    "夜のワールドでエミッション（発光）のアクセントを入れる",
+    "明るい花畑で、白やパステルの衣装に濃い色の差し色"
+  ],
+  "badExamples": [
+    "暗いワールドで全身黒の衣装（シルエットが消える）"
+  ],
+  "combinations": [
+    "夜景＋ネオンのサイバーパンク",
+    "森＋アースカラーの冒険者",
+    "雪景色＋赤い差し色"
+  ],
+  "vrchat": "撮影時はワールドの照明によって色が変わるため、複数の場所で試し撮りすると衣装の見え方を確認できます。",
+  "palettes": []
+}

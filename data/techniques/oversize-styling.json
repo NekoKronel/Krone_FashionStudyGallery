@@ -1,0 +1,79 @@
+{
+  "id": "oversize-styling",
+  "name": "オーバーサイズの着こなし",
+  "reading": "おーばーさいずのきこなし",
+  "aliases": [
+    "ビッグシルエットの着こなし"
+  ],
+  "summary": "大きめの服をだらしなく見せず、おしゃれに着こなすためのポイントです。",
+  "description": "オーバーサイズの服は、リラックス感や今っぽさを出せる一方で、着方を間違えると「サイズが合っていない」ように見えてしまいます。デザインとして大きく作られた服を選ぶ、どこかを細くする、首・手首・足首を見せる、などの工夫で、意図的な着こなしに見せることができます。",
+  "tags": [
+    "シルエット",
+    "オーバーサイズ",
+    "ストリート"
+  ],
+  "attributes": {
+    "gender": [
+      "unisex"
+    ],
+    "formality": "casual",
+    "era": "modern",
+    "level": "beginner",
+    "vrchat": true
+  },
+  "related": {
+    "styles": [
+      "street",
+      "korean-street",
+      "menslike",
+      "genderless"
+    ],
+    "terms": [
+      "oversize",
+      "nukekan"
+    ],
+    "items": [
+      "hoodie",
+      "shirt"
+    ],
+    "techniques": [
+      "volume-balance",
+      "y-line-method"
+    ]
+  },
+  "sources": [
+    {
+      "title": "Streetwear（Wikipedia英語版）",
+      "url": "https://en.wikipedia.org/wiki/Streetwear",
+      "publisher": "Wikipedia",
+      "accessedAt": "2026-12-06"
+    }
+  ],
+  "createdAt": "2026-12-06",
+  "updatedAt": "2026-12-06",
+  "verification": "source-linked",
+  "kind": "technique",
+  "group": "silhouette",
+  "whatIs": "大きめの服を「意図して着ている」ように見せるための技法です。",
+  "howTo": [
+    "肩が落ちるデザイン（ドロップショルダー）など、大きく作られた服を選ぶ",
+    "ボトムスや靴など、どこか一か所を細くする",
+    "袖をまくる、裾を前だけインするなどで、手首やウエスト位置を見せる",
+    "素材にハリのあるものを選ぶとだらしなく見えにくい"
+  ],
+  "why": "サイズが大きいだけの服と、デザインとして大きい服は、肩の位置や袖の太さなどの比率が違います。体の細い部分（首・手首・足首）が見えると、服の中の体の大きさが想像でき、「わざと大きく着ている」と伝わります。",
+  "goodExamples": [
+    "ビッグシャツの袖をまくって手首を見せる",
+    "ビッグパーカーにテーパードパンツ"
+  ],
+  "badExamples": [
+    "自分のサイズより大きいだけの普通の服を着る",
+    "全身オーバーサイズで靴も大きい"
+  ],
+  "combinations": [
+    "ビッグTシャツ＋スキニー＋スニーカー",
+    "オーバーサイズのジャケット＋スラックス"
+  ],
+  "vrchat": "オーバーサイズの衣装は、複数のアバターに対応しやすい利点があります。ただし、腕を下ろしたときの脇の布の潰れに注意します。",
+  "palettes": []
+}

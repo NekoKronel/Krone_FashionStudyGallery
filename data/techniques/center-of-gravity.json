@@ -1,0 +1,76 @@
+{
+  "id": "center-of-gravity",
+  "name": "重心の調整",
+  "reading": "じゅうしんのちょうせい",
+  "aliases": [
+    "重心コントロール"
+  ],
+  "summary": "コーディネートの「重さ」を感じる位置を上げたり下げたりして、印象やスタイルを調整する方法です。",
+  "description": "服の色・ボリューム・装飾が集まっている位置が、見た目の重心になります。重心を上にすると脚が長く軽やかに、下にすると落ち着いた安定感のある印象になります。帽子・アクセサリー・ハイウエスト・短い丈のトップスで重心を上げ、ボリュームのある靴やロング丈のボトムスで重心を下げられます。",
+  "tags": [
+    "シルエット",
+    "スタイルアップ",
+    "中級者"
+  ],
+  "attributes": {
+    "gender": [
+      "unisex"
+    ],
+    "formality": "casual",
+    "era": "modern",
+    "level": "intermediate",
+    "vrchat": true
+  },
+  "related": {
+    "styles": [
+      "y2k"
+    ],
+    "terms": [
+      "cropped",
+      "silhouette-balance"
+    ],
+    "items": [
+      "platform-shoes",
+      "lace-up-boots",
+      "wide-pants"
+    ],
+    "techniques": [
+      "volume-balance",
+      "vertical-line"
+    ]
+  },
+  "sources": [
+    {
+      "title": "Composition (visual arts)（Wikipedia英語版）",
+      "url": "https://en.wikipedia.org/wiki/Composition_(visual_arts)",
+      "publisher": "Wikipedia",
+      "accessedAt": "2026-12-06"
+    }
+  ],
+  "createdAt": "2026-12-06",
+  "updatedAt": "2026-12-06",
+  "verification": "source-linked",
+  "kind": "technique",
+  "group": "silhouette",
+  "whatIs": "視覚的な重さの位置を調整して、全体のバランスや印象をコントロールする技法です。",
+  "howTo": [
+    "見せたい印象を決める（軽やか＝重心を上／落ち着き＝重心を下）",
+    "重心を上げたい場合：帽子・目立つ襟元・ハイウエスト・短い丈のトップスを使う",
+    "重心を下げたい場合：ロング丈・暗い色のボトムス・ボリュームのある靴を使う",
+    "濃い色は重く、明るい色は軽く見えることも利用する"
+  ],
+  "why": "重さを感じる位置が上にあると、下半身が長く見え、軽快な印象になります。逆に下にあると、どっしりとした安定感が生まれます。",
+  "goodExamples": [
+    "ハイウエストのパンツ＋短め丈のトップスで重心を上げる",
+    "厚底ブーツ＋ロングスカートで重心を下げて安定感を出す"
+  ],
+  "badExamples": [
+    "ローウエスト＋長い丈のトップスで脚が短く見える（意図していない場合）"
+  ],
+  "combinations": [
+    "帽子＋クロップド丈トップス（重心を上げる）",
+    "暗い色のボトムス＋厚底ブーツ（重心を下げる）"
+  ],
+  "vrchat": "デフォルメ頭身のアバターは頭が大きく重心が高いため、足元にボリュームのある靴を合わせると安定して見えます。",
+  "palettes": []
+}

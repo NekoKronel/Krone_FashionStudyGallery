@@ -1,0 +1,66 @@
+{
+  "id": "i-line",
+  "name": "Iライン",
+  "reading": "あいらいん",
+  "aliases": [
+    "アイライン",
+    "ストレートシルエット"
+  ],
+  "summary": "上から下までまっすぐ細長い、アルファベットの「I」のようなシルエットです。",
+  "description": "上半身から下半身まで幅を大きく変えず、縦にまっすぐ伸びるシルエットです。縦長の印象が強く、すっきりとスタイル良く見えるため、身長を高く見せたいときや大人っぽい印象にしたいときに使われます。",
+  "tags": [
+    "シルエット",
+    "すっきり"
+  ],
+  "attributes": {
+    "gender": [
+      "unisex"
+    ],
+    "formality": "both",
+    "era": "modern",
+    "level": "beginner",
+    "vrchat": true
+  },
+  "related": {
+    "styles": [
+      "mode",
+      "minimal"
+    ],
+    "terms": [],
+    "items": [
+      "slacks"
+    ],
+    "techniques": [
+      "i-line-method",
+      "vertical-line"
+    ]
+  },
+  "sources": [
+    {
+      "title": "Silhouette (clothing)（Wikipedia英語版）",
+      "url": "https://en.wikipedia.org/wiki/Silhouette_(clothing)",
+      "publisher": "Wikipedia",
+      "accessedAt": "2026-12-06"
+    }
+  ],
+  "createdAt": "2026-12-06",
+  "updatedAt": "2026-12-06",
+  "verification": "source-linked",
+  "diagram": "i-line",
+  "kind": "term",
+  "group": "silhouette",
+  "usage": [
+    "ロングコート＋ストレートパンツでIラインを作る",
+    "同系色でまとめると縦のラインが強調される"
+  ],
+  "similarTerms": [
+    "tight"
+  ],
+  "confusingTerms": [
+    {
+      "id": "y-line",
+      "difference": "Yラインは上半身にボリュームがあり下が細い形、Iラインは上下とも細めのまっすぐな形です。"
+    }
+  ],
+  "vrchatUsage": "Iラインの衣装は背を高く見せたいアバターに向いています。"
+}

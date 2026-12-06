@@ -1,0 +1,126 @@
+{
+  "id": "monotone-coordinate",
+  "name": "モノトーンコーデ",
+  "reading": "ものとーんこーで",
+  "aliases": [
+    "白黒コーデ"
+  ],
+  "summary": "白・黒・グレーの無彩色だけでまとめる、失敗しにくく洗練された配色の方法です。",
+  "description": "色みのない無彩色だけでコーディネートするため、色合わせで迷うことがなく、初心者でも洗練された印象を作りやすい方法です。黒が多いと引き締まって重厚に、白が多いと軽やかで清潔感のある印象になります。",
+  "tags": [
+    "配色",
+    "初心者",
+    "モノトーン"
+  ],
+  "attributes": {
+    "gender": [
+      "unisex"
+    ],
+    "formality": "casual",
+    "era": "modern",
+    "level": "beginner",
+    "vrchat": true
+  },
+  "related": {
+    "styles": [
+      "monotone",
+      "mode",
+      "mode-street"
+    ],
+    "terms": [
+      "one-tone"
+    ],
+    "items": [
+      "shirt",
+      "slacks"
+    ],
+    "techniques": [
+      "value-saturation",
+      "texture-unity",
+      "accent-color-usage"
+    ]
+  },
+  "sources": [
+    {
+      "title": "Monochrome（Wikipedia英語版）",
+      "url": "https://en.wikipedia.org/wiki/Monochrome",
+      "publisher": "Wikipedia",
+      "accessedAt": "2026-12-06"
+    },
+    {
+      "title": "Achromatic color（Wikipedia英語版）",
+      "url": "https://en.wikipedia.org/wiki/Achromatic_color",
+      "publisher": "Wikipedia",
+      "accessedAt": "2026-12-06"
+    }
+  ],
+  "createdAt": "2026-12-06",
+  "updatedAt": "2026-12-06",
+  "verification": "source-linked",
+  "kind": "technique",
+  "group": "color",
+  "whatIs": "白・黒・グレーの比率と配置で印象をコントロールする配色技法です。",
+  "howTo": [
+    "白・黒・グレーのどれを主役（最も面積が大きい色）にするか決める",
+    "上下で明暗を分けるか、同じ明るさでまとめるかを決める",
+    "素材の違い（ツヤのあるレザー、マットなコットン、凹凸のあるニット）で変化をつける",
+    "必要に応じて差し色や金属のアクセサリーを1点加える"
+  ],
+  "why": "無彩色同士はどの組み合わせでも色相がぶつからないため、必ず調和します。そのぶん明暗と素材感がはっきり見えるので、形の美しさが際立ちます。",
+  "goodExamples": [
+    "白シャツ＋黒スラックス＋黒の革靴",
+    "グレーのスウェット＋黒のワイドパンツ＋白スニーカー"
+  ],
+  "badExamples": [
+    "すべてが同じ黒で素材も同じ（のっぺりして見える）"
+  ],
+  "combinations": [
+    "黒7：白3のモード系",
+    "白多めの軽やかなモノトーン",
+    "モノトーン＋赤の差し色"
+  ],
+  "vrchat": "ワールドの照明の色を拾いやすいため、色付きの照明のワールドでも映えます。黒はRGB値を完全な0にせず、少し明るくして陰影を残します。",
+  "palettes": [
+    {
+      "label": "明暗に差をつけたモノトーン",
+      "good": true,
+      "colors": [
+        {
+          "name": "ブラック",
+          "hex": "#111111"
+        },
+        {
+          "name": "ブラック",
+          "hex": "#111111"
+        },
+        {
+          "name": "ホワイト",
+          "hex": "#f7f7f5"
+        },
+        {
+          "name": "グレー",
+          "hex": "#9a9a9a"
+        }
+      ]
+    },
+    {
+      "label": "近い明るさの暗色だけ",
+      "good": false,
+      "colors": [
+        {
+          "name": "ブラック",
+          "hex": "#111111"
+        },
+        {
+          "name": "チャコール",
+          "hex": "#262626"
+        },
+        {
+          "name": "ダークグレー",
+          "hex": "#2e2e2e"
+        }
+      ],
+      "note": "形や重なりが分からない"
+    }
+  ]
+}

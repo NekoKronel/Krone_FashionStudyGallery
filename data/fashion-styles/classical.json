@@ -1,0 +1,134 @@
+{
+  "id": "classical",
+  "name": "クラシカル",
+  "reading": "くらしかる",
+  "aliases": [
+    "クラシック",
+    "クラシカルスタイル"
+  ],
+  "summary": "昔の時代の服装を思わせる、落ち着いた色と伝統的なデザインで上品にまとめたスタイルです。",
+  "description": "ヨーロッパの20世紀前半やそれ以前の服装を連想させる、丸襟、ロング丈スカート、ツイードやベルベット、ボルドーやモスグリーンなどの深い色を使ったスタイルです。\n古典的な品の良さとノスタルジックな雰囲気が特徴で、ロリータやトラッドとも組み合わせやすいです。",
+  "tags": [
+    "上品",
+    "アンティーク",
+    "ロング丈"
+  ],
+  "attributes": {
+    "gender": [
+      "unisex",
+      "ladies"
+    ],
+    "formality": "both",
+    "era": "classic",
+    "level": "intermediate",
+    "vrchat": true
+  },
+  "related": {
+    "styles": [],
+    "terms": [
+      "tweed",
+      "velvet"
+    ],
+    "items": [
+      "blouse",
+      "lace-up-boots"
+    ],
+    "techniques": [
+      "worldview-costume",
+      "value-saturation"
+    ]
+  },
+  "sources": [
+    {
+      "title": "Victorian fashion（Wikipedia英語版）",
+      "url": "https://en.wikipedia.org/wiki/Victorian_fashion",
+      "publisher": "Wikipedia",
+      "accessedAt": "2026-12-06"
+    },
+    {
+      "title": "1910s in Western fashion（Wikipedia英語版）",
+      "url": "https://en.wikipedia.org/wiki/1910s_in_Western_fashion",
+      "publisher": "Wikipedia",
+      "accessedAt": "2026-12-06"
+    }
+  ],
+  "createdAt": "2026-12-06",
+  "updatedAt": "2026-12-06",
+  "verification": "source-linked",
+  "kind": "style",
+  "group": "girly",
+  "history": "過去の時代の服装を再解釈する試みは、ファッションの歴史の中で繰り返されてきました。日本では2010年代に古着や「レトロ」ブームとともに「クラシカル」という表現が広く使われるようになりました。",
+  "features": [
+    "丸襟・パフスリーブ・ロング丈",
+    "深みのある落ち着いた色",
+    "ツイード・ベルベットなどの伝統的素材"
+  ],
+  "silhouettes": [
+    "Xライン",
+    "ロング丈のAライン"
+  ],
+  "colors": [
+    {
+      "name": "ボルドー",
+      "hex": "#6b2235"
+    },
+    {
+      "name": "モスグリーン",
+      "hex": "#4f5a3a"
+    },
+    {
+      "name": "ブラウン",
+      "hex": "#6b4a32"
+    },
+    {
+      "name": "アイボリー",
+      "hex": "#efe9dd"
+    },
+    {
+      "name": "ネイビー",
+      "hex": "#1f2a44"
+    }
+  ],
+  "tops": [
+    "丸襟ブラウス",
+    "ニットベスト",
+    "ボレロ"
+  ],
+  "bottoms": [
+    "ロングフレアスカート",
+    "プリーツスカート"
+  ],
+  "shoes": [
+    "メリージェーン",
+    "レースアップブーツ"
+  ],
+  "accessories": [
+    "ブローチ",
+    "カメオ",
+    "レザーバッグ"
+  ],
+  "points": [
+    "色を深いトーンでそろえる",
+    "ブローチなどアンティーク調の小物を1点",
+    "肌の露出を控えると雰囲気が出る"
+  ],
+  "compatible": [
+    "lolita",
+    "trad",
+    "vintage",
+    "medieval-european"
+  ],
+  "similar": [
+    "retro",
+    "vintage"
+  ],
+  "confusing": [
+    {
+      "id": "retro",
+      "difference": "レトロは主に20世紀中頃（1950〜80年代）を懐かしむ雰囲気、クラシカルはより古典的・伝統的な上品さを指すことが多いです。"
+    }
+  ],
+  "vrchatTips": [
+    "ファンタジー系ワールドとの相性が良く、魔法学校風などの世界観にも応用できます"
+  ]
+}

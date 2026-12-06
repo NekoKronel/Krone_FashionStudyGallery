@@ -1,0 +1,69 @@
+{
+  "id": "x-line",
+  "name": "Xライン",
+  "reading": "えっくすらいん",
+  "aliases": [
+    "エックスライン",
+    "砂時計シルエット"
+  ],
+  "summary": "肩と裾に広がりを持たせ、ウエストを絞った、アルファベットの「X」のようなシルエットです。",
+  "description": "ウエストを細く見せ、上半身と下半身に広がりを持たせることでメリハリを作るシルエットです。フィット＆フレアのワンピースや、ベルトでウエストマークしたコーデが代表的で、女性らしくクラシックな印象になります。",
+  "tags": [
+    "シルエット",
+    "メリハリ",
+    "フェミニン"
+  ],
+  "attributes": {
+    "gender": [
+      "unisex",
+      "ladies"
+    ],
+    "formality": "both",
+    "era": "modern",
+    "level": "beginner",
+    "vrchat": true
+  },
+  "related": {
+    "styles": [
+      "feminine",
+      "classical",
+      "lolita"
+    ],
+    "terms": [],
+    "items": [
+      "belt"
+    ],
+    "techniques": [
+      "x-line-method",
+      "belt-usage"
+    ]
+  },
+  "sources": [
+    {
+      "title": "Hourglass figure（Wikipedia英語版）",
+      "url": "https://en.wikipedia.org/wiki/Hourglass_figure",
+      "publisher": "Wikipedia",
+      "accessedAt": "2026-12-06"
+    }
+  ],
+  "createdAt": "2026-12-06",
+  "updatedAt": "2026-12-06",
+  "verification": "source-linked",
+  "diagram": "x-line",
+  "kind": "term",
+  "group": "silhouette",
+  "usage": [
+    "ベルトでウエストを締めてXラインに",
+    "フィット＆フレアのワンピース"
+  ],
+  "similarTerms": [
+    "a-line"
+  ],
+  "confusingTerms": [
+    {
+      "id": "a-line",
+      "difference": "Aラインはウエストを絞らず裾が広がる形、Xラインはウエストを絞る形です。"
+    }
+  ],
+  "vrchatUsage": "コルセットやベルトでウエストを強調するファンタジー衣装に多い形です。"
+}

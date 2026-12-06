@@ -1,0 +1,77 @@
+{
+  "id": "outer-combination",
+  "name": "アウターとの組み合わせ",
+  "reading": "あうたーとのくみあわせ",
+  "aliases": [
+    "アウター選び"
+  ],
+  "summary": "アウターとその下に着る服の丈・シルエット・テイストを合わせて、全体のバランスを整える方法です。",
+  "description": "アウターは面積が大きく、全体の印象を決めるアイテムです。アウターの丈とインナーの丈の関係（アウターが長い／短い）、シルエット（ゆったり／細身）、テイスト（きれいめ／カジュアル）の組み合わせを意識すると、まとまりのある重ね着になります。",
+  "tags": [
+    "レイヤード",
+    "アウター"
+  ],
+  "attributes": {
+    "gender": [
+      "unisex"
+    ],
+    "formality": "casual",
+    "era": "modern",
+    "level": "beginner",
+    "vrchat": true
+  },
+  "related": {
+    "styles": [
+      "kireime-casual",
+      "mode"
+    ],
+    "terms": [
+      "layering"
+    ],
+    "items": [
+      "tailored-jacket",
+      "chester-coat",
+      "ma-1",
+      "hoodie"
+    ],
+    "techniques": [
+      "length-difference",
+      "volume-balance"
+    ]
+  },
+  "sources": [
+    {
+      "title": "Coat (clothing)（Wikipedia英語版）",
+      "url": "https://en.wikipedia.org/wiki/Coat_(clothing)",
+      "publisher": "Wikipedia",
+      "accessedAt": "2026-12-06"
+    }
+  ],
+  "createdAt": "2026-12-06",
+  "updatedAt": "2026-12-06",
+  "verification": "source-linked",
+  "kind": "technique",
+  "group": "layered",
+  "whatIs": "アウターと中に着る服の関係を設計し、全体のバランスを整える技法です。",
+  "howTo": [
+    "アウターの丈を確認する（ショート丈／ミドル丈／ロング丈）",
+    "ショート丈アウターにはハイウエストのボトムスなどで脚長に",
+    "ロング丈アウターにはすっきりしたボトムスで縦長に",
+    "アウターのテイストと反対のインナーで外すと、こなれ感が出る"
+  ],
+  "why": "アウターは外から見える面積が最も大きいため、全体のシルエットを決定づけます。中の服との丈やボリュームの関係が整うと、全体が自然にまとまります。",
+  "goodExamples": [
+    "ロングコート＋細身のパンツ",
+    "MA-1＋ワイドパンツ（短い丈で重心を上げる）",
+    "テーラードジャケット＋パーカー（外し）"
+  ],
+  "badExamples": [
+    "アウターよりインナーの丈が長く、不自然にはみ出す（意図していない場合）"
+  ],
+  "combinations": [
+    "チェスターコート＋タートルネック＋スラックス",
+    "デニムジャケット＋ワンピース"
+  ],
+  "vrchat": "アウターを別パーツにしておくと、着脱ギミックで季節やシーンの切り替えができます。",
+  "palettes": []
+}

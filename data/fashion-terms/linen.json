@@ -1,0 +1,66 @@
+{
+  "id": "linen",
+  "name": "リネン",
+  "reading": "りねん",
+  "aliases": [
+    "麻",
+    "亜麻"
+  ],
+  "summary": "亜麻（フラックス）の繊維から作られる、さらりとした肌触りで涼しい天然素材です。",
+  "description": "通気性と吸水性に優れ、乾きやすいため夏の服に多く使われます。独特のシャリ感と自然なシワ感が魅力で、ナチュラルな雰囲気を演出できます。日本語の「麻」は亜麻（リネン）や苧麻（ラミー）などの総称です。",
+  "tags": [
+    "素材",
+    "天然繊維",
+    "夏"
+  ],
+  "attributes": {
+    "gender": [
+      "unisex"
+    ],
+    "formality": "casual",
+    "era": "modern",
+    "level": "beginner",
+    "vrchat": false
+  },
+  "related": {
+    "styles": [
+      "mori-girl",
+      "medieval-european"
+    ],
+    "terms": [],
+    "items": [
+      "shirt"
+    ],
+    "techniques": [
+      "seasonality",
+      "texture-unity"
+    ]
+  },
+  "sources": [
+    {
+      "title": "Linen（Wikipedia英語版）",
+      "url": "https://en.wikipedia.org/wiki/Linen",
+      "publisher": "Wikipedia",
+      "accessedAt": "2026-12-06"
+    }
+  ],
+  "createdAt": "2026-12-06",
+  "updatedAt": "2026-12-06",
+  "verification": "source-linked",
+  "kind": "term",
+  "group": "material",
+  "usage": [
+    "リネンシャツで涼しげな夏コーデ",
+    "シワ感を味わいとして楽しむ"
+  ],
+  "similarTerms": [
+    "cotton"
+  ],
+  "confusingTerms": [
+    {
+      "id": "cotton",
+      "difference": "コットンは柔らかく肌なじみが良く、リネンはハリがありシワ感が出やすいのが違いです。"
+    }
+  ],
+  "vrchatUsage": "リネンの粗い織り目は細かいノーマルマップで表現すると自然です。"
+}

@@ -1,0 +1,65 @@
+{
+  "id": "a-line",
+  "name": "Aライン",
+  "reading": "えーらいん",
+  "aliases": [
+    "エーライン",
+    "台形シルエット"
+  ],
+  "summary": "上が細く、裾に向かって広がる、アルファベットの「A」のような形のシルエットです。",
+  "description": "肩や上半身はコンパクトで、裾に向かって広がる台形のシルエットです。フレアスカートやトラペーズワンピースが代表的で、可愛らしく軽やかな印象になり、下半身の体型をカバーしやすいのも特徴です。20世紀半ばにデザイナーが発表したコレクションで名付けられたとされています。",
+  "tags": [
+    "シルエット",
+    "可愛い"
+  ],
+  "attributes": {
+    "gender": [
+      "unisex"
+    ],
+    "formality": "both",
+    "era": "modern",
+    "level": "beginner",
+    "vrchat": true
+  },
+  "related": {
+    "styles": [
+      "girly",
+      "lolita"
+    ],
+    "terms": [],
+    "items": [
+      "flare-skirt"
+    ],
+    "techniques": [
+      "a-line-method"
+    ]
+  },
+  "sources": [
+    {
+      "title": "A-line (clothing)（Wikipedia英語版）",
+      "url": "https://en.wikipedia.org/wiki/A-line_(clothing)",
+      "publisher": "Wikipedia",
+      "accessedAt": "2026-12-06"
+    }
+  ],
+  "createdAt": "2026-12-06",
+  "updatedAt": "2026-12-06",
+  "verification": "source-linked",
+  "diagram": "a-line",
+  "kind": "term",
+  "group": "silhouette",
+  "usage": [
+    "Aラインのワンピースで可愛らしい印象に",
+    "コンパクトなトップス＋フレアスカートでAラインを作る"
+  ],
+  "similarTerms": [
+    "flare"
+  ],
+  "confusingTerms": [
+    {
+      "id": "x-line",
+      "difference": "Xラインはウエストを絞って上下を広げる形、Aラインはウエストを絞らず裾だけが広がる形です。"
+    }
+  ],
+  "vrchatUsage": "Aラインのスカートは脚の動きとの干渉が少なく、物理ボーンとも相性が良い形です。"
+}

@@ -1,0 +1,138 @@
+{
+  "id": "techwear",
+  "name": "テックウェア",
+  "reading": "てっくうぇあ",
+  "aliases": [
+    "テック系"
+  ],
+  "summary": "防水素材や多機能ポケットなど、機能性の高い素材とデザインを都会的に取り入れた、黒を基調とする未来的なスタイルです。",
+  "description": "アウトドアや軍用で培われた高機能素材（防水透湿素材など）、立体裁断、バックルやストラップ、多数のポケットといった機能的ディテールを、都市生活向けのファッションとして構成したスタイルです。\n黒やグレーを中心にした配色と、機能を視覚的に強調したデザインが特徴で、サイバーパンク的な世界観とも親和性が高いです。",
+  "tags": [
+    "機能性",
+    "黒",
+    "未来的",
+    "アウトドア"
+  ],
+  "attributes": {
+    "gender": [
+      "unisex"
+    ],
+    "formality": "casual",
+    "era": "modern",
+    "level": "intermediate",
+    "vrchat": true
+  },
+  "related": {
+    "styles": [],
+    "terms": [
+      "tapered",
+      "layered"
+    ],
+    "items": [
+      "cargo-pants",
+      "harness",
+      "backpack"
+    ],
+    "techniques": [
+      "material-mixing",
+      "monotone-coordinate",
+      "material-unity"
+    ]
+  },
+  "sources": [
+    {
+      "title": "Techwear（Wikipedia英語版）",
+      "url": "https://en.wikipedia.org/wiki/Techwear",
+      "publisher": "Wikipedia",
+      "accessedAt": "2026-12-06"
+    },
+    {
+      "title": "Gore-Tex（Wikipedia英語版）",
+      "url": "https://en.wikipedia.org/wiki/Gore-Tex",
+      "publisher": "Wikipedia",
+      "accessedAt": "2026-12-06"
+    }
+  ],
+  "createdAt": "2026-12-06",
+  "updatedAt": "2026-12-06",
+  "verification": "source-linked",
+  "kind": "style",
+  "group": "street",
+  "history": "2000年代以降、アウトドアブランドやデザイナーが都市向けの機能服を発表したことで形成され、2010年代後半にSNSを通じて「テックウェア」という呼び名が広まりました。",
+  "features": [
+    "防水・撥水などの機能素材",
+    "ストラップ・バックル・多数のポケット",
+    "黒・グレーを中心にしたモノトーン配色"
+  ],
+  "silhouettes": [
+    "シャープなIライン",
+    "上半身にレイヤーを重ね、裾を絞ったテーパードパンツ"
+  ],
+  "colors": [
+    {
+      "name": "ブラック",
+      "hex": "#111111"
+    },
+    {
+      "name": "チャコール",
+      "hex": "#3a3a3a"
+    },
+    {
+      "name": "グレー",
+      "hex": "#7a7a7a"
+    },
+    {
+      "name": "オリーブ",
+      "hex": "#4d5034"
+    },
+    {
+      "name": "オレンジ（差し色）",
+      "hex": "#e0641b"
+    }
+  ],
+  "tops": [
+    "シェルジャケット",
+    "フーディー",
+    "ハイネックインナー"
+  ],
+  "bottoms": [
+    "カーゴパンツ",
+    "テーパードパンツ",
+    "ジョガーパンツ"
+  ],
+  "shoes": [
+    "ハイテクスニーカー",
+    "タクティカルブーツ"
+  ],
+  "accessories": [
+    "チェストリグ",
+    "スリングバッグ",
+    "ネックゲイター",
+    "ハーネス"
+  ],
+  "points": [
+    "色は黒・グレーにまとめ、差し色は1点",
+    "ストラップやバックルの量で印象の強さを調整する",
+    "パンツの裾を絞ってシャープに見せる"
+  ],
+  "compatible": [
+    "cyberpunk",
+    "sf-futuristic",
+    "mode-street",
+    "military"
+  ],
+  "similar": [
+    "cyberpunk",
+    "military"
+  ],
+  "confusing": [
+    {
+      "id": "cyberpunk",
+      "difference": "サイバーパンクはSF作品の世界観を表現する創作寄りのスタイルで、ネオンカラーや機械的な装飾が加わります。テックウェアは現実に着られる機能服が中心です。"
+    }
+  ],
+  "vrchatTips": [
+    "ストラップやバックルは別メッシュにして、揺れや物理ボーンを付けると立体感が出ます",
+    "黒い服は陰影がつぶれやすいので、素材ごとに光沢や質感（マット/ナイロン）を変えます"
+  ]
+}

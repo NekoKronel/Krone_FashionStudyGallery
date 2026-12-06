@@ -1,0 +1,87 @@
+{
+  "id": "vrchat-3d-fashion-market",
+  "name": "アバター向け3D衣装市場の拡大",
+  "reading": "あばたーむけすりーでぃーいしょうしじょうのかくだい",
+  "aliases": [
+    "BOOTH 3Dモデル市場"
+  ],
+  "summary": "VRChatなどで使うアバター向けの3D衣装・アクセサリーの市場が大きく成長していると報じられています（2026年前半の情報のため、最新の動向は次回の収集で確認します）。",
+  "description": "2026年2月の報道によると、創作物の販売サイトBOOTHの3Dモデルカテゴリの2025年の取扱高は100億円を超え、アバター本体だけでなく、着せ替え用の衣服やアクセサリーを含む複数のアセットを購入する傾向が見られるとされています。\nまた、VRChat向けの衣装デザイナーが登壇するイベントや、VRChat内のワールドと連動した即売会なども開催されており、バーチャルファッションが一つの文化として定着しつつあります。\n本記事の情報は2026年前半に公開されたもので、12月時点の最新動向ではないため「要観察」として扱っています。",
+  "tags": [
+    "VRChat",
+    "バーチャルファッション",
+    "BOOTH",
+    "要観察"
+  ],
+  "attributes": {
+    "gender": [
+      "unisex"
+    ],
+    "formality": "casual",
+    "era": "fantasy",
+    "level": "beginner",
+    "vrchat": true
+  },
+  "related": {
+    "styles": [
+      "street",
+      "gothic",
+      "fantasy"
+    ],
+    "terms": [
+      "fashion-culture"
+    ],
+    "items": [],
+    "techniques": [
+      "real-to-avatar",
+      "texture-color-matching",
+      "avatar-body-type"
+    ]
+  },
+  "sources": [
+    {
+      "title": "BOOTH、3Dモデルの取引規模が\"100億円\"超え（Real Sound テック）",
+      "url": "https://realsound.jp/tech/2026/02/post-2303955.html",
+      "publisher": "Real Sound",
+      "publishedAt": "2026-02-12",
+      "accessedAt": "2026-12-06"
+    },
+    {
+      "title": "BOOTH Festival VRChat Edition 2026（MoguraVR）",
+      "url": "https://www.moguravr.com/booth-festival-vrchat-edition-2026/",
+      "publisher": "MoguraVR",
+      "accessedAt": "2026-12-06"
+    },
+    {
+      "title": "VRChat 3D衣装デザイナー座談会（CGWORLD）",
+      "url": "https://cgworld.jp/special/blenderfes/vol6/?p=951",
+      "publisher": "CGWORLD",
+      "accessedAt": "2026-12-06"
+    }
+  ],
+  "createdAt": "2026-12-06",
+  "updatedAt": "2026-12-06",
+  "verification": "source-linked",
+  "kind": "trend",
+  "trendType": "vrchat",
+  "targetMonth": "2026-12",
+  "fetchedAt": "2026-12-06",
+  "status": "watch",
+  "confidence": "medium",
+  "archived": false,
+  "reasons": [
+    "バーチャル空間での自己表現として、アバターの衣装を着せ替える文化が広がっているため",
+    "衣装デザイナーやイベントなど、バーチャルファッションの担い手が増えているため"
+  ],
+  "features": [
+    "アバター本体と衣装・アクセサリーを組み合わせて購入する傾向",
+    "複数アバター対応の衣装",
+    "現実のファッションを取り入れたバーチャル衣装ブランド"
+  ],
+  "examples": [
+    "手持ちのアバターに対応した衣装を選び、配色を改変して自分らしくする",
+    "現実のジャンル（ストリート、ゴシックなど）を参考に衣装を組み合わせる"
+  ],
+  "colors": [],
+  "generatedBy": "human"
+}

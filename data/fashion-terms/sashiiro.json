@@ -1,0 +1,71 @@
+{
+  "id": "sashiiro",
+  "name": "差し色",
+  "reading": "さしいろ",
+  "aliases": [
+    "アクセントカラー"
+  ],
+  "summary": "全体の配色の中に、少量だけ目立つ色を入れてアクセントにすることです。",
+  "description": "ベーシックな色でまとめたコーディネートに、赤や黄色などの目立つ色を小さな面積で加えることを指します。全体が引き締まり、視線を集めるポイントができます。靴、バッグ、マフラー、靴下などの小物で取り入れると失敗しにくいです。",
+  "tags": [
+    "配色",
+    "初心者",
+    "アクセント"
+  ],
+  "attributes": {
+    "gender": [
+      "unisex"
+    ],
+    "formality": "casual",
+    "era": "modern",
+    "level": "beginner",
+    "vrchat": true
+  },
+  "related": {
+    "styles": [
+      "simple-casual",
+      "monotone"
+    ],
+    "terms": [],
+    "items": [
+      "scarf"
+    ],
+    "techniques": [
+      "accent-color-usage",
+      "base-assort-accent"
+    ]
+  },
+  "sources": [
+    {
+      "title": "Accent color（Wikipedia英語版）",
+      "url": "https://en.wikipedia.org/wiki/Accent_color",
+      "publisher": "Wikipedia",
+      "accessedAt": "2026-12-06"
+    },
+    {
+      "title": "Color scheme（Wikipedia英語版）",
+      "url": "https://en.wikipedia.org/wiki/Color_scheme",
+      "publisher": "Wikipedia",
+      "accessedAt": "2026-12-06"
+    }
+  ],
+  "createdAt": "2026-12-06",
+  "updatedAt": "2026-12-06",
+  "verification": "source-linked",
+  "kind": "term",
+  "group": "jargon",
+  "usage": [
+    "モノトーンコーデに赤いバッグを差し色に",
+    "ネイビーのコーデに黄色のニット帽"
+  ],
+  "similarTerms": [
+    "one-tone"
+  ],
+  "confusingTerms": [
+    {
+      "id": "one-tone",
+      "difference": "ワントーンは同じ色系統でまとめる配色、差し色はあえて違う色を少量入れる配色です。"
+    }
+  ],
+  "vrchatUsage": "アバターの瞳や髪のメッシュの色を差し色にすると、衣装とキャラクターに一体感が出ます。"
+}

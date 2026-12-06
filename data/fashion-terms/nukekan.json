@@ -1,0 +1,62 @@
+{
+  "id": "nukekan",
+  "name": "抜け感",
+  "reading": "ぬけかん",
+  "aliases": [
+    "こなれ感"
+  ],
+  "summary": "きちんとしすぎず、どこかに力の抜けたゆとりを感じさせる雰囲気のことです。",
+  "description": "日本のファッションでよく使われる表現で、完璧に整えすぎず、適度にゆるさや軽さを残すことで、自然でおしゃれに見える状態を指します。首・手首・足首などを見せる、袖をまくる、シャツのボタンを開けるなどの方法で作ります。",
+  "tags": [
+    "初心者",
+    "雰囲気",
+    "こなれ感"
+  ],
+  "attributes": {
+    "gender": [
+      "unisex"
+    ],
+    "formality": "casual",
+    "era": "modern",
+    "level": "beginner",
+    "vrchat": false
+  },
+  "related": {
+    "styles": [
+      "french-casual",
+      "menslike"
+    ],
+    "terms": [],
+    "items": [],
+    "techniques": [
+      "hazushi-technique"
+    ]
+  },
+  "sources": [
+    {
+      "title": "Sprezzatura（Wikipedia英語版）",
+      "url": "https://en.wikipedia.org/wiki/Sprezzatura",
+      "publisher": "Wikipedia",
+      "accessedAt": "2026-12-06"
+    }
+  ],
+  "createdAt": "2026-12-06",
+  "updatedAt": "2026-12-06",
+  "verification": "source-linked",
+  "kind": "term",
+  "group": "jargon",
+  "usage": [
+    "袖をまくって手首を見せ、抜け感を出す",
+    "足首の見える丈で抜け感をプラス"
+  ],
+  "similarTerms": [
+    "hazushi"
+  ],
+  "confusingTerms": [
+    {
+      "id": "hazushi",
+      "difference": "外しは意図的に違うテイストを混ぜる技術、抜け感は力が抜けた軽やかな「雰囲気」を指します。"
+    }
+  ],
+  "vrchatUsage": "肌の見える部分（首・手首・足首）を少し作ると、アバターでも軽やかな印象になります。"
+}

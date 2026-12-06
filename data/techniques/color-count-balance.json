@@ -1,0 +1,118 @@
+{
+  "id": "color-count-balance",
+  "name": "色数のバランス",
+  "reading": "いろかずのばらんす",
+  "aliases": [
+    "3色ルール"
+  ],
+  "summary": "全身に使う色を3色程度までに抑えると、まとまりのあるコーディネートになるという考え方です。",
+  "description": "色数が多いほど、組み合わせの難易度が上がります。初心者は「全身で3色まで」を目安にすると、失敗が少なくなります。白・黒・グレー・ネイビー・ベージュなどのベーシックカラーは1色として数えずに、有彩色を1〜2色に絞るという考え方もあります。柄物の場合は、柄の中の色も数に入れて考えます。",
+  "tags": [
+    "配色",
+    "初心者",
+    "基礎"
+  ],
+  "attributes": {
+    "gender": [
+      "unisex"
+    ],
+    "formality": "casual",
+    "era": "modern",
+    "level": "beginner",
+    "vrchat": true
+  },
+  "related": {
+    "styles": [
+      "casual",
+      "simple-casual",
+      "minimal"
+    ],
+    "terms": [
+      "sashiiro"
+    ],
+    "items": [],
+    "techniques": [
+      "base-assort-accent",
+      "accent-color-usage"
+    ]
+  },
+  "sources": [
+    {
+      "title": "Color scheme（Wikipedia英語版）",
+      "url": "https://en.wikipedia.org/wiki/Color_scheme",
+      "publisher": "Wikipedia",
+      "accessedAt": "2026-12-06"
+    }
+  ],
+  "createdAt": "2026-12-06",
+  "updatedAt": "2026-12-06",
+  "verification": "source-linked",
+  "kind": "technique",
+  "group": "color",
+  "whatIs": "コーディネート全体で使う色の数を制限して、統一感を出す技法です。",
+  "howTo": [
+    "全身に使っている色を数える（靴やバッグも含む）",
+    "4色以上あれば、どれかを無彩色やベースカラーに置き換える",
+    "柄物を使う場合は、柄の中の1色をほかのアイテムに拾う",
+    "色数を増やしたい場合は、トーンをそろえる"
+  ],
+  "why": "色が少ないほど、見る人は全体を一つのまとまりとして認識しやすくなります。色が多すぎると視線があちこちに散らばり、まとまりのない印象を与えてしまいます。",
+  "goodExamples": [
+    "白・ネイビー・ブラウンの3色コーデ",
+    "チェックのスカートの中の赤をバッグに拾う"
+  ],
+  "badExamples": [
+    "赤いトップス、黄色いパンツ、緑の靴、紫のバッグ"
+  ],
+  "combinations": [
+    "ベーシック2色＋差し色1色",
+    "無彩色＋有彩色1色"
+  ],
+  "vrchat": "アバターは髪・瞳・肌の色もあるため、衣装の色数はさらに控えめにすると全体がまとまります。",
+  "palettes": [
+    {
+      "label": "3色",
+      "good": true,
+      "colors": [
+        {
+          "name": "ホワイト",
+          "hex": "#f7f7f5"
+        },
+        {
+          "name": "ネイビー",
+          "hex": "#1f2a44"
+        },
+        {
+          "name": "ブラウン",
+          "hex": "#6b4a32"
+        }
+      ]
+    },
+    {
+      "label": "5色以上",
+      "good": false,
+      "colors": [
+        {
+          "name": "レッド",
+          "hex": "#c0392b"
+        },
+        {
+          "name": "イエロー",
+          "hex": "#e3c14d"
+        },
+        {
+          "name": "グリーン",
+          "hex": "#2f8f5b"
+        },
+        {
+          "name": "パープル",
+          "hex": "#6a2cff"
+        },
+        {
+          "name": "オレンジ",
+          "hex": "#e0641b"
+        }
+      ]
+    }
+  ]
+}

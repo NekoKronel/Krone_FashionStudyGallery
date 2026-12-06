@@ -1,0 +1,119 @@
+{
+  "id": "base-assort-accent",
+  "name": "ベースカラー・アソートカラー・アクセントカラー",
+  "reading": "べーすからー・あそーとからー・あくせんとからー",
+  "aliases": [
+    "配色の黄金比",
+    "70:25:5"
+  ],
+  "summary": "全体の約70%を占めるベースカラー、約25%のアソートカラー、約5%のアクセントカラーの3つで配色を考える方法です。",
+  "description": "インテリアやデザインでも使われる配色の考え方で、面積の比率を決めて色を配置します。ベースカラーは全体の土台（アウターやボトムスなど大きな面積）、アソートカラー（サブカラー）はベースを補う色、アクセントカラーは全体を引き締める少量の色です。比率は目安で、厳密に守る必要はありません。",
+  "tags": [
+    "配色",
+    "初心者",
+    "基礎",
+    "比率"
+  ],
+  "attributes": {
+    "gender": [
+      "unisex"
+    ],
+    "formality": "casual",
+    "era": "modern",
+    "level": "beginner",
+    "vrchat": true
+  },
+  "related": {
+    "styles": [
+      "simple-casual",
+      "kireime-casual"
+    ],
+    "terms": [
+      "sashiiro"
+    ],
+    "items": [],
+    "techniques": [
+      "accent-color-usage",
+      "color-count-balance"
+    ]
+  },
+  "sources": [
+    {
+      "title": "Color scheme（Wikipedia英語版）",
+      "url": "https://en.wikipedia.org/wiki/Color_scheme",
+      "publisher": "Wikipedia",
+      "accessedAt": "2026-12-06"
+    }
+  ],
+  "createdAt": "2026-12-06",
+  "updatedAt": "2026-12-06",
+  "verification": "source-linked",
+  "kind": "technique",
+  "group": "color",
+  "whatIs": "色を「役割」と「面積比」で考える、配色の基本フレームワークです。",
+  "howTo": [
+    "ベースカラーを決める（面積の大きいアイテムの色）",
+    "ベースと相性の良いアソートカラーを選ぶ（類似色や無彩色が無難）",
+    "アクセントカラーを小物で加える",
+    "全身を鏡や写真で見て、面積比を確認する"
+  ],
+  "why": "色に主従関係をつけることで、見る人が「どこを見ればよいか」が分かり、まとまった印象になります。色の量が均等だと視線が迷い、落ち着かない印象になります。",
+  "goodExamples": [
+    "ネイビーのコート（ベース）＋グレーのパンツ（アソート）＋赤のマフラー（アクセント）"
+  ],
+  "badExamples": [
+    "3色をすべて同じ面積で使う"
+  ],
+  "combinations": [
+    "ベース：ベージュ／アソート：白／アクセント：黒",
+    "ベース：黒／アソート：グレー／アクセント：シルバー"
+  ],
+  "vrchat": "衣装のテクスチャを作るときも、70:25:5の比率で色面を割り振ると、まとまった衣装になります。",
+  "palettes": [
+    {
+      "label": "70:25:5",
+      "good": true,
+      "colors": [
+        {
+          "name": "ネイビー",
+          "hex": "#1f2a44"
+        },
+        {
+          "name": "ネイビー",
+          "hex": "#1f2a44"
+        },
+        {
+          "name": "ネイビー",
+          "hex": "#1f2a44"
+        },
+        {
+          "name": "グレー",
+          "hex": "#9a9a9a"
+        },
+        {
+          "name": "レッド",
+          "hex": "#c0392b"
+        }
+      ],
+      "note": "ネイビー・グレー・レッド"
+    },
+    {
+      "label": "3色が同じ面積",
+      "good": false,
+      "colors": [
+        {
+          "name": "ネイビー",
+          "hex": "#1f2a44"
+        },
+        {
+          "name": "レッド",
+          "hex": "#c0392b"
+        },
+        {
+          "name": "イエロー",
+          "hex": "#e3c14d"
+        }
+      ]
+    }
+  ]
+}

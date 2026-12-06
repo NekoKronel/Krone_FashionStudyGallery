@@ -1,0 +1,65 @@
+{
+  "id": "camisole",
+  "name": "キャミソール",
+  "reading": "きゃみそーる",
+  "aliases": [
+    "キャミ"
+  ],
+  "summary": "細い肩ひもで吊るす、袖のない女性向けのトップスです。",
+  "description": "細いストラップで吊るすトップスで、もともとは下着でしたが、現在ではレイヤードのインナーや夏の一枚着として使われます。キャミソールワンピースも人気です。",
+  "tags": [
+    "インナー",
+    "レイヤード",
+    "女性"
+  ],
+  "attributes": {
+    "gender": [
+      "ladies"
+    ],
+    "formality": "casual",
+    "era": "modern",
+    "level": "beginner",
+    "vrchat": true
+  },
+  "related": {
+    "styles": [
+      "y2k",
+      "feminine"
+    ],
+    "terms": [
+      "layered",
+      "satin"
+    ],
+    "items": [],
+    "techniques": [
+      "inner-showing"
+    ]
+  },
+  "sources": [
+    {
+      "title": "Camisole（Wikipedia英語版）",
+      "url": "https://en.wikipedia.org/wiki/Camisole",
+      "publisher": "Wikipedia",
+      "accessedAt": "2026-12-06"
+    }
+  ],
+  "createdAt": "2026-12-06",
+  "updatedAt": "2026-12-06",
+  "verification": "source-linked",
+  "kind": "item",
+  "group": "inner",
+  "usage": [
+    "Tシャツの上にキャミソールワンピースを重ねる",
+    "透け感のあるブラウスの下に"
+  ],
+  "similarTerms": [
+    "tank-top"
+  ],
+  "confusingTerms": [
+    {
+      "id": "tank-top",
+      "difference": "タンクトップは肩ひもが太く、キャミソールは細い肩ひもです。"
+    }
+  ],
+  "vrchatUsage": "肩ひもの細いパーツは、素体の肩の動きで浮きやすいため注意します。"
+}

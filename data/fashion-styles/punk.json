@@ -1,0 +1,132 @@
+{
+  "id": "punk",
+  "name": "パンク",
+  "reading": "ぱんく",
+  "aliases": [
+    "パンクファッション"
+  ],
+  "summary": "反抗心を表現した、鋲（スタッズ）・安全ピン・破れ・タータンチェック・レザーが特徴のスタイルです。",
+  "description": "1970年代のパンク・ロック音楽とともに生まれた、既存の価値観への反抗を服装で示すスタイルです。レザージャケット、スタッズ、安全ピン、破れたTシャツ、タータンチェックのボンデージパンツ、ブーツ、モヒカンなどの髪型が代表的です。\nDIY（自分で服を改造する）精神も重要な要素です。",
+  "tags": [
+    "ロック",
+    "反抗",
+    "スタッズ",
+    "チェック"
+  ],
+  "attributes": {
+    "gender": [
+      "unisex"
+    ],
+    "formality": "casual",
+    "era": "modern",
+    "level": "intermediate",
+    "vrchat": true
+  },
+  "related": {
+    "styles": [],
+    "terms": [
+      "leather"
+    ],
+    "items": [
+      "belt",
+      "lace-up-boots"
+    ],
+    "techniques": [
+      "decoration-density",
+      "accessory-genre-adjust"
+    ]
+  },
+  "sources": [
+    {
+      "title": "Punk fashion（Wikipedia英語版）",
+      "url": "https://en.wikipedia.org/wiki/Punk_fashion",
+      "publisher": "Wikipedia",
+      "accessedAt": "2026-12-06"
+    },
+    {
+      "title": "Punk subculture（Wikipedia英語版）",
+      "url": "https://en.wikipedia.org/wiki/Punk_subculture",
+      "publisher": "Wikipedia",
+      "accessedAt": "2026-12-06"
+    }
+  ],
+  "createdAt": "2026-12-06",
+  "updatedAt": "2026-12-06",
+  "verification": "source-linked",
+  "kind": "style",
+  "group": "subculture",
+  "history": "1970年代半ばのロンドンとニューヨークのパンク・ロックシーンで生まれました。ロンドンのブティックやデザイナーがその美学をファッションとして形にし、後のモードにも大きな影響を与えました。",
+  "features": [
+    "スタッズ・安全ピン・チェーン",
+    "破れやDIYの加工",
+    "タータンチェックとレザー"
+  ],
+  "silhouettes": [
+    "細身のパンツ＋ライダースジャケットのIライン",
+    "ボンデージパンツなどの個性的なシルエット"
+  ],
+  "colors": [
+    {
+      "name": "ブラック",
+      "hex": "#111111"
+    },
+    {
+      "name": "レッド",
+      "hex": "#b3202a"
+    },
+    {
+      "name": "タータン（赤）",
+      "hex": "#9a1c24"
+    },
+    {
+      "name": "シルバー",
+      "hex": "#c0c4c8"
+    },
+    {
+      "name": "ホワイト",
+      "hex": "#f7f7f5"
+    }
+  ],
+  "tops": [
+    "ライダースジャケット",
+    "バンドTシャツ",
+    "破れニット"
+  ],
+  "bottoms": [
+    "ボンデージパンツ",
+    "スキニーデニム",
+    "チェックスカート"
+  ],
+  "shoes": [
+    "エンジニアブーツ",
+    "厚底ブーツ"
+  ],
+  "accessories": [
+    "スタッズベルト",
+    "安全ピン",
+    "チェーン"
+  ],
+  "points": [
+    "黒と赤を軸にする",
+    "スタッズやチェーンの量で強さを調整する",
+    "チェック柄は1点に絞る"
+  ],
+  "compatible": [
+    "gothic",
+    "grunge",
+    "street"
+  ],
+  "similar": [
+    "grunge",
+    "gothic"
+  ],
+  "confusing": [
+    {
+      "id": "grunge",
+      "difference": "グランジはネルシャツや着古した服を重ねた無造作な雰囲気、パンクはスタッズやレザーなどの攻撃的な装飾が中心です。"
+    }
+  ],
+  "vrchatTips": [
+    "スタッズやチェーンは別パーツにして金属マテリアルを使うと迫力が出ます"
+  ]
+}

@@ -1,0 +1,121 @@
+{
+  "id": "value-saturation",
+  "name": "明度・彩度の調整",
+  "reading": "めいど・さいどのちょうせい",
+  "aliases": [
+    "トーンの調整"
+  ],
+  "summary": "色の明るさ（明度）と鮮やかさ（彩度）をそろえたり、差をつけたりして、印象をコントロールする方法です。",
+  "description": "同じ「青」でも、明るく淡い水色と、暗く深いネイビーでは印象が大きく異なります。明度と彩度の組み合わせ（トーン）をそろえると、異なる色相でも調和しやすくなります。逆に明度に差をつけると、メリハリのある配色になります。くすみカラー（彩度を下げた色）が大人っぽく見えるのも、この考え方で説明できます。",
+  "tags": [
+    "配色",
+    "トーン",
+    "くすみカラー"
+  ],
+  "attributes": {
+    "gender": [
+      "unisex"
+    ],
+    "formality": "casual",
+    "era": "modern",
+    "level": "intermediate",
+    "vrchat": true
+  },
+  "related": {
+    "styles": [
+      "korean-street",
+      "girly",
+      "classical"
+    ],
+    "terms": [],
+    "items": [],
+    "techniques": [
+      "hue-basics",
+      "analogous-colors"
+    ]
+  },
+  "sources": [
+    {
+      "title": "Lightness（Wikipedia英語版）",
+      "url": "https://en.wikipedia.org/wiki/Lightness",
+      "publisher": "Wikipedia",
+      "accessedAt": "2026-12-06"
+    },
+    {
+      "title": "Colorfulness（Wikipedia英語版）",
+      "url": "https://en.wikipedia.org/wiki/Colorfulness",
+      "publisher": "Wikipedia",
+      "accessedAt": "2026-12-06"
+    },
+    {
+      "title": "Tints and shades（Wikipedia英語版）",
+      "url": "https://en.wikipedia.org/wiki/Tints_and_shades",
+      "publisher": "Wikipedia",
+      "accessedAt": "2026-12-06"
+    }
+  ],
+  "createdAt": "2026-12-06",
+  "updatedAt": "2026-12-06",
+  "verification": "source-linked",
+  "kind": "technique",
+  "group": "color",
+  "whatIs": "色相ではなく「明るさ」と「鮮やかさ」に注目して配色を調整する技法です。",
+  "howTo": [
+    "組み合わせる色の明るさをそろえるか、差をつけるかを決める",
+    "パステル同士、くすみ色同士など、トーンをそろえると異なる色でも調和する",
+    "鮮やかな色は1点にして、ほかは彩度を下げる",
+    "上下で明度差をつけると、メリハリが出る"
+  ],
+  "why": "人は色相よりも明暗の差に敏感です。明度・彩度をそろえると色の違いが目立たず調和し、差をつけるとはっきりした印象になります。",
+  "goodExamples": [
+    "くすみピンク＋くすみブルー＋グレージュ（彩度をそろえる）",
+    "白のトップス＋ネイビーのボトムス（明度差でメリハリ）"
+  ],
+  "badExamples": [
+    "原色に近い鮮やかな色を複数組み合わせる"
+  ],
+  "combinations": [
+    "パステルトーンのガーリーコーデ",
+    "くすみカラーの韓国風コーデ",
+    "深いトーンのクラシカルコーデ"
+  ],
+  "vrchat": "ワールドの照明によって明度・彩度が変わって見えるため、明るいワールドと暗いワールドの両方で確認すると安心です。",
+  "palettes": [
+    {
+      "label": "くすみトーンでそろえる",
+      "good": true,
+      "colors": [
+        {
+          "name": "くすみピンク",
+          "hex": "#d8a7b1"
+        },
+        {
+          "name": "くすみブルー",
+          "hex": "#8aa0b8"
+        },
+        {
+          "name": "グレージュ",
+          "hex": "#b8ab9c"
+        }
+      ]
+    },
+    {
+      "label": "鮮やかさがばらばら",
+      "good": false,
+      "colors": [
+        {
+          "name": "くすみピンク",
+          "hex": "#d8a7b1"
+        },
+        {
+          "name": "ビビッドブルー",
+          "hex": "#0050ff"
+        },
+        {
+          "name": "グレージュ",
+          "hex": "#b8ab9c"
+        }
+      ]
+    }
+  ]
+}

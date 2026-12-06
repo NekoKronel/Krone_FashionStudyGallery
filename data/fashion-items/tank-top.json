@@ -1,0 +1,63 @@
+{
+  "id": "tank-top",
+  "name": "タンクトップ",
+  "reading": "たんくとっぷ",
+  "aliases": [
+    "ノースリーブ"
+  ],
+  "summary": "袖のない、肩が大きく開いたトップスで、インナーや夏の一枚着として使います。",
+  "description": "肩ひもが太めの袖のないトップスで、インナーとしてシャツの下に着たり、夏に一枚で着たりします。重ね着の際に色を差すためのアイテムとしても便利です。",
+  "tags": [
+    "インナー",
+    "夏"
+  ],
+  "attributes": {
+    "gender": [
+      "unisex"
+    ],
+    "formality": "casual",
+    "era": "modern",
+    "level": "beginner",
+    "vrchat": true
+  },
+  "related": {
+    "styles": [
+      "casual",
+      "street"
+    ],
+    "terms": [
+      "layered"
+    ],
+    "items": [],
+    "techniques": [
+      "inner-showing"
+    ]
+  },
+  "sources": [
+    {
+      "title": "Sleeveless shirt（Wikipedia英語版）",
+      "url": "https://en.wikipedia.org/wiki/Sleeveless_shirt",
+      "publisher": "Wikipedia",
+      "accessedAt": "2026-12-06"
+    }
+  ],
+  "createdAt": "2026-12-06",
+  "updatedAt": "2026-12-06",
+  "verification": "source-linked",
+  "kind": "item",
+  "group": "inner",
+  "usage": [
+    "シャツの下に白のタンクトップ",
+    "重ね着で裾からのぞかせる"
+  ],
+  "similarTerms": [
+    "camisole"
+  ],
+  "confusingTerms": [
+    {
+      "id": "camisole",
+      "difference": "キャミソールは細い肩ひものもの、タンクトップは肩ひもが太めのものです。"
+    }
+  ],
+  "vrchatUsage": "インナー用のパーツとして作っておくと、ほかの衣装と組み合わせやすいです。"
+}

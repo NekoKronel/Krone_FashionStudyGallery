@@ -1,0 +1,68 @@
+{
+  "id": "oversize",
+  "name": "オーバーサイズ",
+  "reading": "おーばーさいず",
+  "aliases": [
+    "ビッグシルエット",
+    "ビッグサイズ"
+  ],
+  "summary": "体のサイズよりも大きめに作られた、ゆったりとした服や着方のことです。",
+  "description": "本来のサイズより意図的に大きく作られた（または大きいサイズを選んだ）服のことで、肩が落ちる「ドロップショルダー」や長い袖丈・着丈が特徴です。リラックス感や今っぽさを出せる一方、全身をゆったりさせるとだらしなく見えるため、ボトムスを細めにするなどのバランス調整が重要です。",
+  "tags": [
+    "シルエット",
+    "初心者",
+    "ストリート"
+  ],
+  "attributes": {
+    "gender": [
+      "unisex"
+    ],
+    "formality": "casual",
+    "era": "modern",
+    "level": "beginner",
+    "vrchat": true
+  },
+  "related": {
+    "styles": [
+      "street",
+      "korean-street",
+      "menslike"
+    ],
+    "terms": [],
+    "items": [
+      "hoodie"
+    ],
+    "techniques": [
+      "oversize-styling",
+      "volume-balance"
+    ]
+  },
+  "sources": [
+    {
+      "title": "Streetwear（Wikipedia英語版）",
+      "url": "https://en.wikipedia.org/wiki/Streetwear",
+      "publisher": "Wikipedia",
+      "accessedAt": "2026-12-06"
+    }
+  ],
+  "createdAt": "2026-12-06",
+  "updatedAt": "2026-12-06",
+  "verification": "source-linked",
+  "diagram": "balance",
+  "kind": "term",
+  "group": "silhouette",
+  "usage": [
+    "オーバーサイズのシャツに細身のパンツを合わせる",
+    "オーバーサイズのパーカーでストリートらしさを出す"
+  ],
+  "similarTerms": [
+    "wide"
+  ],
+  "confusingTerms": [
+    {
+      "id": "tight",
+      "difference": "タイトは体に沿う細身の形で、オーバーサイズの反対の意味です。"
+    }
+  ],
+  "vrchatUsage": "オーバーサイズの衣装は体型差を吸収しやすく、複数アバター対応の衣装に向いていますが、腕を上げたときに脇の布が破綻しやすい点に注意します。"
+}

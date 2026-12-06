@@ -1,0 +1,67 @@
+{
+  "id": "flare-skirt",
+  "name": "フレアスカート",
+  "reading": "ふれあすかーと",
+  "aliases": [
+    "サーキュラースカート"
+  ],
+  "summary": "裾に向かってふんわりと広がる、揺れ感のあるスカートです。",
+  "description": "円形や扇形に裁断した布で作られ、裾が自然に広がるスカートです。動くたびに揺れる軽やかさがあり、フェミニンやガーリー、レトロなスタイルで使われます。",
+  "tags": [
+    "ボトムス",
+    "スカート",
+    "フェミニン"
+  ],
+  "attributes": {
+    "gender": [
+      "ladies"
+    ],
+    "formality": "both",
+    "era": "modern",
+    "level": "beginner",
+    "vrchat": true
+  },
+  "related": {
+    "styles": [
+      "feminine",
+      "girly",
+      "french-girly",
+      "retro"
+    ],
+    "terms": [
+      "flare",
+      "a-line"
+    ],
+    "items": [],
+    "techniques": [
+      "a-line-method"
+    ]
+  },
+  "sources": [
+    {
+      "title": "Circle skirt（Wikipedia英語版）",
+      "url": "https://en.wikipedia.org/wiki/Circle_skirt",
+      "publisher": "Wikipedia",
+      "accessedAt": "2026-12-06"
+    }
+  ],
+  "createdAt": "2026-12-06",
+  "updatedAt": "2026-12-06",
+  "verification": "source-linked",
+  "kind": "item",
+  "group": "bottoms",
+  "usage": [
+    "フレアスカート＋コンパクトなニット",
+    "ミモレ丈（膝下〜ふくらはぎ）で上品に"
+  ],
+  "similarTerms": [
+    "pleated-skirt"
+  ],
+  "confusingTerms": [
+    {
+      "id": "pleated-skirt",
+      "difference": "プリーツスカートは折り目のあるひだで広がり、フレアスカートは裁断の形で広がります。"
+    }
+  ],
+  "vrchatUsage": "スカートの物理ボーンは揺れの強さを控えめにすると上品に見えます。"
+}

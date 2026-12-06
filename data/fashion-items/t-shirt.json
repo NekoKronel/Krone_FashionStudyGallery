@@ -1,0 +1,64 @@
+{
+  "id": "t-shirt",
+  "name": "Tシャツ",
+  "reading": "てぃーしゃつ",
+  "aliases": [
+    "カットソー"
+  ],
+  "summary": "T字型の形をした、襟のない半袖（または長袖）の綿ニットのトップスです。",
+  "description": "広げるとアルファベットの「T」の形になることが名前の由来です。もともとは肌着として使われていましたが、20世紀半ばに映画俳優などの影響で外着として定着しました。クルーネック（丸首）やVネックなどの襟ぐり、身幅や着丈のサイズ感で印象が大きく変わります。",
+  "tags": [
+    "トップス",
+    "定番",
+    "初心者"
+  ],
+  "attributes": {
+    "gender": [
+      "unisex"
+    ],
+    "formality": "casual",
+    "era": "modern",
+    "level": "beginner",
+    "vrchat": true
+  },
+  "related": {
+    "styles": [
+      "casual",
+      "simple-casual",
+      "street"
+    ],
+    "terms": [
+      "cotton",
+      "knit"
+    ],
+    "items": [],
+    "techniques": [
+      "inner-showing"
+    ]
+  },
+  "sources": [
+    {
+      "title": "T-shirt（Wikipedia英語版）",
+      "url": "https://en.wikipedia.org/wiki/T-shirt",
+      "publisher": "Wikipedia",
+      "accessedAt": "2026-12-06"
+    }
+  ],
+  "createdAt": "2026-12-06",
+  "updatedAt": "2026-12-06",
+  "verification": "source-linked",
+  "kind": "item",
+  "group": "tops",
+  "usage": [
+    "白Tシャツ＋デニムの定番コーデ",
+    "ジャケットのインナーに無地Tシャツ"
+  ],
+  "similarTerms": [],
+  "confusingTerms": [
+    {
+      "id": "shirt",
+      "difference": "シャツは襟とボタンのある布帛（織物）のトップス、Tシャツは襟なしのニット生地のトップスです。"
+    }
+  ],
+  "vrchatUsage": "もっとも基本的な衣装で、柄やロゴを変えるだけでバリエーションを増やせます。"
+}

@@ -1,0 +1,139 @@
+{
+  "id": "french-casual",
+  "name": "フレンチカジュアル",
+  "reading": "ふれんちかじゅある",
+  "aliases": [
+    "フレンチシック",
+    "パリジェンヌ風"
+  ],
+  "summary": "ボーダー・シャツ・デニムなどのシンプルな服を、さりげなく上品に着こなすフランス風のカジュアルです。",
+  "description": "パリの人々の日常着をイメージしたスタイルで、バスクシャツ（ボーダー）、白シャツ、デニム、トレンチコート、バレエシューズなどが代表的です。頑張りすぎない「エフォートレス」な雰囲気と、上質なベーシックアイテムを長く着る価値観が特徴です。\n派手さよりも素材やサイズ感の良さ、少し崩した着方（袖をまくる、ボタンを開ける）で洗練を演出します。",
+  "tags": [
+    "フランス",
+    "ボーダー",
+    "上品",
+    "初心者"
+  ],
+  "attributes": {
+    "gender": [
+      "unisex",
+      "ladies"
+    ],
+    "formality": "casual",
+    "era": "modern",
+    "level": "beginner",
+    "vrchat": false
+  },
+  "related": {
+    "styles": [],
+    "terms": [
+      "nukekan",
+      "sashiiro"
+    ],
+    "items": [
+      "beret",
+      "shirt",
+      "trench-coat",
+      "scarf"
+    ],
+    "techniques": [
+      "accent-color-usage",
+      "hazushi-technique"
+    ]
+  },
+  "sources": [
+    {
+      "title": "Breton shirt（Wikipedia英語版）",
+      "url": "https://en.wikipedia.org/wiki/Breton_shirt",
+      "publisher": "Wikipedia",
+      "accessedAt": "2026-12-06"
+    },
+    {
+      "title": "French fashion（Wikipedia英語版）",
+      "url": "https://en.wikipedia.org/wiki/French_fashion",
+      "publisher": "Wikipedia",
+      "accessedAt": "2026-12-06"
+    }
+  ],
+  "createdAt": "2026-12-06",
+  "updatedAt": "2026-12-06",
+  "verification": "source-linked",
+  "kind": "style",
+  "group": "casual",
+  "history": "ボーダーシャツはフランス海軍の制服に由来するとされ、20世紀前半にデザイナーがリゾートウェアとして取り入れたことで一般化しました。その後、映画や著名人の装いを通じて「フランス的な着こなし」のイメージが世界に広まりました。",
+  "features": [
+    "ボーダーや白シャツなどの定番アイテム",
+    "ネイビー・白・赤などのトリコロール配色",
+    "頑張りすぎない、崩しのある着こなし"
+  ],
+  "silhouettes": [
+    "Iライン",
+    "程よいゆとりのあるストレート"
+  ],
+  "colors": [
+    {
+      "name": "ネイビー",
+      "hex": "#1f2a44"
+    },
+    {
+      "name": "ホワイト",
+      "hex": "#f7f7f5"
+    },
+    {
+      "name": "レッド",
+      "hex": "#b23a3a"
+    },
+    {
+      "name": "ベージュ",
+      "hex": "#d8c3a5"
+    },
+    {
+      "name": "ライトブルー",
+      "hex": "#a9c6e8"
+    }
+  ],
+  "tops": [
+    "ボーダーカットソー",
+    "白シャツ",
+    "カーディガン"
+  ],
+  "bottoms": [
+    "ストレートデニム",
+    "チノパン",
+    "フレアスカート"
+  ],
+  "shoes": [
+    "バレエシューズ",
+    "ローファー",
+    "白スニーカー"
+  ],
+  "accessories": [
+    "ベレー帽",
+    "かごバッグ",
+    "スカーフ"
+  ],
+  "points": [
+    "定番アイテムを質の良いものでそろえる",
+    "赤のリップや小物など差し色を1点",
+    "袖まくりなどの崩しで「抜け感」を出す"
+  ],
+  "compatible": [
+    "simple-casual",
+    "kireime-casual",
+    "french-girly"
+  ],
+  "similar": [
+    "french-girly",
+    "simple-casual"
+  ],
+  "confusing": [
+    {
+      "id": "french-girly",
+      "difference": "フレンチガーリーはフレンチカジュアルに、リボン・小花柄・フリルなどの可愛らしい要素を足したものです。"
+    }
+  ],
+  "vrchatTips": [
+    "ボーダーの柄はUV展開によって歪みやすいので、ラインがまっすぐ見えるよう調整します",
+    "ベレー帽は頭の形に合わせた位置調整が重要です"
+  ]
+}

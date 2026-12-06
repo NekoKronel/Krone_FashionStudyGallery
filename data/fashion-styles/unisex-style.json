@@ -1,0 +1,119 @@
+{
+  "id": "unisex-style",
+  "name": "ユニセックス",
+  "reading": "ゆにせっくす",
+  "aliases": [
+    "男女兼用"
+  ],
+  "summary": "男女どちらでも着られるようにデザインされた服や、その着こなしを指します。",
+  "description": "性別による形の違いを抑え、同じ服を男女で共有できるようにしたデザインのことです。Tシャツ、スウェット、パーカー、デニムなどのカジュアルアイテムに多く見られます。\nペアルック（リンクコーデ）や、サイズ違いで同じ服を着るといった楽しみ方もあります。",
+  "tags": [
+    "男女兼用",
+    "ペアルック",
+    "初心者"
+  ],
+  "attributes": {
+    "gender": [
+      "unisex"
+    ],
+    "formality": "casual",
+    "era": "modern",
+    "level": "beginner",
+    "vrchat": true
+  },
+  "related": {
+    "styles": [],
+    "terms": [],
+    "items": [
+      "t-shirt",
+      "hoodie"
+    ],
+    "techniques": [
+      "avatar-body-type"
+    ]
+  },
+  "sources": [
+    {
+      "title": "Unisex（Wikipedia英語版）",
+      "url": "https://en.wikipedia.org/wiki/Unisex",
+      "publisher": "Wikipedia",
+      "accessedAt": "2026-12-06"
+    },
+    {
+      "title": "Gender-neutral clothing（Wikipedia英語版）",
+      "url": "https://en.wikipedia.org/wiki/Gender-neutral_clothing",
+      "publisher": "Wikipedia",
+      "accessedAt": "2026-12-06"
+    }
+  ],
+  "createdAt": "2026-12-06",
+  "updatedAt": "2026-12-06",
+  "verification": "source-linked",
+  "kind": "style",
+  "group": "gender",
+  "history": "1960年代に男女兼用の服が話題となり、その後カジュアルウェアの普及とともに一般的になりました。",
+  "features": [
+    "男女共通の形",
+    "サイズ展開で体型差に対応",
+    "カジュアルアイテムが中心"
+  ],
+  "silhouettes": [
+    "ストレートなIライン",
+    "ゆったりめのシルエット"
+  ],
+  "colors": [
+    {
+      "name": "ホワイト",
+      "hex": "#f7f7f5"
+    },
+    {
+      "name": "ブラック",
+      "hex": "#1b1b1b"
+    },
+    {
+      "name": "グレー",
+      "hex": "#9a9a9a"
+    },
+    {
+      "name": "ネイビー",
+      "hex": "#1f2a44"
+    }
+  ],
+  "tops": [
+    "Tシャツ",
+    "スウェット",
+    "パーカー"
+  ],
+  "bottoms": [
+    "デニムパンツ",
+    "スウェットパンツ"
+  ],
+  "shoes": [
+    "スニーカー"
+  ],
+  "accessories": [
+    "キャップ",
+    "トートバッグ"
+  ],
+  "points": [
+    "サイズ選びで「ちょうどよいゆとり」を作る",
+    "色違い・お揃いのリンクコーデに使いやすい"
+  ],
+  "compatible": [
+    "genderless",
+    "casual",
+    "street"
+  ],
+  "similar": [
+    "genderless"
+  ],
+  "confusing": [
+    {
+      "id": "genderless",
+      "difference": "ジェンダーレスは価値観・表現を、ユニセックスは商品設計（男女兼用）を指すことが多い言葉です。"
+    }
+  ],
+  "vrchatTips": [
+    "複数のアバターに対応した衣装（いわゆる対応アバターの多い衣装）の考え方に近く、フレンドとのお揃いにも使えます"
+  ]
+}

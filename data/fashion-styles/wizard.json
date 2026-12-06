@@ -1,0 +1,130 @@
+{
+  "id": "wizard",
+  "name": "魔法使い風",
+  "reading": "まほうつかいふう",
+  "aliases": [
+    "魔女風",
+    "ウィザード"
+  ],
+  "summary": "とんがり帽子・ローブ・マント・杖など、魔法使いや魔女をイメージした衣装スタイルです。",
+  "description": "物語に登場する魔法使い・魔女をモチーフにした衣装で、とんがり帽子、ゆったりしたローブ、マント、星や月の刺繍、杖や魔導書などの小物が象徴的です。\n学園もの（制服＋マント）、古典的な魔女（黒のローブ）、可愛い魔法少女など、多様な派生があります。",
+  "tags": [
+    "魔法",
+    "魔女",
+    "ファンタジー"
+  ],
+  "attributes": {
+    "gender": [
+      "unisex"
+    ],
+    "formality": "both",
+    "era": "fantasy",
+    "level": "beginner",
+    "vrchat": true
+  },
+  "related": {
+    "styles": [],
+    "terms": [
+      "embroidery"
+    ],
+    "items": [
+      "cape"
+    ],
+    "techniques": [
+      "worldview-costume",
+      "accessory-placement"
+    ]
+  },
+  "sources": [
+    {
+      "title": "Witch hat（Wikipedia英語版）",
+      "url": "https://en.wikipedia.org/wiki/Witch_hat",
+      "publisher": "Wikipedia",
+      "accessedAt": "2026-12-06"
+    },
+    {
+      "title": "Magician (fantasy)（Wikipedia英語版）",
+      "url": "https://en.wikipedia.org/wiki/Magician_(fantasy)",
+      "publisher": "Wikipedia",
+      "accessedAt": "2026-12-06"
+    }
+  ],
+  "createdAt": "2026-12-06",
+  "updatedAt": "2026-12-06",
+  "verification": "source-linked",
+  "kind": "style",
+  "group": "fantasy",
+  "history": "とんがり帽子とローブの魔女のイメージは、ヨーロッパの民話や挿絵、20世紀の映画や児童文学を通じて定着しました。",
+  "features": [
+    "とんがり帽子とローブ",
+    "星・月・魔法陣などのモチーフ",
+    "杖・魔導書・ランタンなどの小物"
+  ],
+  "silhouettes": [
+    "ローブによるAライン",
+    "ロング丈のIライン"
+  ],
+  "colors": [
+    {
+      "name": "ダークパープル",
+      "hex": "#3a2350"
+    },
+    {
+      "name": "ミッドナイトブルー",
+      "hex": "#1f2a5a"
+    },
+    {
+      "name": "ブラック",
+      "hex": "#111111"
+    },
+    {
+      "name": "ゴールド",
+      "hex": "#c9a23e"
+    },
+    {
+      "name": "ボルドー",
+      "hex": "#6b2235"
+    }
+  ],
+  "tops": [
+    "ローブ",
+    "ブラウス",
+    "ケープ"
+  ],
+  "bottoms": [
+    "ロングスカート",
+    "スリムパンツ"
+  ],
+  "shoes": [
+    "とんがりブーツ",
+    "レースアップブーツ"
+  ],
+  "accessories": [
+    "とんがり帽子",
+    "杖",
+    "魔導書",
+    "ブローチ"
+  ],
+  "points": [
+    "帽子と小物で「魔法使いらしさ」を集中して表現する",
+    "色は暗めの寒色＋金で神秘的に"
+  ],
+  "compatible": [
+    "fantasy",
+    "gothic",
+    "classical"
+  ],
+  "similar": [
+    "fantasy"
+  ],
+  "confusing": [
+    {
+      "id": "adventurer",
+      "difference": "冒険者風は実用的な旅装備、魔法使い風は魔法を表すモチーフと小物が中心です。"
+    }
+  ],
+  "vrchatTips": [
+    "とんがり帽子は頭の動きに合わせて先端を揺らすと可愛らしさが出ます",
+    "杖などの手持ち小物はギミックで出し入れできるようにすると便利です"
+  ]
+}

@@ -1,0 +1,76 @@
+{
+  "id": "x-line-method",
+  "name": "Xラインの作り方",
+  "reading": "えっくすらいんのつくりかた",
+  "aliases": [],
+  "summary": "ウエストを絞り、上半身と裾に広がりを持たせて、メリハリのあるXラインを作る方法です。",
+  "description": "ベルトでウエストマークする、ウエスト切り替えのワンピースを選ぶ、トップスをボトムスにインするなどの方法でウエストを細く見せ、肩まわりと裾に広がりを持たせます。女性らしく、クラシックな印象になります。",
+  "tags": [
+    "シルエット",
+    "Xライン",
+    "メリハリ"
+  ],
+  "attributes": {
+    "gender": [
+      "unisex",
+      "ladies"
+    ],
+    "formality": "casual",
+    "era": "modern",
+    "level": "beginner",
+    "vrchat": true
+  },
+  "related": {
+    "styles": [
+      "feminine",
+      "classical",
+      "lolita"
+    ],
+    "terms": [
+      "x-line"
+    ],
+    "items": [
+      "belt",
+      "shirt-dress"
+    ],
+    "techniques": [
+      "belt-usage",
+      "a-line-method"
+    ]
+  },
+  "sources": [
+    {
+      "title": "Hourglass figure（Wikipedia英語版）",
+      "url": "https://en.wikipedia.org/wiki/Hourglass_figure",
+      "publisher": "Wikipedia",
+      "accessedAt": "2026-12-06"
+    }
+  ],
+  "createdAt": "2026-12-06",
+  "updatedAt": "2026-12-06",
+  "verification": "source-linked",
+  "diagram": "x-line",
+  "kind": "technique",
+  "group": "silhouette",
+  "whatIs": "ウエストを細く見せることで、砂時計型のシルエットを作る技法です。",
+  "howTo": [
+    "ウエストの位置を決めて、ベルトやインで絞る",
+    "トップスは肩まわりにボリュームのあるもの（パフスリーブなど）を選ぶ",
+    "ボトムスは裾が広がるものを選ぶ",
+    "ウエスト位置を少し高めにすると脚が長く見える"
+  ],
+  "why": "くびれが強調されることで、上下のボリュームとの対比が生まれ、メリハリのあるスタイルに見えます。",
+  "goodExamples": [
+    "シャツワンピース＋ベルト",
+    "パフスリーブのブラウスをフレアスカートにイン"
+  ],
+  "badExamples": [
+    "ウエストを絞らず、上下ともボリュームがある"
+  ],
+  "combinations": [
+    "コルセット＋ロングスカート（ファンタジー）",
+    "ニット＋ベルト＋フレアスカート"
+  ],
+  "vrchat": "コルセットやベルトでウエストを強調すると、ファンタジー衣装の定番シルエットが作れます。",
+  "palettes": []
+}

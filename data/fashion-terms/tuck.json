@@ -1,0 +1,60 @@
+{
+  "id": "tuck",
+  "name": "タック",
+  "reading": "たっく",
+  "aliases": [],
+  "summary": "布を規則的につまんで折りたたみ、縫いとめたひだのことです。",
+  "description": "布の一部をつまんで折り込み、縫いとめることでゆとりや立体感を作る技法です。パンツのウエストにある「ワンタック」「ツータック」は、腰まわりにゆとりを持たせるためのものです。",
+  "tags": [
+    "装飾",
+    "パンツ",
+    "ゆとり"
+  ],
+  "attributes": {
+    "gender": [
+      "unisex"
+    ],
+    "formality": "both",
+    "era": "modern",
+    "level": "intermediate",
+    "vrchat": false
+  },
+  "related": {
+    "styles": [
+      "kireime-casual"
+    ],
+    "terms": [],
+    "items": [
+      "wide-pants",
+      "slacks"
+    ],
+    "techniques": []
+  },
+  "sources": [
+    {
+      "title": "Tuck (sewing)（Wikipedia英語版）",
+      "url": "https://en.wikipedia.org/wiki/Tuck_(sewing)",
+      "publisher": "Wikipedia",
+      "accessedAt": "2026-12-06"
+    }
+  ],
+  "createdAt": "2026-12-06",
+  "updatedAt": "2026-12-06",
+  "verification": "source-linked",
+  "kind": "term",
+  "group": "detail",
+  "usage": [
+    "ツータックのワイドパンツ",
+    "タック入りのスカートで立体感を出す"
+  ],
+  "similarTerms": [
+    "pleats"
+  ],
+  "confusingTerms": [
+    {
+      "id": "gather",
+      "difference": "ギャザーは縫い縮めた細かいひだ、タックはつまんで折りたたんだ規則的なひだです。"
+    }
+  ],
+  "vrchatUsage": "タックの陰影は布の流れを表現する重要な要素です。"
+}

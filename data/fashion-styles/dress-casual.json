@@ -1,0 +1,131 @@
+{
+  "id": "dress-casual",
+  "name": "ドレスカジュアル",
+  "reading": "どれすかじゅある",
+  "aliases": [
+    "ドレカジ"
+  ],
+  "summary": "ジャケットや革靴などのドレス（正装）寄りのアイテムを軸に、少しカジュアルに崩したスタイルです。",
+  "description": "スーツやドレスシューズなどフォーマルな服の要素を中心にしながら、ニットやデニム、スニーカーなどで適度に崩す着こなしです。きちんと感と大人の余裕を両立できます。\nきれいめカジュアルよりもドレス要素の比率が高く、「崩しすぎない」ことがポイントです。",
+  "tags": [
+    "大人",
+    "ジャケット",
+    "フォーマル"
+  ],
+  "attributes": {
+    "gender": [
+      "unisex"
+    ],
+    "formality": "both",
+    "era": "modern",
+    "level": "intermediate",
+    "vrchat": false
+  },
+  "related": {
+    "styles": [],
+    "terms": [
+      "setup"
+    ],
+    "items": [
+      "tailored-jacket",
+      "slacks",
+      "loafers"
+    ],
+    "techniques": [
+      "casual-formal-balance",
+      "hazushi-technique"
+    ]
+  },
+  "sources": [
+    {
+      "title": "Smart casual（Wikipedia英語版）",
+      "url": "https://en.wikipedia.org/wiki/Smart_casual",
+      "publisher": "Wikipedia",
+      "accessedAt": "2026-12-06"
+    },
+    {
+      "title": "Lounge suit（Wikipedia英語版）",
+      "url": "https://en.wikipedia.org/wiki/Lounge_suit",
+      "publisher": "Wikipedia",
+      "accessedAt": "2026-12-06"
+    }
+  ],
+  "createdAt": "2026-12-06",
+  "updatedAt": "2026-12-06",
+  "verification": "source-linked",
+  "kind": "style",
+  "group": "mode",
+  "history": "ビジネスウェアのカジュアル化と、テーラードの服を日常に取り入れるクラシック志向の流れの中で広まりました。",
+  "features": [
+    "テーラードジャケット・スラックス・革靴が中心",
+    "素材や小物で少しだけ崩す",
+    "落ち着いた大人っぽい印象"
+  ],
+  "silhouettes": [
+    "Iライン",
+    "肩の形が整ったジャストサイズ"
+  ],
+  "colors": [
+    {
+      "name": "ネイビー",
+      "hex": "#1f2a44"
+    },
+    {
+      "name": "チャコール",
+      "hex": "#3a3a3a"
+    },
+    {
+      "name": "ブラウン",
+      "hex": "#6b4a32"
+    },
+    {
+      "name": "ホワイト",
+      "hex": "#f7f7f5"
+    },
+    {
+      "name": "ベージュ",
+      "hex": "#d8c3a5"
+    }
+  ],
+  "tops": [
+    "テーラードジャケット",
+    "ハイゲージニット",
+    "ドレスシャツ"
+  ],
+  "bottoms": [
+    "スラックス",
+    "ウールパンツ"
+  ],
+  "shoes": [
+    "ローファー",
+    "ストレートチップ",
+    "レザースニーカー"
+  ],
+  "accessories": [
+    "腕時計",
+    "レザーベルト",
+    "ポケットチーフ"
+  ],
+  "points": [
+    "ドレス7：カジュアル3程度を目安にする",
+    "ネクタイを外す、ニットを合わせるなどの崩しを1か所",
+    "靴の手入れを怠らない"
+  ],
+  "compatible": [
+    "kireime-casual",
+    "trad",
+    "minimal"
+  ],
+  "similar": [
+    "kireime-casual"
+  ],
+  "confusing": [
+    {
+      "id": "kireime-casual",
+      "difference": "きれいめカジュアルはカジュアルが土台、ドレスカジュアルはドレス（正装）が土台という違いがあります。"
+    }
+  ],
+  "vrchatTips": [
+    "ジャケットの襟とシャツの襟の重なりは貫通しやすいので、メッシュの距離を確保します"
+  ]
+}

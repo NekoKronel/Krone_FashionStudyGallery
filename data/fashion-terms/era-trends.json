@@ -1,0 +1,78 @@
+{
+  "id": "era-trends",
+  "name": "時代ごとの流行",
+  "reading": "じだいごとのりゅうこう",
+  "aliases": [
+    "年代別ファッション"
+  ],
+  "summary": "1920年代、60年代、90年代など、年代ごとに特徴的だったファッションのことです。",
+  "description": "20世紀以降は約10年ごとに特徴的な流行があり、しばしばリバイバルします。例として、1920年代のストンとしたドレス、1950年代のウエストを絞ったフレアスカート、1960年代のミニスカートや宇宙時代風、1970年代のフレアパンツ、1980年代の肩パッド、1990年代のグランジやミニマル、2000年代のY2Kなどが挙げられます。",
+  "tags": [
+    "歴史",
+    "リバイバル",
+    "年代"
+  ],
+  "attributes": {
+    "gender": [
+      "unisex"
+    ],
+    "formality": "casual",
+    "era": "classic",
+    "level": "intermediate",
+    "vrchat": true
+  },
+  "related": {
+    "styles": [
+      "retro",
+      "y2k",
+      "vintage",
+      "grunge"
+    ],
+    "terms": [],
+    "items": [
+      "flare-skirt"
+    ],
+    "techniques": [
+      "theme-unity"
+    ]
+  },
+  "sources": [
+    {
+      "title": "1920s in Western fashion（Wikipedia英語版）",
+      "url": "https://en.wikipedia.org/wiki/1920s_in_Western_fashion",
+      "publisher": "Wikipedia",
+      "accessedAt": "2026-12-06"
+    },
+    {
+      "title": "1960s in fashion（Wikipedia英語版）",
+      "url": "https://en.wikipedia.org/wiki/1960s_in_fashion",
+      "publisher": "Wikipedia",
+      "accessedAt": "2026-12-06"
+    },
+    {
+      "title": "1990s in fashion（Wikipedia英語版）",
+      "url": "https://en.wikipedia.org/wiki/1990s_in_fashion",
+      "publisher": "Wikipedia",
+      "accessedAt": "2026-12-06"
+    }
+  ],
+  "createdAt": "2026-12-06",
+  "updatedAt": "2026-12-06",
+  "verification": "source-linked",
+  "kind": "term",
+  "group": "culture",
+  "usage": [
+    "70年代風のフレアパンツでレトロに",
+    "90年代のグランジをリバイバルで取り入れる"
+  ],
+  "similarTerms": [
+    "fashion-history"
+  ],
+  "confusingTerms": [
+    {
+      "id": "fashion-history",
+      "difference": "ファッションの歴史は長い時間軸での変化、時代ごとの流行は特定の年代のスタイルを指します。"
+    }
+  ],
+  "vrchatUsage": "年代のスタイルを知ると、レトロやY2Kなどのテーマワールド向けの衣装を作りやすくなります。"
+}

@@ -1,0 +1,81 @@
+{
+  "id": "volume-balance",
+  "name": "上半身と下半身のボリュームバランス",
+  "reading": "じょうはんしんとかはんしんのぼりゅーむばらんす",
+  "aliases": [
+    "ボリュームバランス"
+  ],
+  "summary": "トップスがゆったりならボトムスは細く、ボトムスがゆったりならトップスはコンパクトに、と上下で量感を調整する基本です。",
+  "description": "上下ともにゆったりしていると体が大きく見え、上下ともに細身だと窮屈な印象になります。どちらか一方にボリュームを持たせ、もう一方をすっきりさせることで、メリハリのあるシルエットになります。オーバーサイズの服を取り入れるときの基本ルールでもあります。",
+  "tags": [
+    "シルエット",
+    "初心者",
+    "基礎"
+  ],
+  "attributes": {
+    "gender": [
+      "unisex"
+    ],
+    "formality": "casual",
+    "era": "modern",
+    "level": "beginner",
+    "vrchat": true
+  },
+  "related": {
+    "styles": [
+      "street",
+      "casual"
+    ],
+    "terms": [
+      "oversize",
+      "silhouette-balance",
+      "wide"
+    ],
+    "items": [
+      "hoodie",
+      "wide-pants"
+    ],
+    "techniques": [
+      "oversize-styling",
+      "y-line-method",
+      "a-line-method",
+      "center-of-gravity"
+    ]
+  },
+  "sources": [
+    {
+      "title": "Silhouette (clothing)（Wikipedia英語版）",
+      "url": "https://en.wikipedia.org/wiki/Silhouette_(clothing)",
+      "publisher": "Wikipedia",
+      "accessedAt": "2026-12-06"
+    }
+  ],
+  "createdAt": "2026-12-06",
+  "updatedAt": "2026-12-06",
+  "verification": "source-linked",
+  "diagram": "balance",
+  "kind": "technique",
+  "group": "silhouette",
+  "whatIs": "上半身と下半身のどちらにボリュームを置くかを決め、全体のシルエットを整える技法です。",
+  "howTo": [
+    "主役にしたいアイテムがゆったりか細身かを確認する",
+    "反対側のアイテムを、その逆のシルエットにする",
+    "上下とも太い場合は、トップスをインしてウエスト位置を見せる",
+    "鏡で全身を確認し、どちらかにボリュームが寄っているか見る"
+  ],
+  "why": "人は服の輪郭から体の形を推測するため、細い部分があると、そこから体のラインを想像でき、すっきりと見えます。強弱があることで、視線の流れも生まれます。",
+  "goodExamples": [
+    "ビッグパーカー＋細身のパンツ",
+    "コンパクトなニット＋ワイドパンツ"
+  ],
+  "badExamples": [
+    "ビッグパーカー＋極太のパンツ（全身がぼんやりする）",
+    "ぴったりしたトップス＋スキニーパンツ（窮屈に見える場合がある）"
+  ],
+  "combinations": [
+    "Yライン（上ゆったり・下細い）",
+    "Aライン（上コンパクト・下広がる）"
+  ],
+  "vrchat": "アバターの頭身によって、適切なボリュームが変わります。デフォルメされた頭身の大きいアバターでは、下半身にボリュームを置くと安定感が出ます。",
+  "palettes": []
+}

@@ -1,0 +1,65 @@
+{
+  "id": "lace",
+  "name": "レース",
+  "reading": "れーす",
+  "aliases": [],
+  "summary": "糸で透かし模様を作った、繊細で装飾的な生地や縁飾りです。",
+  "description": "糸を編む・撚る・刺繍するなどして、すき間のある模様を作った生地です。襟や袖口、裾の縁飾りとして使われるほか、全体がレースの服もあります。繊細で上品な印象から、ゴシックの耽美な印象まで幅広く使われます。",
+  "tags": [
+    "装飾",
+    "繊細",
+    "ゴシック"
+  ],
+  "attributes": {
+    "gender": [
+      "unisex",
+      "ladies"
+    ],
+    "formality": "both",
+    "era": "classic",
+    "level": "beginner",
+    "vrchat": true
+  },
+  "related": {
+    "styles": [
+      "lolita",
+      "gothic",
+      "feminine"
+    ],
+    "terms": [],
+    "items": [
+      "blouse"
+    ],
+    "techniques": [
+      "decoration-density",
+      "material-mixing"
+    ]
+  },
+  "sources": [
+    {
+      "title": "Lace（Wikipedia英語版）",
+      "url": "https://en.wikipedia.org/wiki/Lace",
+      "publisher": "Wikipedia",
+      "accessedAt": "2026-12-06"
+    }
+  ],
+  "createdAt": "2026-12-06",
+  "updatedAt": "2026-12-06",
+  "verification": "source-linked",
+  "kind": "term",
+  "group": "detail",
+  "usage": [
+    "レースの付け襟でクラシカルに",
+    "黒レースでゴシックな雰囲気に"
+  ],
+  "similarTerms": [
+    "embroidery"
+  ],
+  "confusingTerms": [
+    {
+      "id": "frill",
+      "difference": "フリルは布を波打たせた形の装飾、レースは透かし模様のある生地そのものです。"
+    }
+  ],
+  "vrchatUsage": "レースはアルファ（透過）テクスチャで表現します。カットアウトにすると描画が安定します。"
+}

@@ -1,0 +1,64 @@
+{
+  "id": "platform-shoes",
+  "name": "厚底シューズ",
+  "reading": "あつぞこしゅーず",
+  "aliases": [
+    "プラットフォームシューズ",
+    "厚底"
+  ],
+  "summary": "靴底が厚く作られた靴で、背を高く見せ、足元に存在感を出せます。",
+  "description": "つま先からかかとまで底が厚い靴のことで、スニーカー、ブーツ、ストラップシューズなど様々な形があります。1970年代や1990年代に流行し、現在も地雷系・量産型・Y2K・ゴシックなどで定番です。",
+  "tags": [
+    "靴",
+    "厚底",
+    "スタイルアップ"
+  ],
+  "attributes": {
+    "gender": [
+      "unisex"
+    ],
+    "formality": "casual",
+    "era": "modern",
+    "level": "beginner",
+    "vrchat": true
+  },
+  "related": {
+    "styles": [
+      "jirai-kei",
+      "ryosangata",
+      "y2k",
+      "gothic"
+    ],
+    "terms": [],
+    "items": [],
+    "techniques": [
+      "center-of-gravity",
+      "shoes-matching"
+    ]
+  },
+  "sources": [
+    {
+      "title": "Platform shoe（Wikipedia英語版）",
+      "url": "https://en.wikipedia.org/wiki/Platform_shoe",
+      "publisher": "Wikipedia",
+      "accessedAt": "2026-12-06"
+    }
+  ],
+  "createdAt": "2026-12-06",
+  "updatedAt": "2026-12-06",
+  "verification": "source-linked",
+  "kind": "item",
+  "group": "shoes",
+  "usage": [
+    "厚底スニーカーでスタイルアップ",
+    "厚底ストラップシューズで地雷系に"
+  ],
+  "similarTerms": [],
+  "confusingTerms": [
+    {
+      "id": "lace-up-boots",
+      "difference": "レースアップブーツは編み上げの形、厚底シューズは底の厚さを表します。"
+    }
+  ],
+  "vrchatUsage": "厚底の靴はアバターの足の位置（接地）に影響するため、足元が浮いたり沈んだりしないよう調整します。"
+}

@@ -1,0 +1,132 @@
+{
+  "id": "mode",
+  "name": "モード",
+  "reading": "もーど",
+  "aliases": [
+    "モード系",
+    "モードファッション"
+  ],
+  "summary": "デザイナーの最新の表現や芸術性を重視した、黒やモノトーンを基調とする洗練されたファッションです。",
+  "description": "フランス語の「mode（流行・様式）」に由来し、日本では主にパリコレクションなどで発表される先鋭的なデザインや、その影響を受けた洗練されたスタイルを指します。\n黒を基調とした配色、非対称なカッティング、独特なシルエットなど、「着る人の個性やコンセプトを服で表現する」意識が強いのが特徴です。",
+  "tags": [
+    "モード",
+    "黒",
+    "デザイナー",
+    "洗練"
+  ],
+  "attributes": {
+    "gender": [
+      "unisex"
+    ],
+    "formality": "both",
+    "era": "modern",
+    "level": "intermediate",
+    "vrchat": true
+  },
+  "related": {
+    "styles": [],
+    "terms": [
+      "drape",
+      "layered"
+    ],
+    "items": [
+      "chester-coat",
+      "slacks"
+    ],
+    "techniques": [
+      "monotone-coordinate",
+      "length-difference",
+      "vertical-line"
+    ]
+  },
+  "sources": [
+    {
+      "title": "Haute couture（Wikipedia英語版）",
+      "url": "https://en.wikipedia.org/wiki/Haute_couture",
+      "publisher": "Wikipedia",
+      "accessedAt": "2026-12-06"
+    },
+    {
+      "title": "Japanese fashion（Wikipedia英語版）",
+      "url": "https://en.wikipedia.org/wiki/Japanese_fashion",
+      "publisher": "Wikipedia",
+      "accessedAt": "2026-12-06"
+    }
+  ],
+  "createdAt": "2026-12-06",
+  "updatedAt": "2026-12-06",
+  "verification": "source-linked",
+  "kind": "style",
+  "group": "mode",
+  "history": "1980年代に日本人デザイナーがパリで黒を多用した前衛的なコレクションを発表し、「黒の衝撃」と呼ばれる大きな影響を与えました。以降、黒を中心とした知的なスタイルが「モード系」として定着しました。",
+  "features": [
+    "黒・白・グレーなどのモノトーン",
+    "アシンメトリーやドレープなど独創的なカッティング",
+    "シルエットそのものを見せるデザイン"
+  ],
+  "silhouettes": [
+    "ロング丈を重ねたIライン",
+    "肩や袖を誇張したデザイン的なシルエット"
+  ],
+  "colors": [
+    {
+      "name": "ブラック",
+      "hex": "#111111"
+    },
+    {
+      "name": "ホワイト",
+      "hex": "#f7f7f5"
+    },
+    {
+      "name": "グレー",
+      "hex": "#7a7a7a"
+    },
+    {
+      "name": "ネイビー",
+      "hex": "#1f2a44"
+    }
+  ],
+  "tops": [
+    "ドレープシャツ",
+    "ロングコート",
+    "アシンメトリーニット"
+  ],
+  "bottoms": [
+    "ワイドスラックス",
+    "サルエルパンツ",
+    "ロングスカート"
+  ],
+  "shoes": [
+    "レザーブーツ",
+    "ドレスシューズ"
+  ],
+  "accessories": [
+    "シルバーアクセサリー",
+    "レザーバッグ"
+  ],
+  "points": [
+    "色を絞り、形と素材で見せる",
+    "丈の長短や重ね方でシルエットを作る",
+    "アクセサリーは少なく、質の高いものを選ぶ"
+  ],
+  "compatible": [
+    "minimal",
+    "monotone",
+    "mode-street",
+    "high-fashion"
+  ],
+  "similar": [
+    "minimal",
+    "high-fashion"
+  ],
+  "confusing": [
+    {
+      "id": "minimal",
+      "difference": "ミニマルは装飾を削ぎ落とすことが目的、モードはデザインの独創性を表現することが目的です。結果的にどちらも黒が多くなります。"
+    }
+  ],
+  "vrchatTips": [
+    "ドレープ（布の自然なたわみ）は形状で作るか、法線マップで表現します",
+    "黒い服はライティングで平面的になりやすいので、リムライトやマテリアルの粗さで形を出します"
+  ]
+}

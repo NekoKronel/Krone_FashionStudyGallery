@@ -1,0 +1,67 @@
+{
+  "id": "chester-coat",
+  "name": "チェスターコート",
+  "reading": "ちぇすたーこーと",
+  "aliases": [
+    "チェスターフィールドコート"
+  ],
+  "summary": "テーラードジャケットのような襟を持つ、丈の長いシンプルなコートです。",
+  "description": "19世紀のイギリスの伯爵の名にちなむとされるコートで、テーラードの襟、膝丈前後の長さ、装飾の少ないすっきりしたデザインが特徴です。スーツの上にもカジュアルにも合わせやすい冬の定番アウターです。",
+  "tags": [
+    "アウター",
+    "冬",
+    "きれいめ"
+  ],
+  "attributes": {
+    "gender": [
+      "unisex"
+    ],
+    "formality": "formal",
+    "era": "classic",
+    "level": "beginner",
+    "vrchat": true
+  },
+  "related": {
+    "styles": [
+      "mode",
+      "dress-casual",
+      "minimal"
+    ],
+    "terms": [
+      "wool"
+    ],
+    "items": [],
+    "techniques": [
+      "vertical-line",
+      "i-line-method"
+    ]
+  },
+  "sources": [
+    {
+      "title": "Chesterfield coat（Wikipedia英語版）",
+      "url": "https://en.wikipedia.org/wiki/Chesterfield_coat",
+      "publisher": "Wikipedia",
+      "accessedAt": "2026-12-06"
+    }
+  ],
+  "createdAt": "2026-12-06",
+  "updatedAt": "2026-12-06",
+  "verification": "source-linked",
+  "kind": "item",
+  "group": "outer",
+  "usage": [
+    "チェスターコートで縦長のIラインを作る",
+    "パーカーの上に羽織って外しコーデ"
+  ],
+  "similarTerms": [
+    "tailored-jacket",
+    "trench-coat"
+  ],
+  "confusingTerms": [
+    {
+      "id": "trench-coat",
+      "difference": "トレンチは肩章やベルトなどのディテールが多く、チェスターはシンプルです。"
+    }
+  ],
+  "vrchatUsage": "長い丈のコートは脚との貫通に注意し、裾に物理ボーンを入れます。"
+}

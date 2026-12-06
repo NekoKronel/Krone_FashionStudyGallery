@@ -1,0 +1,140 @@
+{
+  "id": "military",
+  "name": "軍服風",
+  "reading": "ぐんぷくふう",
+  "aliases": [
+    "ミリタリー",
+    "ミリタリーファッション"
+  ],
+  "summary": "軍服の要素（肩章・金ボタン・詰め襟・カーキ色）を取り入れた、きりっとした印象のスタイルです。",
+  "description": "現代のミリタリーウェア（MA-1、M-65、カーゴパンツなど）を取り入れたカジュアルなスタイルと、儀礼用の軍服（金ボタン、肩章、飾緒、詰め襟）を参考にした装飾的なスタイルの両方を含みます。\n創作では「軍服風」として、架空の国の制服や騎士団の衣装に応用されることが多いです。",
+  "tags": [
+    "軍服",
+    "制服",
+    "カーキ",
+    "金ボタン"
+  ],
+  "attributes": {
+    "gender": [
+      "unisex"
+    ],
+    "formality": "both",
+    "era": "classic",
+    "level": "intermediate",
+    "vrchat": true
+  },
+  "related": {
+    "styles": [],
+    "terms": [
+      "fashion-history"
+    ],
+    "items": [
+      "ma-1",
+      "trench-coat",
+      "cargo-pants",
+      "belt"
+    ],
+    "techniques": [
+      "y-line-method",
+      "worldview-costume"
+    ]
+  },
+  "sources": [
+    {
+      "title": "Military uniform（Wikipedia英語版）",
+      "url": "https://en.wikipedia.org/wiki/Military_uniform",
+      "publisher": "Wikipedia",
+      "accessedAt": "2026-12-06"
+    },
+    {
+      "title": "Flight jacket（Wikipedia英語版）",
+      "url": "https://en.wikipedia.org/wiki/Flight_jacket",
+      "publisher": "Wikipedia",
+      "accessedAt": "2026-12-06"
+    },
+    {
+      "title": "Trench coat（Wikipedia英語版）",
+      "url": "https://en.wikipedia.org/wiki/Trench_coat",
+      "publisher": "Wikipedia",
+      "accessedAt": "2026-12-06"
+    }
+  ],
+  "createdAt": "2026-12-06",
+  "updatedAt": "2026-12-06",
+  "verification": "source-linked",
+  "kind": "style",
+  "group": "fantasy",
+  "history": "軍服の機能的なデザインは、戦後に余剰品が市民に流通したことで日常着に取り入れられ、トレンチコートやMA-1など多くの定番アイテムの起源となりました。",
+  "features": [
+    "肩章・金ボタン・詰め襟などの装飾",
+    "カーキ・ネイビー・黒などの色",
+    "機能的なポケットやベルト"
+  ],
+  "silhouettes": [
+    "肩幅を強調したYライン",
+    "ベルトで絞ったXライン"
+  ],
+  "colors": [
+    {
+      "name": "カーキ",
+      "hex": "#5b5b3a"
+    },
+    {
+      "name": "ネイビー",
+      "hex": "#1f2a44"
+    },
+    {
+      "name": "ブラック",
+      "hex": "#111111"
+    },
+    {
+      "name": "ゴールド",
+      "hex": "#c9a23e"
+    },
+    {
+      "name": "ワイン",
+      "hex": "#6b2235"
+    }
+  ],
+  "tops": [
+    "MA-1",
+    "ミリタリージャケット",
+    "詰め襟ジャケット"
+  ],
+  "bottoms": [
+    "カーゴパンツ",
+    "乗馬ズボン"
+  ],
+  "shoes": [
+    "ロングブーツ",
+    "コンバットブーツ"
+  ],
+  "accessories": [
+    "軍帽",
+    "ベルト",
+    "肩章",
+    "手袋"
+  ],
+  "points": [
+    "金ボタンや肩章は左右対称に配置すると格式が出る",
+    "カジュアルなら1点だけミリタリーアイテムを取り入れる"
+  ],
+  "compatible": [
+    "techwear",
+    "trad",
+    "dark-fantasy"
+  ],
+  "similar": [
+    "techwear"
+  ],
+  "confusing": [
+    {
+      "id": "techwear",
+      "difference": "テックウェアは機能素材を都会的に使うスタイルで、軍服風は軍服の装飾や形そのものを取り入れたものです。"
+    }
+  ],
+  "vrchatTips": [
+    "実在の国家・組織の徽章をそのまま使うと誤解を招くため、架空のエンブレムを作るのがおすすめです",
+    "肩章や飾緒は揺れものにすると動きが出ます"
+  ]
+}

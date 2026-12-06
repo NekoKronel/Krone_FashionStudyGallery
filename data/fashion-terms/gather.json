@@ -1,0 +1,76 @@
+{
+  "id": "gather",
+  "name": "ギャザー",
+  "reading": "ぎゃざー",
+  "aliases": [
+    "シャーリング"
+  ],
+  "summary": "布を細かく縫い縮めて作る、ふんわりとした細かいひだのことです。",
+  "description": "布を糸で縫い縮めることで、自然なふくらみと細かいひだを作る技法です。スカートのウエスト、袖山（パフスリーブ）、胸元などに使われ、柔らかく可愛らしいボリュームを生みます。",
+  "tags": [
+    "装飾",
+    "ボリューム",
+    "ひだ"
+  ],
+  "attributes": {
+    "gender": [
+      "unisex",
+      "ladies"
+    ],
+    "formality": "casual",
+    "era": "modern",
+    "level": "beginner",
+    "vrchat": true
+  },
+  "related": {
+    "styles": [
+      "girly",
+      "lolita"
+    ],
+    "terms": [],
+    "items": [
+      "blouse"
+    ],
+    "techniques": [
+      "decoration-density"
+    ]
+  },
+  "sources": [
+    {
+      "title": "Gather (sewing)（Wikipedia英語版）",
+      "url": "https://en.wikipedia.org/wiki/Gather_(sewing)",
+      "publisher": "Wikipedia",
+      "accessedAt": "2026-12-06"
+    },
+    {
+      "title": "Shirring（Wikipedia英語版）",
+      "url": "https://en.wikipedia.org/wiki/Shirring",
+      "publisher": "Wikipedia",
+      "accessedAt": "2026-12-06"
+    }
+  ],
+  "createdAt": "2026-12-06",
+  "updatedAt": "2026-12-06",
+  "verification": "source-linked",
+  "kind": "term",
+  "group": "detail",
+  "usage": [
+    "ギャザースカートでふんわりと",
+    "袖のギャザーでパフスリーブに"
+  ],
+  "similarTerms": [
+    "frill",
+    "tuck"
+  ],
+  "confusingTerms": [
+    {
+      "id": "tuck",
+      "difference": "タックは布を規則的につまんで折りたたんだひだ、ギャザーは不規則で細かいひだです。"
+    },
+    {
+      "id": "pleats",
+      "difference": "プリーツは折り目のついたひだ、ギャザーは縫い縮めた柔らかいひだです。"
+    }
+  ],
+  "vrchatUsage": "ギャザーの細かいひだはノーマルマップで表現すると軽量です。"
+}

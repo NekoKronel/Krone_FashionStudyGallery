@@ -1,0 +1,126 @@
+{
+  "id": "dark-fantasy",
+  "name": "ダークファンタジー",
+  "reading": "だーくふぁんたじー",
+  "aliases": [
+    "ダーク系ファンタジー"
+  ],
+  "summary": "暗く重厚なファンタジー世界をイメージした、黒や深い色、甲冑やボロボロの布を使った衣装スタイルです。",
+  "description": "残酷さや退廃を含む暗いファンタジー作品の世界観を表現する衣装です。黒・深い赤・鈍い金属色、傷んだ布、鎖、甲冑、骨やツノのモチーフなどで重厚な雰囲気を作ります。\nゴシックと重なる部分もありますが、こちらは戦闘や呪いなど物語的な要素がより強いのが特徴です。",
+  "tags": [
+    "ダーク",
+    "ファンタジー",
+    "甲冑",
+    "重厚"
+  ],
+  "attributes": {
+    "gender": [
+      "unisex"
+    ],
+    "formality": "both",
+    "era": "fantasy",
+    "level": "advanced",
+    "vrchat": true
+  },
+  "related": {
+    "styles": [],
+    "terms": [
+      "leather"
+    ],
+    "items": [
+      "cape"
+    ],
+    "techniques": [
+      "worldview-costume",
+      "texture-unity",
+      "decoration-density"
+    ]
+  },
+  "sources": [
+    {
+      "title": "Dark fantasy（Wikipedia英語版）",
+      "url": "https://en.wikipedia.org/wiki/Dark_fantasy",
+      "publisher": "Wikipedia",
+      "accessedAt": "2026-12-06"
+    }
+  ],
+  "createdAt": "2026-12-06",
+  "updatedAt": "2026-12-06",
+  "verification": "source-linked",
+  "kind": "style",
+  "group": "fantasy",
+  "history": "ファンタジー作品の中でも暗く重厚なものがジャンルとして確立し、ゲームやアニメを通じてその衣装表現が広まりました。",
+  "features": [
+    "黒・深い赤・鈍い金属色",
+    "傷んだ布・鎖・甲冑パーツ",
+    "骨・ツノ・荊などのモチーフ"
+  ],
+  "silhouettes": [
+    "ボロボロのマントによる不規則なAライン",
+    "甲冑の肩でボリュームを出したYライン"
+  ],
+  "colors": [
+    {
+      "name": "ブラック",
+      "hex": "#111111"
+    },
+    {
+      "name": "ブラッドレッド",
+      "hex": "#5a0f14"
+    },
+    {
+      "name": "ダークシルバー",
+      "hex": "#6e7075"
+    },
+    {
+      "name": "ダークパープル",
+      "hex": "#3a2340"
+    },
+    {
+      "name": "アッシュ",
+      "hex": "#8a8580"
+    }
+  ],
+  "tops": [
+    "レザーアーマー",
+    "ロングコート",
+    "チェーンメイル風トップス"
+  ],
+  "bottoms": [
+    "レザーパンツ",
+    "裂けたロングスカート"
+  ],
+  "shoes": [
+    "ロングブーツ",
+    "金属のすね当て"
+  ],
+  "accessories": [
+    "ボロボロのマント",
+    "鎖",
+    "ガントレット",
+    "ツノのアクセサリー"
+  ],
+  "points": [
+    "布・革・金属の質感の違いで重厚さを出す",
+    "「汚し」や傷を入れるとリアリティが増す"
+  ],
+  "compatible": [
+    "gothic",
+    "fantasy",
+    "military"
+  ],
+  "similar": [
+    "gothic",
+    "fantasy"
+  ],
+  "confusing": [
+    {
+      "id": "gothic",
+      "difference": "ゴシックは現実のサブカルチャー、ダークファンタジーは創作世界の戦闘や呪いなどを含む衣装表現です。"
+    }
+  ],
+  "vrchatTips": [
+    "汚しや傷はテクスチャで表現すると、ポリゴンを増やさずに重厚感が出ます",
+    "ボロボロのマントは透過テクスチャで端を表現します"
+  ]
+}

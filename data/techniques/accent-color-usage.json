@@ -1,0 +1,124 @@
+{
+  "id": "accent-color-usage",
+  "name": "差し色の使い方",
+  "reading": "さしいろのつかいかた",
+  "aliases": [
+    "アクセントカラーの使い方"
+  ],
+  "summary": "ベーシックな色のコーデに、目立つ色を少しだけ入れて全体を引き締める方法です。",
+  "description": "白・黒・ネイビー・ベージュなどのベーシックカラーでまとめた中に、赤・黄・緑などの目立つ色を小面積で加えます。全体の5〜10%程度が目安で、靴・バッグ・帽子・靴下・スカーフなどの小物で取り入れると失敗しにくいです。",
+  "tags": [
+    "配色",
+    "初心者",
+    "差し色"
+  ],
+  "attributes": {
+    "gender": [
+      "unisex"
+    ],
+    "formality": "casual",
+    "era": "modern",
+    "level": "beginner",
+    "vrchat": true
+  },
+  "related": {
+    "styles": [
+      "simple-casual",
+      "monotone",
+      "french-casual"
+    ],
+    "terms": [
+      "sashiiro"
+    ],
+    "items": [
+      "scarf",
+      "cap",
+      "sneakers"
+    ],
+    "techniques": [
+      "base-assort-accent",
+      "color-count-balance"
+    ]
+  },
+  "sources": [
+    {
+      "title": "Accent color（Wikipedia英語版）",
+      "url": "https://en.wikipedia.org/wiki/Accent_color",
+      "publisher": "Wikipedia",
+      "accessedAt": "2026-12-06"
+    }
+  ],
+  "createdAt": "2026-12-06",
+  "updatedAt": "2026-12-06",
+  "verification": "source-linked",
+  "kind": "technique",
+  "group": "color",
+  "whatIs": "全体の配色の中に、少量の強い色を意図的に配置して視線のポイントを作る技法です。",
+  "howTo": [
+    "ベースをベーシックカラーでまとめる",
+    "差し色を1色だけ選ぶ",
+    "小物など小さな面積で取り入れる（全体の1割程度まで）",
+    "差し色を2か所に分けて入れると、視線が全身に分散されてバランスが良くなる（例：帽子と靴）"
+  ],
+  "why": "人の目は鮮やかな色に引きつけられるため、少量の差し色が視線を集めるポイントになります。ベースが落ち着いているほど差し色の効果は大きくなります。",
+  "goodExamples": [
+    "グレーのコーデに赤いニット帽",
+    "ネイビーのコーデに黄色のスニーカー"
+  ],
+  "badExamples": [
+    "差し色を3色以上使う（どれが主役か分からない）",
+    "差し色を大きな面積で使う"
+  ],
+  "combinations": [
+    "モノトーン＋赤",
+    "ベージュ系＋グリーン",
+    "ネイビー＋マスタード"
+  ],
+  "vrchat": "アバターの髪のインナーカラーやメッシュ、瞳の色と差し色をそろえると、全体に一体感が出ます。",
+  "palettes": [
+    {
+      "label": "グレー＋赤の差し色",
+      "good": true,
+      "colors": [
+        {
+          "name": "チャコール",
+          "hex": "#3a3a3a"
+        },
+        {
+          "name": "グレー",
+          "hex": "#9a9a9a"
+        },
+        {
+          "name": "グレー",
+          "hex": "#9a9a9a"
+        },
+        {
+          "name": "レッド",
+          "hex": "#c0392b"
+        }
+      ]
+    },
+    {
+      "label": "差し色を3色",
+      "good": false,
+      "colors": [
+        {
+          "name": "グレー",
+          "hex": "#9a9a9a"
+        },
+        {
+          "name": "レッド",
+          "hex": "#c0392b"
+        },
+        {
+          "name": "イエロー",
+          "hex": "#e3c14d"
+        },
+        {
+          "name": "グリーン",
+          "hex": "#2f8f5b"
+        }
+      ]
+    }
+  ]
+}

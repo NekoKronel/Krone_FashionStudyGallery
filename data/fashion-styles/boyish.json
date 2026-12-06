@@ -1,0 +1,121 @@
+{
+  "id": "boyish",
+  "name": "ボーイッシュ",
+  "reading": "ぼーいっしゅ",
+  "aliases": [
+    "ボーイッシュスタイル"
+  ],
+  "summary": "少年のような活発さ・元気さを表現する、カジュアルで動きやすいスタイルです。",
+  "description": "キャップ、Tシャツ、パーカー、ショートパンツ、スニーカーなど、少年らしいアイテムを女性が取り入れるスタイルです。ショートヘアとの組み合わせが代表的なイメージです。\nマニッシュ（紳士的）やメンズライク（大人のメンズ服）と比べ、若々しくスポーティな印象が強いのが特徴です。",
+  "tags": [
+    "活発",
+    "カジュアル",
+    "少年"
+  ],
+  "attributes": {
+    "gender": [
+      "ladies"
+    ],
+    "formality": "casual",
+    "era": "modern",
+    "level": "beginner",
+    "vrchat": true
+  },
+  "related": {
+    "styles": [],
+    "terms": [],
+    "items": [
+      "cap",
+      "hoodie",
+      "sneakers"
+    ],
+    "techniques": [
+      "accent-color-usage"
+    ]
+  },
+  "sources": [
+    {
+      "title": "Tomboy（Wikipedia英語版）",
+      "url": "https://en.wikipedia.org/wiki/Tomboy",
+      "publisher": "Wikipedia",
+      "accessedAt": "2026-12-06"
+    }
+  ],
+  "createdAt": "2026-12-06",
+  "updatedAt": "2026-12-06",
+  "verification": "source-linked",
+  "kind": "style",
+  "group": "gender",
+  "history": "少年のような短髪と装いの女性像は20世紀前半から見られ、現代ではカジュアルの一つの表現として定着しています。",
+  "features": [
+    "少年らしいカジュアルアイテム",
+    "短い丈・動きやすさ",
+    "明るく活発な印象"
+  ],
+  "silhouettes": [
+    "Iライン",
+    "ショートパンツやロールアップした裾"
+  ],
+  "colors": [
+    {
+      "name": "ネイビー",
+      "hex": "#1f2a44"
+    },
+    {
+      "name": "ホワイト",
+      "hex": "#f7f7f5"
+    },
+    {
+      "name": "レッド",
+      "hex": "#c0392b"
+    },
+    {
+      "name": "グレー",
+      "hex": "#9a9a9a"
+    },
+    {
+      "name": "デニムブルー",
+      "hex": "#5b7db1"
+    }
+  ],
+  "tops": [
+    "Tシャツ",
+    "パーカー",
+    "ボーダーカットソー"
+  ],
+  "bottoms": [
+    "ショートパンツ",
+    "デニムパンツ",
+    "カーゴパンツ"
+  ],
+  "shoes": [
+    "スニーカー",
+    "スリッポン"
+  ],
+  "accessories": [
+    "キャップ",
+    "リュック",
+    "ソックス"
+  ],
+  "points": [
+    "キャップやスニーカーなど小物で少年らしさを出す",
+    "明るい差し色で元気な印象に"
+  ],
+  "compatible": [
+    "street",
+    "sports-mix",
+    "menslike"
+  ],
+  "similar": [
+    "menslike"
+  ],
+  "confusing": [
+    {
+      "id": "menslike",
+      "difference": "メンズライクは大人のメンズ服、ボーイッシュは少年らしさを取り入れたものです。"
+    }
+  ],
+  "vrchatTips": [
+    "ショートヘアや帽子と組み合わせた活発なキャラクター表現に向いています"
+  ]
+}

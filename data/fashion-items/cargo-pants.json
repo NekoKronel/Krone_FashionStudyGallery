@@ -1,0 +1,64 @@
+{
+  "id": "cargo-pants",
+  "name": "カーゴパンツ",
+  "reading": "かーごぱんつ",
+  "aliases": [],
+  "summary": "太ももの横に大きなポケットが付いた、軍用・作業用に由来するパンツです。",
+  "description": "太もも部分の大きなマチ付きポケット（カーゴポケット）が特徴のパンツで、もとは軍の作業着でした。ストリート、ミリタリー、テックウェア、Y2Kなど多くのジャンルで使われます。",
+  "tags": [
+    "ボトムス",
+    "ミリタリー",
+    "ストリート"
+  ],
+  "attributes": {
+    "gender": [
+      "unisex"
+    ],
+    "formality": "casual",
+    "era": "modern",
+    "level": "beginner",
+    "vrchat": true
+  },
+  "related": {
+    "styles": [
+      "street",
+      "techwear",
+      "military",
+      "y2k"
+    ],
+    "terms": [
+      "tapered"
+    ],
+    "items": [],
+    "techniques": [
+      "decoration-density"
+    ]
+  },
+  "sources": [
+    {
+      "title": "Cargo pants（Wikipedia英語版）",
+      "url": "https://en.wikipedia.org/wiki/Cargo_pants",
+      "publisher": "Wikipedia",
+      "accessedAt": "2026-12-06"
+    }
+  ],
+  "createdAt": "2026-12-06",
+  "updatedAt": "2026-12-06",
+  "verification": "source-linked",
+  "kind": "item",
+  "group": "bottoms",
+  "usage": [
+    "カーゴパンツ＋ショート丈のトップス",
+    "テックウェアにテーパードのカーゴパンツ"
+  ],
+  "similarTerms": [
+    "wide-pants"
+  ],
+  "confusingTerms": [
+    {
+      "id": "wide-pants",
+      "difference": "ワイドパンツは形の名前、カーゴパンツはポケットの付いたデザインの名前です。"
+    }
+  ],
+  "vrchatUsage": "ポケットの立体感とベルトやストラップの装飾で、機能的な印象を出せます。"
+}

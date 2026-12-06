@@ -1,0 +1,81 @@
+{
+  "id": "worldview-costume",
+  "name": "キャラクターの世界観に合わせた衣装選び",
+  "reading": "きゃらくたーのせかいかんにあわせたいしょうえらび",
+  "aliases": [
+    "世界観づくり",
+    "キャラ設定と衣装"
+  ],
+  "summary": "キャラクターの設定（性格・職業・住む世界）を決め、それに合った衣装を選ぶ方法です。",
+  "description": "衣装はキャラクターを語る重要な要素です。性格（明るい・クール）、職業（騎士・魔法使い・探偵）、住む世界（現代・ファンタジー・SF）を決めると、選ぶべきジャンル・色・素材・小物がはっきりします。ジャンル図鑑の情報を参考にすると、説得力のある衣装を組み立てられます。",
+  "tags": [
+    "VRChat",
+    "世界観",
+    "キャラクター",
+    "創作"
+  ],
+  "attributes": {
+    "gender": [
+      "unisex"
+    ],
+    "formality": "casual",
+    "era": "fantasy",
+    "level": "intermediate",
+    "vrchat": true
+  },
+  "related": {
+    "styles": [
+      "fantasy",
+      "wizard",
+      "adventurer",
+      "cyberpunk",
+      "wafuu",
+      "medieval-european"
+    ],
+    "terms": [
+      "fashion-culture"
+    ],
+    "items": [
+      "cape"
+    ],
+    "techniques": [
+      "theme-unity",
+      "main-item"
+    ]
+  },
+  "sources": [
+    {
+      "title": "Avatars（VRChat Creator Documentation）",
+      "url": "https://creators.vrchat.com/avatars/",
+      "publisher": "VRChat",
+      "accessedAt": "2026-12-06"
+    }
+  ],
+  "createdAt": "2026-12-06",
+  "updatedAt": "2026-12-06",
+  "verification": "source-linked",
+  "kind": "technique",
+  "group": "vrchat",
+  "whatIs": "キャラクター設定を衣装選びの基準にする考え方です。",
+  "howTo": [
+    "キャラクターの設定を書き出す（性格・職業・世界・好きなもの）",
+    "設定に合うジャンルを選ぶ（例：魔法使い→魔法使い風、ゴシック）",
+    "そのジャンルの代表的な色・素材・小物を取り入れる",
+    "設定に関係する小物（杖、本、工具など）を加える"
+  ],
+  "why": "服装はキャラクターの背景を想像させる情報です。設定と衣装が一致していると、見る人にキャラクターの物語が伝わります。",
+  "goodExamples": [
+    "設定「旅する薬師」：冒険者風の衣装＋薬瓶のポーチ",
+    "設定「近未来の配達員」：テックウェア＋大きなバックパック"
+  ],
+  "badExamples": [
+    "設定と関係のない装飾を詰め込んで、何のキャラクターか分からない"
+  ],
+  "combinations": [
+    "騎士＋中世ヨーロッパ風",
+    "電脳ハッカー＋サイバーパンク",
+    "巫女＋和装・和風"
+  ],
+  "vrchat": "ワールドの雰囲気に合わせて衣装を着替えると、写真撮影やロールプレイがより楽しくなります。",
+  "palettes": []
+}

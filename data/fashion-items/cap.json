@@ -1,0 +1,67 @@
+{
+  "id": "cap",
+  "name": "キャップ",
+  "reading": "きゃっぷ",
+  "aliases": [
+    "ベースボールキャップ"
+  ],
+  "summary": "前につばが付いた、野球帽型の帽子です。",
+  "description": "つばが前にだけ付いた帽子で、ベースボールキャップが代表的です。ストリートやスポーツミックスの定番で、きれいめなコーデに合わせると外しとしても使えます。",
+  "tags": [
+    "帽子",
+    "ストリート",
+    "カジュアル"
+  ],
+  "attributes": {
+    "gender": [
+      "unisex"
+    ],
+    "formality": "casual",
+    "era": "modern",
+    "level": "beginner",
+    "vrchat": true
+  },
+  "related": {
+    "styles": [
+      "street",
+      "sports-mix",
+      "skater",
+      "boyish"
+    ],
+    "terms": [
+      "hazushi"
+    ],
+    "items": [],
+    "techniques": [
+      "hat-selection",
+      "hazushi-technique"
+    ]
+  },
+  "sources": [
+    {
+      "title": "Baseball cap（Wikipedia英語版）",
+      "url": "https://en.wikipedia.org/wiki/Baseball_cap",
+      "publisher": "Wikipedia",
+      "accessedAt": "2026-12-06"
+    }
+  ],
+  "createdAt": "2026-12-06",
+  "updatedAt": "2026-12-06",
+  "verification": "source-linked",
+  "kind": "item",
+  "group": "hat",
+  "usage": [
+    "キャップでストリートらしさを出す",
+    "ワンピースにキャップで甘辛ミックス"
+  ],
+  "similarTerms": [
+    "bucket-hat"
+  ],
+  "confusingTerms": [
+    {
+      "id": "bucket-hat",
+      "difference": "バケットハットは全周につばがあり、キャップは前だけにつばがあります。"
+    }
+  ],
+  "vrchatUsage": "帽子は髪型との干渉に注意が必要です。シェイプキーで髪を押さえる調整をすると自然です。"
+}

@@ -1,0 +1,129 @@
+{
+  "id": "ethnic",
+  "name": "民族衣装風",
+  "reading": "みんぞくいしょうふう",
+  "aliases": [
+    "エスニック",
+    "フォークロア"
+  ],
+  "summary": "世界各地の伝統的な民族衣装の柄・刺繍・形を取り入れたスタイルです。",
+  "description": "刺繍、幾何学模様、フリンジ、ゆったりした形など、世界各地の民族衣装に見られる要素を取り入れたファッションです。日本では「エスニック」「フォークロア」とも呼ばれます。\n特定の文化の宗教的・儀礼的な意味を持つ衣装や模様をそのまま使うと、文化の盗用として問題になる場合があるため、由来を理解して敬意を持って取り入れることが大切です。",
+  "tags": [
+    "民族衣装",
+    "刺繍",
+    "フォークロア",
+    "文化"
+  ],
+  "attributes": {
+    "gender": [
+      "unisex"
+    ],
+    "formality": "casual",
+    "era": "classic",
+    "level": "intermediate",
+    "vrchat": true
+  },
+  "related": {
+    "styles": [],
+    "terms": [
+      "embroidery",
+      "fashion-culture"
+    ],
+    "items": [
+      "scarf"
+    ],
+    "techniques": [
+      "worldview-costume"
+    ]
+  },
+  "sources": [
+    {
+      "title": "Folk costume（Wikipedia英語版）",
+      "url": "https://en.wikipedia.org/wiki/Folk_costume",
+      "publisher": "Wikipedia",
+      "accessedAt": "2026-12-06"
+    },
+    {
+      "title": "Cultural appropriation（Wikipedia英語版）",
+      "url": "https://en.wikipedia.org/wiki/Cultural_appropriation",
+      "publisher": "Wikipedia",
+      "accessedAt": "2026-12-06"
+    }
+  ],
+  "createdAt": "2026-12-06",
+  "updatedAt": "2026-12-06",
+  "verification": "source-linked",
+  "kind": "style",
+  "group": "fantasy",
+  "history": "1960〜70年代のヒッピー文化で世界各地の民族衣装の要素が若者のファッションに取り入れられ、以降も周期的に流行しています。",
+  "features": [
+    "刺繍・幾何学模様",
+    "天然素材と手仕事感",
+    "ゆったりした形とフリンジ"
+  ],
+  "silhouettes": [
+    "ゆったりしたAライン",
+    "チュニック＋パンツの重ね着"
+  ],
+  "colors": [
+    {
+      "name": "テラコッタ",
+      "hex": "#b5543a"
+    },
+    {
+      "name": "マスタード",
+      "hex": "#c9a14a"
+    },
+    {
+      "name": "ターコイズ",
+      "hex": "#2a9d9b"
+    },
+    {
+      "name": "インディゴ",
+      "hex": "#2f3e6b"
+    },
+    {
+      "name": "生成り",
+      "hex": "#efe6d2"
+    }
+  ],
+  "tops": [
+    "刺繍ブラウス",
+    "チュニック",
+    "ポンチョ"
+  ],
+  "bottoms": [
+    "ロングスカート",
+    "サルエルパンツ"
+  ],
+  "shoes": [
+    "レザーサンダル",
+    "ブーツ"
+  ],
+  "accessories": [
+    "フリンジバッグ",
+    "ビーズアクセサリー",
+    "ストール"
+  ],
+  "points": [
+    "柄や刺繍は1か所を主役にする",
+    "由来を調べて敬意を持って取り入れる"
+  ],
+  "compatible": [
+    "mori-girl",
+    "vintage",
+    "fantasy"
+  ],
+  "similar": [
+    "mori-girl"
+  ],
+  "confusing": [
+    {
+      "id": "mori-girl",
+      "difference": "森ガールはナチュラルで素朴な雰囲気、民族衣装風は特定の地域の装飾や形を取り入れる点が違います。"
+    }
+  ],
+  "vrchatTips": [
+    "架空の民族・文化を設定して衣装を作ると、実在文化への配慮と独自性を両立できます"
+  ]
+}

@@ -1,0 +1,73 @@
+{
+  "id": "beanie",
+  "name": "ニット帽",
+  "reading": "にっとぼう",
+  "aliases": [
+    "ビーニー",
+    "ニットキャップ"
+  ],
+  "summary": "毛糸で編まれた、頭にフィットする暖かい帽子です。",
+  "description": "ニットで作られた帽子で、頭に沿うビーニーや、先が余るワッチキャップなどがあります。防寒だけでなく、カジュアルやストリートのアクセントとしても使われます。",
+  "tags": [
+    "帽子",
+    "冬",
+    "ストリート"
+  ],
+  "attributes": {
+    "gender": [
+      "unisex"
+    ],
+    "formality": "casual",
+    "era": "modern",
+    "level": "beginner",
+    "vrchat": true
+  },
+  "related": {
+    "styles": [
+      "skater",
+      "grunge",
+      "street"
+    ],
+    "terms": [
+      "knit"
+    ],
+    "items": [],
+    "techniques": [
+      "hat-selection",
+      "seasonality"
+    ]
+  },
+  "sources": [
+    {
+      "title": "Beanie (North America)（Wikipedia英語版）",
+      "url": "https://en.wikipedia.org/wiki/Beanie_(North_America)",
+      "publisher": "Wikipedia",
+      "accessedAt": "2026-12-06"
+    },
+    {
+      "title": "Knit cap（Wikipedia英語版）",
+      "url": "https://en.wikipedia.org/wiki/Knit_cap",
+      "publisher": "Wikipedia",
+      "accessedAt": "2026-12-06"
+    }
+  ],
+  "createdAt": "2026-12-06",
+  "updatedAt": "2026-12-06",
+  "verification": "source-linked",
+  "kind": "item",
+  "group": "hat",
+  "usage": [
+    "ニット帽でストリートに",
+    "差し色のニット帽を合わせる"
+  ],
+  "similarTerms": [
+    "beret"
+  ],
+  "confusingTerms": [
+    {
+      "id": "beret",
+      "difference": "ベレー帽は平らな形、ニット帽は頭に沿う形です。"
+    }
+  ],
+  "vrchatUsage": "前髪とのバランスが印象を左右します。"
+}

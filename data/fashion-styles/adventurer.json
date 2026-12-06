@@ -1,0 +1,133 @@
+{
+  "id": "adventurer",
+  "name": "冒険者風",
+  "reading": "ぼうけんしゃふう",
+  "aliases": [
+    "冒険者",
+    "RPG冒険者"
+  ],
+  "summary": "旅や冒険に必要な装備を身につけた、革のベルトやポーチ、マントが特徴の実用的なファンタジー衣装です。",
+  "description": "RPGなどに登場する冒険者をイメージした衣装で、丈夫な布や革の服、複数のベルトとポーチ、マントやフード、ブーツ、グローブなどで構成します。\n「旅をしている」ことが伝わる実用性と、少しの汚れや使い込んだ風合いが説得力を生みます。",
+  "tags": [
+    "RPG",
+    "冒険",
+    "革",
+    "初心者"
+  ],
+  "attributes": {
+    "gender": [
+      "unisex"
+    ],
+    "formality": "casual",
+    "era": "fantasy",
+    "level": "beginner",
+    "vrchat": true
+  },
+  "related": {
+    "styles": [],
+    "terms": [
+      "leather",
+      "fashion-history"
+    ],
+    "items": [
+      "belt",
+      "lace-up-boots",
+      "cape"
+    ],
+    "techniques": [
+      "worldview-costume",
+      "accessory-placement"
+    ]
+  },
+  "sources": [
+    {
+      "title": "Role-playing game（Wikipedia英語版）",
+      "url": "https://en.wikipedia.org/wiki/Role-playing_game",
+      "publisher": "Wikipedia",
+      "accessedAt": "2026-12-06"
+    },
+    {
+      "title": "Fantasy（Wikipedia英語版）",
+      "url": "https://en.wikipedia.org/wiki/Fantasy",
+      "publisher": "Wikipedia",
+      "accessedAt": "2026-12-06"
+    }
+  ],
+  "createdAt": "2026-12-06",
+  "updatedAt": "2026-12-06",
+  "verification": "source-linked",
+  "kind": "style",
+  "group": "fantasy",
+  "history": "ファンタジー小説やテーブルトークRPG、コンピューターRPGを通じて「冒険者」の典型的な装いが形づくられました。",
+  "features": [
+    "革のベルト・ポーチ・ブーツ",
+    "マントやフード",
+    "使い込んだ風合い"
+  ],
+  "silhouettes": [
+    "ベルトで絞ったXライン",
+    "マントによるAライン"
+  ],
+  "colors": [
+    {
+      "name": "ブラウン",
+      "hex": "#6b4a32"
+    },
+    {
+      "name": "オリーブ",
+      "hex": "#5b5b3a"
+    },
+    {
+      "name": "生成り",
+      "hex": "#efe6d2"
+    },
+    {
+      "name": "ダークグリーン",
+      "hex": "#2f4a3a"
+    },
+    {
+      "name": "レッド",
+      "hex": "#a8322d"
+    }
+  ],
+  "tops": [
+    "リネンシャツ",
+    "レザーベスト",
+    "チュニック"
+  ],
+  "bottoms": [
+    "カーゴ風パンツ",
+    "ブリーチズ"
+  ],
+  "shoes": [
+    "ロングブーツ"
+  ],
+  "accessories": [
+    "ベルトポーチ",
+    "マント",
+    "グローブ",
+    "ショルダーバッグ"
+  ],
+  "points": [
+    "ベルトとポーチで「実用性」を見せる",
+    "色は自然な色（茶・緑・生成り）にまとめる",
+    "職業（剣士・弓使いなど）に合わせて装備を変える"
+  ],
+  "compatible": [
+    "medieval-european",
+    "fantasy",
+    "steampunk"
+  ],
+  "similar": [
+    "medieval-european"
+  ],
+  "confusing": [
+    {
+      "id": "wizard",
+      "difference": "魔法使い風はローブや杖など魔法を表す装備が中心、冒険者風は旅に必要な実用的な装備が中心です。"
+    }
+  ],
+  "vrchatTips": [
+    "ポーチやベルトは別パーツで作ると、ほかの衣装と組み合わせて使い回せます"
+  ]
+}

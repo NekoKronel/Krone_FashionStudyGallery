@@ -1,0 +1,73 @@
+{
+  "id": "wide-pants",
+  "name": "ワイドパンツ",
+  "reading": "わいどぱんつ",
+  "aliases": [
+    "バギーパンツ"
+  ],
+  "summary": "太ももから裾まで幅の広い、ゆったりとしたパンツです。",
+  "description": "体型を拾いにくく、楽にはけるパンツです。スラックス素材ならきれいめに、デニムやスウェットならカジュアルに使えます。トップスをコンパクトにしたり、短い丈にしたりするとバランスが取りやすくなります。",
+  "tags": [
+    "ボトムス",
+    "ゆったり",
+    "トレンド"
+  ],
+  "attributes": {
+    "gender": [
+      "unisex"
+    ],
+    "formality": "casual",
+    "era": "modern",
+    "level": "beginner",
+    "vrchat": true
+  },
+  "related": {
+    "styles": [
+      "korean-street",
+      "genderless",
+      "street"
+    ],
+    "terms": [
+      "wide",
+      "tuck"
+    ],
+    "items": [],
+    "techniques": [
+      "volume-balance",
+      "center-of-gravity"
+    ]
+  },
+  "sources": [
+    {
+      "title": "Palazzo pants（Wikipedia英語版）",
+      "url": "https://en.wikipedia.org/wiki/Palazzo_pants",
+      "publisher": "Wikipedia",
+      "accessedAt": "2026-12-06"
+    },
+    {
+      "title": "Trousers（Wikipedia英語版）",
+      "url": "https://en.wikipedia.org/wiki/Trousers",
+      "publisher": "Wikipedia",
+      "accessedAt": "2026-12-06"
+    }
+  ],
+  "createdAt": "2026-12-06",
+  "updatedAt": "2026-12-06",
+  "verification": "source-linked",
+  "kind": "item",
+  "group": "bottoms",
+  "usage": [
+    "ワイドパンツ＋短め丈のニット",
+    "センタープレス入りワイドパンツできれいめに"
+  ],
+  "similarTerms": [
+    "slacks"
+  ],
+  "confusingTerms": [
+    {
+      "id": "cargo-pants",
+      "difference": "カーゴパンツは太ももにポケットのある作業着由来のパンツ、ワイドパンツは形（幅の広さ）を表す名前です。"
+    }
+  ],
+  "vrchatUsage": "脚を開いたときに布が裂けたように見えないよう、股の部分のウェイトに注意します。"
+}

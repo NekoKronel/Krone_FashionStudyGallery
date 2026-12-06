@@ -1,0 +1,84 @@
+{
+  "id": "vertical-line",
+  "name": "縦のラインを意識したコーディネート",
+  "reading": "たてのらいんをいしきしたこーでぃねーと",
+  "aliases": [
+    "縦長効果"
+  ],
+  "summary": "縦方向の線を作ることで、すらりとスタイル良く見せる方法です。",
+  "description": "前開きで羽織ったアウター、ロングネックレス、ストライプ、センタープレス、Vネックなど、縦方向の線を作るアイテムやディテールを取り入れます。視線が上下に動くため、背が高く、細く見える効果があります。",
+  "tags": [
+    "シルエット",
+    "スタイルアップ",
+    "縦長"
+  ],
+  "attributes": {
+    "gender": [
+      "unisex"
+    ],
+    "formality": "casual",
+    "era": "modern",
+    "level": "beginner",
+    "vrchat": true
+  },
+  "related": {
+    "styles": [
+      "mode",
+      "minimal"
+    ],
+    "terms": [
+      "i-line"
+    ],
+    "items": [
+      "chester-coat",
+      "trench-coat",
+      "necklace",
+      "slacks",
+      "vest"
+    ],
+    "techniques": [
+      "i-line-method",
+      "center-of-gravity"
+    ]
+  },
+  "sources": [
+    {
+      "title": "Optical illusion（Wikipedia英語版）",
+      "url": "https://en.wikipedia.org/wiki/Optical_illusion",
+      "publisher": "Wikipedia",
+      "accessedAt": "2026-12-06"
+    },
+    {
+      "title": "Pinstripe（Wikipedia英語版）",
+      "url": "https://en.wikipedia.org/wiki/Pinstripe",
+      "publisher": "Wikipedia",
+      "accessedAt": "2026-12-06"
+    }
+  ],
+  "createdAt": "2026-12-06",
+  "updatedAt": "2026-12-06",
+  "verification": "source-linked",
+  "kind": "technique",
+  "group": "silhouette",
+  "whatIs": "服やアクセサリーで縦方向の線を作り、視線を上下に誘導する技法です。",
+  "howTo": [
+    "アウターの前を開けて羽織り、縦の線を2本作る",
+    "ロングネックレスやロングスカーフを垂らす",
+    "センタープレスのパンツやストライプ柄を選ぶ",
+    "Vネックで首元に縦の切れ込みを作る"
+  ],
+  "why": "人の目は線に沿って動く性質があり、縦の線が多いと視線が上下に流れて、全体が縦長に見えます。",
+  "goodExamples": [
+    "ロングカーディガンを前開きで羽織る",
+    "Vネックニット＋センタープレスパンツ"
+  ],
+  "badExamples": [
+    "太いボーダー柄を全身に使う（横の線が強調される）"
+  ],
+  "combinations": [
+    "ロングジレ＋ワントーン",
+    "トレンチコートの前開き"
+  ],
+  "vrchat": "ロングコートの裾やリボンの垂れ下がりで縦のラインを作ると、アバターがすらりと見えます。",
+  "palettes": []
+}

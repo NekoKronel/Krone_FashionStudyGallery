@@ -1,0 +1,132 @@
+{
+  "id": "steampunk",
+  "name": "スチームパンク",
+  "reading": "すちーむぱんく",
+  "aliases": [
+    "スチパン"
+  ],
+  "summary": "蒸気機関の時代（ヴィクトリア朝）とSFを組み合わせた、歯車・ゴーグル・真鍮・レザーが特徴のスタイルです。",
+  "description": "19世紀イギリスのヴィクトリア朝の服装（ベスト、コルセット、シルクハット、ロングコート）に、蒸気機関・歯車・真鍮の機械装置といったレトロフューチャーな要素を組み合わせたスタイルです。\nブラウン系の色と真鍮の金属色、ゴーグルや懐中時計などの小物が象徴的です。",
+  "tags": [
+    "ヴィクトリア朝",
+    "歯車",
+    "レトロフューチャー"
+  ],
+  "attributes": {
+    "gender": [
+      "unisex"
+    ],
+    "formality": "both",
+    "era": "fantasy",
+    "level": "advanced",
+    "vrchat": true
+  },
+  "related": {
+    "styles": [],
+    "terms": [
+      "leather"
+    ],
+    "items": [
+      "vest",
+      "lace-up-boots",
+      "belt"
+    ],
+    "techniques": [
+      "material-unity",
+      "worldview-costume"
+    ]
+  },
+  "sources": [
+    {
+      "title": "Steampunk（Wikipedia英語版）",
+      "url": "https://en.wikipedia.org/wiki/Steampunk",
+      "publisher": "Wikipedia",
+      "accessedAt": "2026-12-06"
+    },
+    {
+      "title": "Steampunk fashion（Wikipedia英語版）",
+      "url": "https://en.wikipedia.org/wiki/Steampunk_fashion",
+      "publisher": "Wikipedia",
+      "accessedAt": "2026-12-06"
+    }
+  ],
+  "createdAt": "2026-12-06",
+  "updatedAt": "2026-12-06",
+  "verification": "source-linked",
+  "kind": "style",
+  "group": "fantasy",
+  "history": "1980年代にSF小説の一ジャンルとして名付けられ、2000年代以降にファッションや創作衣装、イベント文化として広まりました。",
+  "features": [
+    "ヴィクトリア朝の服装がベース",
+    "歯車・ゴーグル・真鍮パーツ",
+    "レザーとブラウン系の配色"
+  ],
+  "silhouettes": [
+    "コルセットで絞ったXライン",
+    "ロングコートのIライン"
+  ],
+  "colors": [
+    {
+      "name": "ブラウン",
+      "hex": "#6b4a32"
+    },
+    {
+      "name": "真鍮",
+      "hex": "#b5893a"
+    },
+    {
+      "name": "カッパー",
+      "hex": "#a5552a"
+    },
+    {
+      "name": "ブラック",
+      "hex": "#1b1b1b"
+    },
+    {
+      "name": "アイボリー",
+      "hex": "#efe9dd"
+    }
+  ],
+  "tops": [
+    "ベスト",
+    "ブラウス",
+    "コルセット",
+    "ロングコート"
+  ],
+  "bottoms": [
+    "ブリーチズ",
+    "バッスルスカート"
+  ],
+  "shoes": [
+    "レースアップブーツ"
+  ],
+  "accessories": [
+    "ゴーグル",
+    "シルクハット",
+    "懐中時計",
+    "歯車のアクセサリー"
+  ],
+  "points": [
+    "ブラウンと真鍮色を軸にする",
+    "機械パーツは1〜2か所に集中させる",
+    "レザーベルトやポーチで冒険感を出す"
+  ],
+  "compatible": [
+    "classical",
+    "adventurer",
+    "military"
+  ],
+  "similar": [
+    "dark-fantasy"
+  ],
+  "confusing": [
+    {
+      "id": "cyberpunk",
+      "difference": "サイバーパンクは電子技術の未来（ネオン・黒）、スチームパンクは蒸気機関の時代のレトロな未来（真鍮・ブラウン）です。"
+    }
+  ],
+  "vrchatTips": [
+    "金属パーツはメタリックのマテリアルで質感を分けると完成度が上がります",
+    "ゴーグルは頭と額の位置に合わせて調整が必要です"
+  ]
+}

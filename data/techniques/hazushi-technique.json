@@ -1,0 +1,78 @@
+{
+  "id": "hazushi-technique",
+  "name": "あえて外すテクニック",
+  "reading": "あえてはずすてくにっく",
+  "aliases": [
+    "外しのテクニック"
+  ],
+  "summary": "まとまったコーデに、あえて違うテイストのアイテムを1点入れて、こなれた印象を作る方法です。",
+  "description": "きれいめすぎる、甘すぎる、かっこよすぎるといった「やりすぎ」を防ぐため、全体とは異なるテイストのアイテムを1点だけ加えます。スーツにスニーカー、フリルのブラウスにデニム、ドレスにキャップなどが代表例です。",
+  "tags": [
+    "考え方",
+    "外し",
+    "中級者"
+  ],
+  "attributes": {
+    "gender": [
+      "unisex"
+    ],
+    "formality": "casual",
+    "era": "modern",
+    "level": "intermediate",
+    "vrchat": true
+  },
+  "related": {
+    "styles": [
+      "sports-mix",
+      "french-casual",
+      "dress-casual"
+    ],
+    "terms": [
+      "hazushi",
+      "nukekan"
+    ],
+    "items": [
+      "sneakers",
+      "cap",
+      "denim-jacket"
+    ],
+    "techniques": [
+      "genre-mixing",
+      "casual-formal-balance"
+    ]
+  },
+  "sources": [
+    {
+      "title": "Sprezzatura（Wikipedia英語版）",
+      "url": "https://en.wikipedia.org/wiki/Sprezzatura",
+      "publisher": "Wikipedia",
+      "accessedAt": "2026-12-06"
+    }
+  ],
+  "createdAt": "2026-12-06",
+  "updatedAt": "2026-12-06",
+  "verification": "source-linked",
+  "kind": "technique",
+  "group": "concept",
+  "whatIs": "統一されたテイストに、反対のテイストを1点加える技法です。",
+  "howTo": [
+    "コーデ全体のテイストを確認する",
+    "反対のテイストのアイテムを1点選ぶ（きれいめ⇔カジュアル、甘い⇔辛い）",
+    "外しのアイテムは1点に絞る",
+    "色はほかのアイテムとそろえて、なじませる"
+  ],
+  "why": "完璧に統一されたコーデは、ときに堅苦しく、意外性に欠けます。小さなズレが、余裕や遊び心を感じさせます。",
+  "goodExamples": [
+    "テーラードジャケット＋スラックス＋スニーカー",
+    "フリルのブラウス＋デニム"
+  ],
+  "badExamples": [
+    "外しのアイテムを複数入れて、どれがベースか分からなくなる"
+  ],
+  "combinations": [
+    "ワンピース＋キャップ",
+    "スーツ＋Tシャツ"
+  ],
+  "vrchat": "正統派の衣装に1点だけ現代的な小物を加えると、キャラクターに親しみやすさが出ます。",
+  "palettes": []
+}

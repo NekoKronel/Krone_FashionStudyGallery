@@ -1,0 +1,139 @@
+{
+  "id": "girly",
+  "name": "ガーリー",
+  "reading": "がーりー",
+  "aliases": [
+    "ガーリーファッション"
+  ],
+  "summary": "リボン・フリル・パステルカラーなどを使った、少女らしい可愛らしさを表現するスタイルです。",
+  "description": "「女の子らしい」可愛さを前面に出したスタイルで、フリルやレース、リボン、小花柄、パステルカラー、丸みのあるシルエットが代表的です。\n大人の女性らしさ（色気・上品さ）を重視するフェミニンと比べ、ガーリーは無邪気さ・甘さ・遊び心を強調するのが特徴です。",
+  "tags": [
+    "可愛い",
+    "パステル",
+    "フリル",
+    "リボン"
+  ],
+  "attributes": {
+    "gender": [
+      "ladies"
+    ],
+    "formality": "casual",
+    "era": "modern",
+    "level": "beginner",
+    "vrchat": true
+  },
+  "related": {
+    "styles": [],
+    "terms": [
+      "frill",
+      "ribbon",
+      "lace"
+    ],
+    "items": [
+      "blouse",
+      "flare-skirt",
+      "mary-jane"
+    ],
+    "techniques": [
+      "decoration-density",
+      "value-saturation"
+    ]
+  },
+  "sources": [
+    {
+      "title": "Kawaii（Wikipedia英語版）",
+      "url": "https://en.wikipedia.org/wiki/Kawaii",
+      "publisher": "Wikipedia",
+      "accessedAt": "2026-12-06"
+    },
+    {
+      "title": "Lolita fashion（Wikipedia英語版）",
+      "url": "https://en.wikipedia.org/wiki/Lolita_fashion",
+      "publisher": "Wikipedia",
+      "accessedAt": "2026-12-06"
+    }
+  ],
+  "createdAt": "2026-12-06",
+  "updatedAt": "2026-12-06",
+  "verification": "source-linked",
+  "kind": "style",
+  "group": "girly",
+  "history": "1990年代後半から2000年代にかけて、日本のファッション誌や映画の影響で「ガーリー」という言葉が広まり、甘めのスタイル全般を指すようになりました。",
+  "features": [
+    "リボン・フリル・レースなどの甘い装飾",
+    "パステルカラーや小花柄",
+    "丸みのある可愛らしいシルエット"
+  ],
+  "silhouettes": [
+    "Aライン",
+    "ウエスト切り替えのXライン",
+    "パフスリーブなど肩まわりのボリューム"
+  ],
+  "colors": [
+    {
+      "name": "ピンク",
+      "hex": "#f4b6c2"
+    },
+    {
+      "name": "ホワイト",
+      "hex": "#fbf7f4"
+    },
+    {
+      "name": "ラベンダー",
+      "hex": "#c8b6e2"
+    },
+    {
+      "name": "ミント",
+      "hex": "#bfe3d0"
+    },
+    {
+      "name": "クリーム",
+      "hex": "#f6ecc9"
+    }
+  ],
+  "tops": [
+    "フリルブラウス",
+    "パフスリーブカットソー",
+    "カーディガン"
+  ],
+  "bottoms": [
+    "フレアスカート",
+    "ティアードスカート",
+    "キュロット"
+  ],
+  "shoes": [
+    "バレエシューズ",
+    "ストラップパンプス",
+    "メリージェーン"
+  ],
+  "accessories": [
+    "リボンカチューシャ",
+    "パールアクセサリー",
+    "小さめのショルダーバッグ"
+  ],
+  "points": [
+    "甘いアイテムは2〜3点までにすると子どもっぽくなりすぎない",
+    "パステルカラー同士は明るさをそろえる",
+    "デニムなどのカジュアルアイテムで「甘辛ミックス」にするのも定番"
+  ],
+  "compatible": [
+    "feminine",
+    "french-girly",
+    "lolita",
+    "ryosangata"
+  ],
+  "similar": [
+    "feminine",
+    "french-girly"
+  ],
+  "confusing": [
+    {
+      "id": "feminine",
+      "difference": "フェミニンは大人の女性らしさ（上品・しなやか）、ガーリーは少女らしい可愛らしさ（甘さ・無邪気さ）を重視します。"
+    }
+  ],
+  "vrchatTips": [
+    "フリルやリボンはポリゴン数が増えやすいので、遠目で見える部分を優先して作り込みます",
+    "パステルカラーはワールドの照明で白飛びしやすいので、やや彩度を上げておきます"
+  ]
+}

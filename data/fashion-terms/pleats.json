@@ -1,0 +1,62 @@
+{
+  "id": "pleats",
+  "name": "プリーツ",
+  "reading": "ぷりーつ",
+  "aliases": [
+    "プリーツ加工"
+  ],
+  "summary": "布に規則正しく折り目をつけた、アコーディオンのようなひだのことです。",
+  "description": "布に折り目をつけて作るひだで、熱で形を固定するプリーツ加工が一般的です。プリーツスカートが代表的で、動きに合わせて開閉し、上品さと軽やかさを兼ね備えます。制服や学生風のコーディネートにも欠かせません。",
+  "tags": [
+    "装飾",
+    "スカート",
+    "制服"
+  ],
+  "attributes": {
+    "gender": [
+      "unisex"
+    ],
+    "formality": "both",
+    "era": "modern",
+    "level": "beginner",
+    "vrchat": true
+  },
+  "related": {
+    "styles": [
+      "preppy",
+      "feminine"
+    ],
+    "terms": [],
+    "items": [
+      "pleated-skirt"
+    ],
+    "techniques": []
+  },
+  "sources": [
+    {
+      "title": "Pleat（Wikipedia英語版）",
+      "url": "https://en.wikipedia.org/wiki/Pleat",
+      "publisher": "Wikipedia",
+      "accessedAt": "2026-12-06"
+    }
+  ],
+  "createdAt": "2026-12-06",
+  "updatedAt": "2026-12-06",
+  "verification": "source-linked",
+  "kind": "term",
+  "group": "detail",
+  "usage": [
+    "プリーツスカートで上品に",
+    "細かいプリーツで動きを出す"
+  ],
+  "similarTerms": [
+    "tuck"
+  ],
+  "confusingTerms": [
+    {
+      "id": "gather",
+      "difference": "ギャザーは折り目のない柔らかいひだ、プリーツはくっきりした折り目のあるひだです。"
+    }
+  ],
+  "vrchatUsage": "プリーツスカートは脚が貫通しやすいので、ひだごとにボーンを入れるか、形状を固定して調整します。"
+}

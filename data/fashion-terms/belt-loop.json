@@ -1,0 +1,59 @@
+{
+  "id": "belt-loop",
+  "name": "ベルトループ",
+  "reading": "べるとるーぷ",
+  "aliases": [],
+  "summary": "パンツやスカートのウエストにある、ベルトを通すための輪のことです。",
+  "description": "ウエスト部分に縫い付けられた布の輪で、ベルトがずれないように支えます。ベルトループがあるかどうかで、そのボトムスがベルトを前提とした作りかどうかが分かります。ないものにはベルトを巻かずにサスペンダーなどを使うこともあります。",
+  "tags": [
+    "ディテール",
+    "パンツ"
+  ],
+  "attributes": {
+    "gender": [
+      "unisex"
+    ],
+    "formality": "casual",
+    "era": "modern",
+    "level": "beginner",
+    "vrchat": false
+  },
+  "related": {
+    "styles": [
+      "amekaji"
+    ],
+    "terms": [],
+    "items": [
+      "belt",
+      "denim-pants"
+    ],
+    "techniques": [
+      "belt-usage"
+    ]
+  },
+  "sources": [
+    {
+      "title": "Belt (clothing)（Wikipedia英語版）",
+      "url": "https://en.wikipedia.org/wiki/Belt_(clothing)",
+      "publisher": "Wikipedia",
+      "accessedAt": "2026-12-06"
+    }
+  ],
+  "createdAt": "2026-12-06",
+  "updatedAt": "2026-12-06",
+  "verification": "source-linked",
+  "kind": "term",
+  "group": "detail",
+  "usage": [
+    "ベルトループにキーチェーンを付ける",
+    "ベルトループのないスラックスはサイドアジャスターで調整"
+  ],
+  "similarTerms": [],
+  "confusingTerms": [
+    {
+      "id": "tuck",
+      "difference": "タックはウエストのひだ、ベルトループはベルトを通す輪です。"
+    }
+  ],
+  "vrchatUsage": "ベルトループを作り込むと、ベルトとパンツの関係が自然に見えます。"
+}

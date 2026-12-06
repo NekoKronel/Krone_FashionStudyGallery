@@ -1,0 +1,122 @@
+{
+  "id": "vintage",
+  "name": "ヴィンテージ",
+  "reading": "う゛ぃんてーじ",
+  "aliases": [
+    "ビンテージ",
+    "古着コーデ"
+  ],
+  "summary": "年代物の古着や、その時代の雰囲気を持つ服を楽しむスタイルです。",
+  "description": "ある程度の年月を経た価値ある古着を「ヴィンテージ」と呼び、それを中心にしたコーディネートを指します。特定の年代（1950年代、70年代など）の服装を再現することも、現代の服と混ぜることもあります。\n一点物ならではの個性や、素材・縫製の時代ごとの違いを楽しむ文化があります。",
+  "tags": [
+    "古着",
+    "年代物",
+    "サステナブル"
+  ],
+  "attributes": {
+    "gender": [
+      "unisex"
+    ],
+    "formality": "casual",
+    "era": "classic",
+    "level": "intermediate",
+    "vrchat": false
+  },
+  "related": {
+    "styles": [],
+    "terms": [
+      "era-trends",
+      "fashion-history"
+    ],
+    "items": [
+      "denim-pants"
+    ],
+    "techniques": [
+      "texture-unity"
+    ]
+  },
+  "sources": [
+    {
+      "title": "Vintage clothing（Wikipedia英語版）",
+      "url": "https://en.wikipedia.org/wiki/Vintage_clothing",
+      "publisher": "Wikipedia",
+      "accessedAt": "2026-12-06"
+    }
+  ],
+  "createdAt": "2026-12-06",
+  "updatedAt": "2026-12-06",
+  "verification": "source-linked",
+  "kind": "style",
+  "group": "subculture",
+  "history": "古着を価値あるものとして扱う文化は20世紀後半に広がり、日本でも1990年代のヴィンテージブームで大きく注目されました。近年は環境負荷の観点からも古着が見直されています。",
+  "features": [
+    "年代物の一点物",
+    "時代ごとの素材やディテール",
+    "経年変化した風合い"
+  ],
+  "silhouettes": [
+    "年代によって多様（例：50年代のXライン、70年代のフレア）"
+  ],
+  "colors": [
+    {
+      "name": "ブラウン",
+      "hex": "#6b4a32"
+    },
+    {
+      "name": "マスタード",
+      "hex": "#c9a14a"
+    },
+    {
+      "name": "オリーブ",
+      "hex": "#6b6b47"
+    },
+    {
+      "name": "ボルドー",
+      "hex": "#6b2235"
+    },
+    {
+      "name": "インディゴ",
+      "hex": "#3b4d7a"
+    }
+  ],
+  "tops": [
+    "古着のシャツ",
+    "ヴィンテージスウェット",
+    "ニットベスト"
+  ],
+  "bottoms": [
+    "ヴィンテージデニム",
+    "フレアパンツ"
+  ],
+  "shoes": [
+    "レザーシューズ",
+    "ワークブーツ"
+  ],
+  "accessories": [
+    "古着のスカーフ",
+    "レザーバッグ"
+  ],
+  "points": [
+    "古着は1〜2点にして、ほかを現代のベーシックにするとまとまる",
+    "時代ごとの特徴を知ると選びやすい"
+  ],
+  "compatible": [
+    "amekaji",
+    "retro",
+    "classical",
+    "subculture"
+  ],
+  "similar": [
+    "retro",
+    "amekaji"
+  ],
+  "confusing": [
+    {
+      "id": "retro",
+      "difference": "レトロは「懐かしい雰囲気」を指し、新品の服でも成立します。ヴィンテージは実際に年代物であることに価値を置きます。"
+    }
+  ],
+  "vrchatTips": [
+    "時代設定のあるワールドや、生活感のあるキャラクター表現に向いています"
+  ]
+}

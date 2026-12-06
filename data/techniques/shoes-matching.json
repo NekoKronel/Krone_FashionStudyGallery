@@ -1,0 +1,77 @@
+{
+  "id": "shoes-matching",
+  "name": "靴と服装の相性",
+  "reading": "くつとふくそうのあいしょう",
+  "aliases": [
+    "靴選び"
+  ],
+  "summary": "靴のテイスト・ボリューム・色を服装に合わせて、全身のバランスを整える方法です。",
+  "description": "靴はコーデのテイストを決める重要なアイテムです。スニーカーはカジュアル、ローファーやブーツはきれいめやクラシック、パンプスは上品、厚底はボリューム感を出すなど、靴の種類によって印象が変わります。ボトムスの丈やシルエットとのバランスも重要です。",
+  "tags": [
+    "小物",
+    "靴",
+    "初心者"
+  ],
+  "attributes": {
+    "gender": [
+      "unisex"
+    ],
+    "formality": "casual",
+    "era": "modern",
+    "level": "beginner",
+    "vrchat": true
+  },
+  "related": {
+    "styles": [
+      "casual",
+      "street"
+    ],
+    "terms": [],
+    "items": [
+      "sneakers",
+      "loafers",
+      "lace-up-boots",
+      "platform-shoes",
+      "pumps",
+      "mary-jane"
+    ],
+    "techniques": [
+      "center-of-gravity",
+      "hazushi-technique"
+    ]
+  },
+  "sources": [
+    {
+      "title": "Shoe（Wikipedia英語版）",
+      "url": "https://en.wikipedia.org/wiki/Shoe",
+      "publisher": "Wikipedia",
+      "accessedAt": "2026-12-06"
+    }
+  ],
+  "createdAt": "2026-12-06",
+  "updatedAt": "2026-12-06",
+  "verification": "source-linked",
+  "kind": "technique",
+  "group": "accessory",
+  "whatIs": "靴を服装のテイストやシルエットに合わせて選ぶ技法です。",
+  "howTo": [
+    "コーデのテイストに合う靴を選ぶ（または外しとして反対のテイストを選ぶ）",
+    "ボトムスのボリュームに合わせる（ワイドパンツにはボリュームのある靴、細身のパンツにはすっきりした靴）",
+    "靴とボトムスの色をそろえると脚が長く見える",
+    "靴とバッグやベルトの色を合わせると統一感が出る"
+  ],
+  "why": "足元は全身の土台であり、靴のボリュームによって重心やシルエットが変わります。また、靴のテイストは全身の印象の最後の仕上げになります。",
+  "goodExamples": [
+    "ワイドパンツにボリュームスニーカー",
+    "スラックスにローファー"
+  ],
+  "badExamples": [
+    "ボリュームのあるワイドパンツに華奢なパンプス（足元が負けて見える場合がある）"
+  ],
+  "combinations": [
+    "ワンピース＋スニーカー（外し）",
+    "モノトーン＋黒の革靴"
+  ],
+  "vrchat": "靴はアバターの足の形に合わせる必要があり、ヒールの高さによって足首の角度の調整が必要です。",
+  "palettes": []
+}

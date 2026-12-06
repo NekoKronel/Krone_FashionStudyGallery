@@ -1,0 +1,66 @@
+{
+  "id": "frill",
+  "name": "フリル",
+  "reading": "ふりる",
+  "aliases": [
+    "ラッフル"
+  ],
+  "summary": "布にひだを寄せて波打つように縫い付けた、ひらひらした装飾です。",
+  "description": "細長い布にギャザーやプリーツを寄せて、襟・袖口・裾などに縫い付けた装飾です。可愛らしさや華やかさを加える代表的なディテールで、ガーリーやロリータでは欠かせない要素です。",
+  "tags": [
+    "装飾",
+    "可愛い",
+    "ガーリー"
+  ],
+  "attributes": {
+    "gender": [
+      "unisex",
+      "ladies"
+    ],
+    "formality": "casual",
+    "era": "modern",
+    "level": "beginner",
+    "vrchat": true
+  },
+  "related": {
+    "styles": [
+      "girly",
+      "lolita",
+      "jirai-kei"
+    ],
+    "terms": [],
+    "items": [
+      "blouse"
+    ],
+    "techniques": [
+      "decoration-density"
+    ]
+  },
+  "sources": [
+    {
+      "title": "Ruffle（Wikipedia英語版）",
+      "url": "https://en.wikipedia.org/wiki/Ruffle",
+      "publisher": "Wikipedia",
+      "accessedAt": "2026-12-06"
+    }
+  ],
+  "createdAt": "2026-12-06",
+  "updatedAt": "2026-12-06",
+  "verification": "source-linked",
+  "kind": "term",
+  "group": "detail",
+  "usage": [
+    "襟元のフリルで顔まわりを華やかに",
+    "裾のフリルで甘さを足す"
+  ],
+  "similarTerms": [
+    "gather"
+  ],
+  "confusingTerms": [
+    {
+      "id": "lace",
+      "difference": "レースは透かし模様のある生地、フリルは布を波打たせた装飾です。レースでフリルを作ることもあります。"
+    }
+  ],
+  "vrchatUsage": "フリルはポリゴン数が増えやすいので、目立つ部分だけを立体にし、ほかはテクスチャで表現すると軽量になります。"
+}

@@ -1,0 +1,79 @@
+{
+  "id": "material-mixing",
+  "name": "素材の組み合わせ",
+  "reading": "そざいのくみあわせ",
+  "aliases": [
+    "異素材ミックス"
+  ],
+  "summary": "ニット・レザー・デニム・シフォンなど、質感の違う素材を組み合わせて、コーデに変化を出す方法です。",
+  "description": "色が同じでも、素材が違えば見た目の印象は大きく変わります。硬い×柔らかい、ツヤ×マット、厚い×薄い、など対照的な素材を組み合わせると、単調さがなくなり、立体感のあるコーディネートになります。",
+  "tags": [
+    "レイヤード",
+    "素材",
+    "質感"
+  ],
+  "attributes": {
+    "gender": [
+      "unisex"
+    ],
+    "formality": "casual",
+    "era": "modern",
+    "level": "intermediate",
+    "vrchat": true
+  },
+  "related": {
+    "styles": [
+      "mode",
+      "gothic",
+      "sports-mix"
+    ],
+    "terms": [
+      "leather",
+      "knit",
+      "satin",
+      "chiffon",
+      "velvet",
+      "denim"
+    ],
+    "items": [],
+    "techniques": [
+      "texture-unity",
+      "material-unity"
+    ]
+  },
+  "sources": [
+    {
+      "title": "Textile（Wikipedia英語版）",
+      "url": "https://en.wikipedia.org/wiki/Textile",
+      "publisher": "Wikipedia",
+      "accessedAt": "2026-12-06"
+    }
+  ],
+  "createdAt": "2026-12-06",
+  "updatedAt": "2026-12-06",
+  "verification": "source-linked",
+  "kind": "technique",
+  "group": "layered",
+  "whatIs": "質感の違いによって、コーディネートにメリハリと奥行きを加える技法です。",
+  "howTo": [
+    "コーデの中で一番目立つ素材を決める",
+    "その反対の質感の素材を合わせる（例：レザー×ニット）",
+    "季節感のある素材を混ぜる（冬にリネンを避けるなど）",
+    "同系色のコーデほど、素材の違いを大きくする"
+  ],
+  "why": "光の反射の仕方が素材ごとに違うため、異なる素材が並ぶと、色が同じでも境目がはっきり見え、立体感が出ます。",
+  "goodExamples": [
+    "黒のレザージャケット＋黒のニット＋黒のシフォンスカート",
+    "デニム＋サテンのブラウス"
+  ],
+  "badExamples": [
+    "すべて同じ素材・同じ色（のっぺりして見える）"
+  ],
+  "combinations": [
+    "ツイード×レース",
+    "ナイロン×スウェット",
+    "ベルベット×デニム"
+  ],
+  "vrchat": "マテリアルの光沢や粗さを素材ごとに変えると、アバター衣装の質感が格段に上がります。",
+  "palettes": []
+}

@@ -1,0 +1,74 @@
+{
+  "id": "texture-unity",
+  "name": "素材感の統一",
+  "reading": "そざいかんのとういつ",
+  "aliases": [
+    "質感の統一"
+  ],
+  "summary": "服や小物の素材感（ツヤ・厚み・ざらつき）をそろえて、統一感のあるコーデを作る方法です。",
+  "description": "異素材ミックスとは反対に、素材感をそろえることで落ち着いた統一感を出す考え方です。たとえば、ツイード・ウール・スエードなど温かみのある起毛素材でまとめる、サテン・レザー・金属などツヤのある素材でまとめる、などがあります。",
+  "tags": [
+    "考え方",
+    "素材",
+    "統一感"
+  ],
+  "attributes": {
+    "gender": [
+      "unisex"
+    ],
+    "formality": "casual",
+    "era": "modern",
+    "level": "intermediate",
+    "vrchat": true
+  },
+  "related": {
+    "styles": [
+      "trad",
+      "minimal",
+      "mori-girl"
+    ],
+    "terms": [
+      "tweed",
+      "wool",
+      "linen"
+    ],
+    "items": [],
+    "techniques": [
+      "material-mixing",
+      "material-unity"
+    ]
+  },
+  "sources": [
+    {
+      "title": "Texture (visual arts)（Wikipedia英語版）",
+      "url": "https://en.wikipedia.org/wiki/Texture_(visual_arts)",
+      "publisher": "Wikipedia",
+      "accessedAt": "2026-12-06"
+    }
+  ],
+  "createdAt": "2026-12-06",
+  "updatedAt": "2026-12-06",
+  "verification": "source-linked",
+  "kind": "technique",
+  "group": "concept",
+  "whatIs": "素材の質感の共通点を作り、全体に統一感を持たせる考え方です。",
+  "howTo": [
+    "コーデのテーマに合う質感（ツヤ／マット、ざっくり／なめらか）を決める",
+    "同じ質感のアイテムを中心に組み立てる",
+    "すべてを同じにしすぎず、主役の素材と脇役の素材を分ける"
+  ],
+  "why": "素材感がそろっていると、色が違っても全体が一つのまとまりとして見えます。素材感は季節感や高級感にも直結します。",
+  "goodExamples": [
+    "ツイードジャケット＋ウールスカート＋レザーブーツ（秋冬のクラシカル）",
+    "リネンのシャツ＋コットンのパンツ＋かごバッグ（夏のナチュラル）"
+  ],
+  "badExamples": [
+    "夏のリネンに冬のファーのバッグ"
+  ],
+  "combinations": [
+    "ツヤ素材でまとめたパーティー風",
+    "マット素材でまとめたミニマル"
+  ],
+  "vrchat": "衣装全体のマテリアルの粗さや光沢の基準をそろえると、異なる作者の衣装を組み合わせても一体感が出ます。",
+  "palettes": []
+}

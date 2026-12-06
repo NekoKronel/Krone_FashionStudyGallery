@@ -1,0 +1,73 @@
+{
+  "id": "knit",
+  "name": "ニット",
+  "reading": "にっと",
+  "aliases": [
+    "編み物",
+    "ニット生地"
+  ],
+  "summary": "糸を編んで作られた、伸縮性のある生地や服のことです。",
+  "description": "糸をループ状に編んで作る生地で、伸び縮みしやすく体になじみます。セーターなどの厚手のものから、Tシャツに使われる薄手の天竺編みまで幅広く、ケーブル編み・リブ編みなどの編み方によって表情が変わります。",
+  "tags": [
+    "素材",
+    "冬",
+    "編み物"
+  ],
+  "attributes": {
+    "gender": [
+      "unisex"
+    ],
+    "formality": "casual",
+    "era": "modern",
+    "level": "beginner",
+    "vrchat": false
+  },
+  "related": {
+    "styles": [
+      "mori-girl",
+      "trad"
+    ],
+    "terms": [],
+    "items": [
+      "sweater",
+      "cardigan"
+    ],
+    "techniques": [
+      "texture-unity",
+      "seasonality"
+    ]
+  },
+  "sources": [
+    {
+      "title": "Knitting（Wikipedia英語版）",
+      "url": "https://en.wikipedia.org/wiki/Knitting",
+      "publisher": "Wikipedia",
+      "accessedAt": "2026-12-06"
+    },
+    {
+      "title": "Knitted fabric（Wikipedia英語版）",
+      "url": "https://en.wikipedia.org/wiki/Knitted_fabric",
+      "publisher": "Wikipedia",
+      "accessedAt": "2026-12-06"
+    }
+  ],
+  "createdAt": "2026-12-06",
+  "updatedAt": "2026-12-06",
+  "verification": "source-linked",
+  "kind": "term",
+  "group": "material",
+  "usage": [
+    "ケーブル編みのニットで温かみを出す",
+    "ハイゲージ（細かい編み目）のニットはきれいめに"
+  ],
+  "similarTerms": [
+    "wool"
+  ],
+  "confusingTerms": [
+    {
+      "id": "wool",
+      "difference": "ウールは素材（繊維）、ニットは編み方（生地の作り）です。"
+    }
+  ],
+  "vrchatUsage": "ニットの編み目はノーマルマップと凹凸で表現すると温かみが出ます。"
+}

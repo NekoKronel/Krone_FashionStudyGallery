@@ -1,0 +1,131 @@
+{
+  "id": "french-girly",
+  "name": "フレンチガーリー",
+  "reading": "ふれんちがーりー",
+  "aliases": [
+    "フレンチガーリースタイル"
+  ],
+  "summary": "フランス風のシンプルな着こなしに、リボンや小花柄などの可愛らしさを加えたスタイルです。",
+  "description": "フレンチカジュアルの抜け感と、ガーリーの可愛らしさを組み合わせたスタイルです。ボーダーやベレー帽、カーディガンに、小花柄のワンピースやリボンを合わせ、甘すぎず上品な可愛さを作ります。",
+  "tags": [
+    "フランス",
+    "可愛い",
+    "ベレー帽"
+  ],
+  "attributes": {
+    "gender": [
+      "ladies"
+    ],
+    "formality": "casual",
+    "era": "modern",
+    "level": "beginner",
+    "vrchat": true
+  },
+  "related": {
+    "styles": [],
+    "terms": [
+      "ribbon"
+    ],
+    "items": [
+      "beret",
+      "cardigan",
+      "mary-jane"
+    ],
+    "techniques": [
+      "accent-color-usage",
+      "theme-unity"
+    ]
+  },
+  "sources": [
+    {
+      "title": "French fashion（Wikipedia英語版）",
+      "url": "https://en.wikipedia.org/wiki/French_fashion",
+      "publisher": "Wikipedia",
+      "accessedAt": "2026-12-06"
+    },
+    {
+      "title": "Beret（Wikipedia英語版）",
+      "url": "https://en.wikipedia.org/wiki/Beret",
+      "publisher": "Wikipedia",
+      "accessedAt": "2026-12-06"
+    }
+  ],
+  "createdAt": "2026-12-06",
+  "updatedAt": "2026-12-06",
+  "verification": "source-linked",
+  "kind": "style",
+  "group": "girly",
+  "history": "フランス映画のヒロイン像などへの憧れから、日本のファッション誌を中心に「フレンチガーリー」というスタイル名が定着しました。",
+  "features": [
+    "ベレー帽・ボーダー・カーディガン",
+    "小花柄・ギンガムチェック",
+    "甘さと抜け感のバランス"
+  ],
+  "silhouettes": [
+    "Aライン",
+    "膝下丈のフレアスカートやワンピース"
+  ],
+  "colors": [
+    {
+      "name": "ネイビー",
+      "hex": "#1f2a44"
+    },
+    {
+      "name": "ホワイト",
+      "hex": "#fbf7f4"
+    },
+    {
+      "name": "レッド",
+      "hex": "#b23a3a"
+    },
+    {
+      "name": "ピンク",
+      "hex": "#f4b6c2"
+    },
+    {
+      "name": "ベージュ",
+      "hex": "#d8c3a5"
+    }
+  ],
+  "tops": [
+    "ボーダーカットソー",
+    "丸襟ブラウス",
+    "カーディガン"
+  ],
+  "bottoms": [
+    "フレアスカート",
+    "小花柄スカート"
+  ],
+  "shoes": [
+    "バレエシューズ",
+    "メリージェーン"
+  ],
+  "accessories": [
+    "ベレー帽",
+    "かごバッグ",
+    "リボンのヘアアクセサリー"
+  ],
+  "points": [
+    "ネイビーや赤を引き締め役にする",
+    "可愛い要素と大人っぽい要素を半々にする",
+    "ベレー帽は髪型との相性を見て角度を調整"
+  ],
+  "compatible": [
+    "french-casual",
+    "girly",
+    "classical"
+  ],
+  "similar": [
+    "french-casual",
+    "girly"
+  ],
+  "confusing": [
+    {
+      "id": "french-casual",
+      "difference": "フレンチカジュアルはシンプルで中性的、フレンチガーリーはそこに可愛らしい装飾を足したものです。"
+    }
+  ],
+  "vrchatTips": [
+    "ベレー帽や丸襟はアバターの頭身・顔立ちと相性が良く、改変の小物として取り入れやすいです"
+  ]
+}

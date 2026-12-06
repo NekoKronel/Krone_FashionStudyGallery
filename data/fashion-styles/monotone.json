@@ -1,0 +1,130 @@
+{
+  "id": "monotone",
+  "name": "モノトーン",
+  "reading": "ものとーん",
+  "aliases": [
+    "モノトーンコーデ",
+    "白黒コーデ"
+  ],
+  "summary": "白・黒・グレーなど色みのない色だけで組み立てる、まとまりやすく都会的なスタイルです。",
+  "description": "無彩色（白・黒・グレー）のみで構成するコーディネートで、色合わせに失敗しにくく、初心者でも洗練された印象を作りやすいのが特徴です。\n単調になりやすいため、明暗の比率（黒多め／白多め）や素材感の違いで変化をつけるのがポイントです。",
+  "tags": [
+    "初心者",
+    "白黒",
+    "配色"
+  ],
+  "attributes": {
+    "gender": [
+      "unisex"
+    ],
+    "formality": "both",
+    "era": "modern",
+    "level": "beginner",
+    "vrchat": true
+  },
+  "related": {
+    "styles": [],
+    "terms": [
+      "one-tone",
+      "sashiiro"
+    ],
+    "items": [
+      "shirt",
+      "slacks"
+    ],
+    "techniques": [
+      "monotone-coordinate",
+      "value-saturation",
+      "accent-color-usage"
+    ]
+  },
+  "sources": [
+    {
+      "title": "Monochrome（Wikipedia英語版）",
+      "url": "https://en.wikipedia.org/wiki/Monochrome",
+      "publisher": "Wikipedia",
+      "accessedAt": "2026-12-06"
+    },
+    {
+      "title": "Little black dress（Wikipedia英語版）",
+      "url": "https://en.wikipedia.org/wiki/Little_black_dress",
+      "publisher": "Wikipedia",
+      "accessedAt": "2026-12-06"
+    }
+  ],
+  "createdAt": "2026-12-06",
+  "updatedAt": "2026-12-06",
+  "verification": "source-linked",
+  "kind": "style",
+  "group": "mode",
+  "history": "白と黒の組み合わせは礼服などで古くから使われてきました。20世紀にはデザイナーが黒を日常のおしゃれな色として広め、モードの代表的な配色として定着しました。",
+  "features": [
+    "無彩色のみの配色",
+    "明暗のコントラストで印象が変わる",
+    "素材の違いが目立ちやすい"
+  ],
+  "silhouettes": [
+    "どんなシルエットにも合わせやすい",
+    "白黒の配置で縦長効果を作れる"
+  ],
+  "colors": [
+    {
+      "name": "ブラック",
+      "hex": "#111111"
+    },
+    {
+      "name": "ホワイト",
+      "hex": "#f7f7f5"
+    },
+    {
+      "name": "ライトグレー",
+      "hex": "#c8c8c8"
+    },
+    {
+      "name": "チャコール",
+      "hex": "#3a3a3a"
+    }
+  ],
+  "tops": [
+    "白シャツ",
+    "黒ニット",
+    "グレーのスウェット"
+  ],
+  "bottoms": [
+    "黒スラックス",
+    "グレーパンツ",
+    "黒スカート"
+  ],
+  "shoes": [
+    "黒の革靴",
+    "白スニーカー"
+  ],
+  "accessories": [
+    "シルバーアクセサリー",
+    "黒のバッグ"
+  ],
+  "points": [
+    "白・黒・グレーの比率を偏らせると印象が明確になる",
+    "素材感の違い（ツヤとマット）で単調さを防ぐ",
+    "差し色を1点入れるのも有効"
+  ],
+  "compatible": [
+    "mode",
+    "minimal",
+    "mode-street",
+    "gothic"
+  ],
+  "similar": [
+    "mode"
+  ],
+  "confusing": [
+    {
+      "id": "mode",
+      "difference": "モノトーンは配色の分類で、どのジャンルとも組み合わせられます。モードはデザイン性を重視したジャンルです。"
+    }
+  ],
+  "vrchatTips": [
+    "テクスチャの彩度がゼロだとライティングで青み・赤みに転ぶことがあるので、ワールドで確認します",
+    "黒はわずかに明るい「黒に近いグレー」にすると陰影が見えやすいです"
+  ]
+}

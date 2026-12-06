@@ -1,0 +1,67 @@
+{
+  "id": "hazushi",
+  "name": "外し",
+  "reading": "はずし",
+  "aliases": [
+    "ハズし",
+    "テイストミックス"
+  ],
+  "summary": "コーディネートの統一感をあえて崩す要素を入れて、こなれた印象にするテクニックのことです。",
+  "description": "きれいめのコーデにスニーカーを合わせる、甘いワンピースにレザージャケットを合わせるなど、全体のテイストとは異なるアイテムを意図的に1点加えることを指します。まじめすぎ・甘すぎ・かっこよすぎを和らげ、自分らしさを出せます。",
+  "tags": [
+    "テクニック",
+    "ミックス",
+    "中級者"
+  ],
+  "attributes": {
+    "gender": [
+      "unisex"
+    ],
+    "formality": "casual",
+    "era": "modern",
+    "level": "intermediate",
+    "vrchat": false
+  },
+  "related": {
+    "styles": [
+      "sports-mix",
+      "french-casual"
+    ],
+    "terms": [],
+    "items": [
+      "sneakers",
+      "cap"
+    ],
+    "techniques": [
+      "hazushi-technique",
+      "genre-mixing"
+    ]
+  },
+  "sources": [
+    {
+      "title": "Sprezzatura（Wikipedia英語版）",
+      "url": "https://en.wikipedia.org/wiki/Sprezzatura",
+      "publisher": "Wikipedia",
+      "accessedAt": "2026-12-06"
+    }
+  ],
+  "createdAt": "2026-12-06",
+  "updatedAt": "2026-12-06",
+  "verification": "source-linked",
+  "kind": "term",
+  "group": "jargon",
+  "usage": [
+    "スーツにスニーカーで外す",
+    "フェミニンなスカートにキャップで外す"
+  ],
+  "similarTerms": [
+    "nukekan"
+  ],
+  "confusingTerms": [
+    {
+      "id": "nukekan",
+      "difference": "抜け感は力の抜けた雰囲気、外しはその雰囲気を作るための具体的なテクニックの一つです。"
+    }
+  ],
+  "vrchatUsage": "ファンタジー衣装に現代的なスニーカーを合わせるなど、アバターでも外しの表現は個性を出すのに有効です。"
+}

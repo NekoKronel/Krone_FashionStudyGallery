@@ -1,0 +1,134 @@
+{
+  "id": "y2k",
+  "name": "Y2K",
+  "reading": "わいつーけー",
+  "aliases": [
+    "Y2Kファッション",
+    "2000年代ファッション"
+  ],
+  "summary": "2000年前後に流行したファッションを再解釈した、ローライズやメタリック素材、ポップな色使いが特徴のスタイルです。",
+  "description": "「Year 2000」の略で、1990年代後半〜2000年代前半の、近未来的でポップな雰囲気のファッションを指します。ローライズデニム、クロップド丈のトップス、メタリック・光沢素材、蝶やハートのモチーフ、厚底、小さなショルダーバッグなどが代表的です。\n2020年代にSNSを通じて若い世代が再評価し、リバイバルとして大きく流行しました。",
+  "tags": [
+    "2000年代",
+    "リバイバル",
+    "メタリック",
+    "SNS"
+  ],
+  "attributes": {
+    "gender": [
+      "unisex"
+    ],
+    "formality": "casual",
+    "era": "modern",
+    "level": "beginner",
+    "vrchat": true
+  },
+  "related": {
+    "styles": [],
+    "terms": [
+      "cropped"
+    ],
+    "items": [
+      "platform-shoes",
+      "shoulder-bag",
+      "camisole"
+    ],
+    "techniques": [
+      "material-unity",
+      "value-saturation"
+    ]
+  },
+  "sources": [
+    {
+      "title": "Y2K aesthetic（Wikipedia英語版）",
+      "url": "https://en.wikipedia.org/wiki/Y2K_aesthetic",
+      "publisher": "Wikipedia",
+      "accessedAt": "2026-12-06"
+    },
+    {
+      "title": "2000s in fashion（Wikipedia英語版）",
+      "url": "https://en.wikipedia.org/wiki/2000s_in_fashion",
+      "publisher": "Wikipedia",
+      "accessedAt": "2026-12-06"
+    }
+  ],
+  "createdAt": "2026-12-06",
+  "updatedAt": "2026-12-06",
+  "verification": "source-linked",
+  "kind": "style",
+  "group": "subculture",
+  "history": "世紀の変わり目のテクノロジーへの期待感や、ポップミュージック・ギャル文化などの影響を受けて生まれました。2020年代に入りSNS上で「Y2K」という名前で再注目されました。",
+  "features": [
+    "ローライズ・クロップド丈",
+    "メタリック・ラメ・光沢素材",
+    "蝶・ハート・星などのポップなモチーフ"
+  ],
+  "silhouettes": [
+    "クロップド丈トップス＋ローライズのYライン",
+    "タイトなトップス＋フレアパンツ"
+  ],
+  "colors": [
+    {
+      "name": "シルバー",
+      "hex": "#c0c4c8"
+    },
+    {
+      "name": "ピンク",
+      "hex": "#f39ac0"
+    },
+    {
+      "name": "ライトブルー",
+      "hex": "#9fd3f0"
+    },
+    {
+      "name": "ライム",
+      "hex": "#c6e86b"
+    },
+    {
+      "name": "ホワイト",
+      "hex": "#f7f7f5"
+    }
+  ],
+  "tops": [
+    "クロップドT",
+    "キャミソール",
+    "ベビーT"
+  ],
+  "bottoms": [
+    "ローライズデニム",
+    "カーゴパンツ",
+    "ミニスカート"
+  ],
+  "shoes": [
+    "厚底スニーカー",
+    "厚底サンダル"
+  ],
+  "accessories": [
+    "小さなショルダーバッグ",
+    "カラーサングラス",
+    "ヘアクリップ"
+  ],
+  "points": [
+    "光沢素材は1〜2点に絞る",
+    "肌見せはクロップド丈かミニのどちらかに",
+    "小物で年代感を出す"
+  ],
+  "compatible": [
+    "street",
+    "subculture",
+    "sf-futuristic"
+  ],
+  "similar": [
+    "retro"
+  ],
+  "confusing": [
+    {
+      "id": "retro",
+      "difference": "レトロは20世紀中頃のノスタルジー全般を指すことが多く、Y2Kは2000年前後の近未来的・ポップな雰囲気に限定されます。"
+    }
+  ],
+  "vrchatTips": [
+    "メタリック素材はmatcapやスペキュラを使うと再現しやすいです",
+    "ポップな色使いはクラブ系ワールドとの相性が良いです"
+  ]
+}

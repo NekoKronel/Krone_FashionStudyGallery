@@ -1,0 +1,61 @@
+{
+  "id": "pleated-skirt",
+  "name": "プリーツスカート",
+  "reading": "ぷりーつすかーと",
+  "aliases": [],
+  "summary": "規則正しい折り目（プリーツ）の付いたスカートです。",
+  "description": "細かいプリーツ、太めのボックスプリーツなどがあり、制服でもおなじみのスカートです。動くとプリーツが開閉して揺れ、上品さと軽やかさを両立します。",
+  "tags": [
+    "ボトムス",
+    "スカート",
+    "制服"
+  ],
+  "attributes": {
+    "gender": [
+      "ladies"
+    ],
+    "formality": "both",
+    "era": "modern",
+    "level": "beginner",
+    "vrchat": true
+  },
+  "related": {
+    "styles": [
+      "preppy",
+      "korean-street",
+      "feminine"
+    ],
+    "terms": [
+      "pleats"
+    ],
+    "items": [],
+    "techniques": []
+  },
+  "sources": [
+    {
+      "title": "Pleat（Wikipedia英語版）",
+      "url": "https://en.wikipedia.org/wiki/Pleat",
+      "publisher": "Wikipedia",
+      "accessedAt": "2026-12-06"
+    }
+  ],
+  "createdAt": "2026-12-06",
+  "updatedAt": "2026-12-06",
+  "verification": "source-linked",
+  "kind": "item",
+  "group": "bottoms",
+  "usage": [
+    "プリーツスカートにスニーカーでカジュアルに",
+    "チェックのプリーツスカートでプレッピーに"
+  ],
+  "similarTerms": [
+    "flare-skirt"
+  ],
+  "confusingTerms": [
+    {
+      "id": "flare-skirt",
+      "difference": "フレアスカートは折り目なく広がり、プリーツスカートは折り目のあるひだで広がります。"
+    }
+  ],
+  "vrchatUsage": "プリーツは脚との貫通が起きやすいので、物理ボーンの設定に工夫が必要です。"
+}

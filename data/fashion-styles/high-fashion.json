@@ -1,0 +1,128 @@
+{
+  "id": "high-fashion",
+  "name": "ハイファッション",
+  "reading": "はいふぁっしょん",
+  "aliases": [
+    "ラグジュアリー",
+    "オートクチュール系"
+  ],
+  "summary": "有名デザイナーや高級ブランドが発表する、芸術性・品質・話題性の高い最先端のファッションです。",
+  "description": "パリ・ミラノ・ロンドン・ニューヨークなどのファッションウィークで発表されるコレクションや、高級ブランドの服を中心とした世界を指します。素材や縫製の質に加え、社会や文化へのメッセージを込めた表現が特徴です。\nここで発表されたデザインが、時間をかけて一般の服（量販店など）へと広がっていくことが多く、トレンドの源流として重要です。",
+  "tags": [
+    "ブランド",
+    "コレクション",
+    "上級者"
+  ],
+  "attributes": {
+    "gender": [
+      "unisex"
+    ],
+    "formality": "formal",
+    "era": "modern",
+    "level": "advanced",
+    "vrchat": true
+  },
+  "related": {
+    "styles": [],
+    "terms": [
+      "haute-couture",
+      "pret-a-porter",
+      "brand-designer-basics"
+    ],
+    "items": [],
+    "techniques": [
+      "main-item"
+    ]
+  },
+  "sources": [
+    {
+      "title": "Haute couture（Wikipedia英語版）",
+      "url": "https://en.wikipedia.org/wiki/Haute_couture",
+      "publisher": "Wikipedia",
+      "accessedAt": "2026-12-06"
+    },
+    {
+      "title": "Fashion week（Wikipedia英語版）",
+      "url": "https://en.wikipedia.org/wiki/Fashion_week",
+      "publisher": "Wikipedia",
+      "accessedAt": "2026-12-06"
+    },
+    {
+      "title": "Prêt-à-porter（Wikipedia英語版）",
+      "url": "https://en.wikipedia.org/wiki/Pr%C3%AAt-%C3%A0-porter",
+      "publisher": "Wikipedia",
+      "accessedAt": "2026-12-06"
+    }
+  ],
+  "createdAt": "2026-12-06",
+  "updatedAt": "2026-12-06",
+  "verification": "source-linked",
+  "kind": "style",
+  "group": "mode",
+  "history": "19世紀のパリで、デザイナーが顧客のために一点物の服を仕立てるオートクチュールが成立しました。20世紀後半からは既製服（プレタポルテ）のコレクションが中心となり、現在のファッションウィークの形が確立しました。",
+  "features": [
+    "芸術的・実験的なデザイン",
+    "最高級の素材と縫製",
+    "シーズンごとのコレクションで発表"
+  ],
+  "silhouettes": [
+    "ブランドやシーズンにより多様（誇張・構築的なものが多い）"
+  ],
+  "colors": [
+    {
+      "name": "ブラック",
+      "hex": "#111111"
+    },
+    {
+      "name": "ホワイト",
+      "hex": "#f7f7f5"
+    },
+    {
+      "name": "レッド",
+      "hex": "#a8322d"
+    },
+    {
+      "name": "ゴールド",
+      "hex": "#b8963e"
+    }
+  ],
+  "tops": [
+    "デザイナーズジャケット",
+    "ドレス"
+  ],
+  "bottoms": [
+    "デザイナーズパンツ",
+    "ロングスカート"
+  ],
+  "shoes": [
+    "ハイヒール",
+    "デザイナーズブーツ"
+  ],
+  "accessories": [
+    "ハイブランドのバッグ",
+    "ステートメントジュエリー"
+  ],
+  "points": [
+    "コレクションのテーマ（コンセプト）を理解する",
+    "全身を1ブランドでそろえるより、主役を1点に絞る",
+    "仕立ての良さを生かすためサイズを合わせる"
+  ],
+  "compatible": [
+    "mode",
+    "minimal",
+    "dress-casual"
+  ],
+  "similar": [
+    "mode"
+  ],
+  "confusing": [
+    {
+      "id": "mode",
+      "difference": "モードはハイファッションの影響を受けた洗練されたスタイル全般、ハイファッションは高級ブランドやコレクションそのものを指します。"
+    }
+  ],
+  "vrchatTips": [
+    "ランウェイの誇張されたシルエットは、アバターならではの大胆な表現として取り入れやすいです",
+    "実在ブランドのロゴやデザインの複製は権利侵害になるため、雰囲気を参考にするにとどめます"
+  ]
+}

@@ -1,0 +1,76 @@
+{
+  "id": "hat-selection",
+  "name": "帽子の選び方",
+  "reading": "ぼうしのえらびかた",
+  "aliases": [
+    "帽子の合わせ方"
+  ],
+  "summary": "コーデのテイストや顔の形、髪型に合わせて帽子を選ぶ方法です。",
+  "description": "帽子は顔の近くにあるため、コーディネートの印象と顔まわりのバランスに大きく影響します。キャップはストリート、ベレー帽はフレンチ、バケットハットはカジュアル、中折れハットはクラシック、とテイストが分かれます。また、つばの広さや高さで、顔の大きさや形の見え方が変わります。",
+  "tags": [
+    "小物",
+    "帽子"
+  ],
+  "attributes": {
+    "gender": [
+      "unisex"
+    ],
+    "formality": "casual",
+    "era": "modern",
+    "level": "beginner",
+    "vrchat": true
+  },
+  "related": {
+    "styles": [
+      "street",
+      "french-casual",
+      "trad"
+    ],
+    "terms": [],
+    "items": [
+      "cap",
+      "beret",
+      "bucket-hat",
+      "beanie"
+    ],
+    "techniques": [
+      "accessory-genre-adjust",
+      "center-of-gravity"
+    ]
+  },
+  "sources": [
+    {
+      "title": "Hat（Wikipedia英語版）",
+      "url": "https://en.wikipedia.org/wiki/Hat",
+      "publisher": "Wikipedia",
+      "accessedAt": "2026-12-06"
+    }
+  ],
+  "createdAt": "2026-12-06",
+  "updatedAt": "2026-12-06",
+  "verification": "source-linked",
+  "kind": "technique",
+  "group": "accessory",
+  "whatIs": "帽子のテイスト・形・大きさをコーデと顔まわりに合わせて選ぶ技法です。",
+  "howTo": [
+    "コーデのテイストに合う帽子の種類を選ぶ",
+    "顔の形とのバランスを見る（つばの広さ・高さ）",
+    "髪型（前髪の有無、まとめ髪）との相性を確認する",
+    "帽子の色を靴やバッグと合わせると統一感が出る"
+  ],
+  "why": "帽子は重心を上げ、全身のバランスを変えます。顔の近くの小物は視線を集めやすいため、テイストを決める力が強いのです。",
+  "goodExamples": [
+    "フレンチカジュアルにベレー帽",
+    "ストリートにキャップ",
+    "トラッドにハンチング"
+  ],
+  "badExamples": [
+    "テイストの合わない帽子を無理に合わせる（外しとして意図していない場合）"
+  ],
+  "combinations": [
+    "キャップ＋ワンピース（外し）",
+    "ニット帽＋ダッフルコート"
+  ],
+  "vrchat": "帽子は髪型との干渉が起きやすいので、髪のシェイプキーで帽子の下の髪を押さえる調整をすると自然に見えます。",
+  "palettes": []
+}

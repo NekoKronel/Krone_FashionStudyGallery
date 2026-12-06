@@ -1,0 +1,63 @@
+{
+  "id": "velvet",
+  "name": "ベルベット",
+  "reading": "べるべっと",
+  "aliases": [
+    "ビロード",
+    "ベロア"
+  ],
+  "summary": "表面に短い毛が密集した、しっとりとした光沢のある高級感のある生地です。",
+  "description": "パイル（毛羽）が表面に密に立つように織られた生地で、なめらかな手触りと、見る角度によって変わる深い光沢が特徴です。秋冬のドレスやジャケット、リボンなどに使われ、クラシックで高級な印象を作ります。ベロアは似た風合いのニット生地を指すことが多いです。",
+  "tags": [
+    "素材",
+    "高級感",
+    "秋冬"
+  ],
+  "attributes": {
+    "gender": [
+      "unisex"
+    ],
+    "formality": "formal",
+    "era": "classic",
+    "level": "intermediate",
+    "vrchat": true
+  },
+  "related": {
+    "styles": [
+      "gothic",
+      "classical",
+      "lolita"
+    ],
+    "terms": [],
+    "items": [],
+    "techniques": [
+      "material-mixing",
+      "seasonality"
+    ]
+  },
+  "sources": [
+    {
+      "title": "Velvet（Wikipedia英語版）",
+      "url": "https://en.wikipedia.org/wiki/Velvet",
+      "publisher": "Wikipedia",
+      "accessedAt": "2026-12-06"
+    }
+  ],
+  "createdAt": "2026-12-06",
+  "updatedAt": "2026-12-06",
+  "verification": "source-linked",
+  "kind": "term",
+  "group": "material",
+  "usage": [
+    "ベルベットのリボンでクラシックに",
+    "ベルベットのジャケットで華やかに"
+  ],
+  "similarTerms": [],
+  "confusingTerms": [
+    {
+      "id": "satin",
+      "difference": "サテンはつるつるした光沢、ベルベットは毛足による柔らかい光沢です。"
+    }
+  ],
+  "vrchatUsage": "ベルベットは縁が明るく見える「フレネル」効果やリムライトで質感を出します。"
+}

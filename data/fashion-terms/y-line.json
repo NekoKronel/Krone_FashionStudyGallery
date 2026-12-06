@@ -1,0 +1,67 @@
+{
+  "id": "y-line",
+  "name": "Yライン",
+  "reading": "わいらいん",
+  "aliases": [
+    "ワイライン",
+    "逆三角形シルエット"
+  ],
+  "summary": "上半身にボリュームがあり、下半身が細い、アルファベットの「Y」のようなシルエットです。",
+  "description": "ビッグシルエットのトップスや肩の張ったジャケットなど上半身に量感を持たせ、ボトムスを細くまとめたシルエットです。ストリートやモードでよく使われ、脚を細く長く見せる効果があります。",
+  "tags": [
+    "シルエット",
+    "ストリート"
+  ],
+  "attributes": {
+    "gender": [
+      "unisex"
+    ],
+    "formality": "casual",
+    "era": "modern",
+    "level": "beginner",
+    "vrchat": true
+  },
+  "related": {
+    "styles": [
+      "street",
+      "mode-street",
+      "military"
+    ],
+    "terms": [],
+    "items": [
+      "hoodie"
+    ],
+    "techniques": [
+      "y-line-method",
+      "volume-balance"
+    ]
+  },
+  "sources": [
+    {
+      "title": "Silhouette (clothing)（Wikipedia英語版）",
+      "url": "https://en.wikipedia.org/wiki/Silhouette_(clothing)",
+      "publisher": "Wikipedia",
+      "accessedAt": "2026-12-06"
+    }
+  ],
+  "createdAt": "2026-12-06",
+  "updatedAt": "2026-12-06",
+  "verification": "source-linked",
+  "diagram": "y-line",
+  "kind": "term",
+  "group": "silhouette",
+  "usage": [
+    "ビッグパーカー＋スキニーパンツ",
+    "肩の張ったジャケット＋細身のスラックス"
+  ],
+  "similarTerms": [
+    "oversize"
+  ],
+  "confusingTerms": [
+    {
+      "id": "a-line",
+      "difference": "Aラインは下が広がる形で、Yラインとは逆の重心です。"
+    }
+  ],
+  "vrchatUsage": "上半身に布量のある衣装は腕の動きで破綻しやすいため、脇周りのウェイトを丁寧に調整します。"
+}

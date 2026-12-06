@@ -1,0 +1,66 @@
+{
+  "id": "satin",
+  "name": "サテン",
+  "reading": "さてん",
+  "aliases": [
+    "朱子織"
+  ],
+  "summary": "表面がなめらかで強い光沢がある、上品な印象の生地です。",
+  "description": "朱子織という織り方で作られ、糸が表面に長く浮くことでなめらかな光沢が生まれます。ドレス、ブラウス、スカート、リボンなどに使われ、華やかで上品な印象になります。シルクのほか、ポリエステルなどでも作られます。",
+  "tags": [
+    "素材",
+    "光沢",
+    "ドレス"
+  ],
+  "attributes": {
+    "gender": [
+      "unisex",
+      "ladies"
+    ],
+    "formality": "formal",
+    "era": "modern",
+    "level": "intermediate",
+    "vrchat": true
+  },
+  "related": {
+    "styles": [
+      "feminine",
+      "high-fashion"
+    ],
+    "terms": [],
+    "items": [
+      "blouse"
+    ],
+    "techniques": [
+      "material-mixing",
+      "material-unity"
+    ]
+  },
+  "sources": [
+    {
+      "title": "Satin（Wikipedia英語版）",
+      "url": "https://en.wikipedia.org/wiki/Satin",
+      "publisher": "Wikipedia",
+      "accessedAt": "2026-12-06"
+    }
+  ],
+  "createdAt": "2026-12-06",
+  "updatedAt": "2026-12-06",
+  "verification": "source-linked",
+  "kind": "term",
+  "group": "material",
+  "usage": [
+    "サテンのスカートでドレッシーに",
+    "サテンのシャツをカジュアルに着崩す"
+  ],
+  "similarTerms": [
+    "chiffon"
+  ],
+  "confusingTerms": [
+    {
+      "id": "velvet",
+      "difference": "ベルベットは毛足があり光を吸い込むような光沢、サテンはつるつるした表面の鏡のような光沢です。"
+    }
+  ],
+  "vrchatUsage": "サテンは異方性のある強い光沢が特徴で、スペキュラを強めにしたマテリアルで表現します。"
+}

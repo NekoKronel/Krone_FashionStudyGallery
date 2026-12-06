@@ -1,0 +1,65 @@
+{
+  "id": "beret",
+  "name": "ベレー帽",
+  "reading": "べれーぼう",
+  "aliases": [
+    "ベレー"
+  ],
+  "summary": "つばのない、丸く平らな柔らかい帽子です。",
+  "description": "フェルトやウールで作られる、つばのない丸い帽子です。フランスやスペインのバスク地方の伝統的な帽子に由来し、芸術家や学生のイメージもあります。被る角度で印象が変わります。",
+  "tags": [
+    "帽子",
+    "フランス",
+    "クラシック"
+  ],
+  "attributes": {
+    "gender": [
+      "unisex"
+    ],
+    "formality": "casual",
+    "era": "classic",
+    "level": "beginner",
+    "vrchat": true
+  },
+  "related": {
+    "styles": [
+      "french-casual",
+      "french-girly",
+      "classical"
+    ],
+    "terms": [
+      "wool"
+    ],
+    "items": [],
+    "techniques": [
+      "hat-selection"
+    ]
+  },
+  "sources": [
+    {
+      "title": "Beret（Wikipedia英語版）",
+      "url": "https://en.wikipedia.org/wiki/Beret",
+      "publisher": "Wikipedia",
+      "accessedAt": "2026-12-06"
+    }
+  ],
+  "createdAt": "2026-12-06",
+  "updatedAt": "2026-12-06",
+  "verification": "source-linked",
+  "kind": "item",
+  "group": "hat",
+  "usage": [
+    "ベレー帽でフレンチカジュアルに",
+    "斜めに被ってこなれ感を出す"
+  ],
+  "similarTerms": [
+    "beanie"
+  ],
+  "confusingTerms": [
+    {
+      "id": "beanie",
+      "difference": "ビーニーはニットの頭にフィットする帽子、ベレー帽は平らで丸いフェルトなどの帽子です。"
+    }
+  ],
+  "vrchatUsage": "頭の形に合わせて位置と角度を調整すると自然に見えます。"
+}

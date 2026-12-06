@@ -1,0 +1,63 @@
+{
+  "id": "tote-bag",
+  "name": "トートバッグ",
+  "reading": "とーとばっぐ",
+  "aliases": [
+    "トート"
+  ],
+  "summary": "持ち手が2本ある、口の開いた四角い手さげバッグです。",
+  "description": "「運ぶ」を意味する言葉に由来し、荷物を気軽に入れられる大きめの手さげバッグです。キャンバス地のカジュアルなものから、レザーのきれいめなものまであります。",
+  "tags": [
+    "バッグ",
+    "定番"
+  ],
+  "attributes": {
+    "gender": [
+      "unisex"
+    ],
+    "formality": "casual",
+    "era": "modern",
+    "level": "beginner",
+    "vrchat": false
+  },
+  "related": {
+    "styles": [
+      "simple-casual",
+      "subculture"
+    ],
+    "terms": [
+      "cotton"
+    ],
+    "items": [],
+    "techniques": [
+      "bag-balance"
+    ]
+  },
+  "sources": [
+    {
+      "title": "Tote bag（Wikipedia英語版）",
+      "url": "https://en.wikipedia.org/wiki/Tote_bag",
+      "publisher": "Wikipedia",
+      "accessedAt": "2026-12-06"
+    }
+  ],
+  "createdAt": "2026-12-06",
+  "updatedAt": "2026-12-06",
+  "verification": "source-linked",
+  "kind": "item",
+  "group": "bag",
+  "usage": [
+    "キャンバストートでカジュアルに",
+    "レザートートできれいめに"
+  ],
+  "similarTerms": [
+    "shoulder-bag"
+  ],
+  "confusingTerms": [
+    {
+      "id": "shoulder-bag",
+      "difference": "ショルダーバッグは長いストラップで肩から掛けるもの、トートは短い持ち手の手さげです。"
+    }
+  ],
+  "vrchatUsage": "手に持たせるか肩に掛けるかで、ポーズや印象が変わります。"
+}

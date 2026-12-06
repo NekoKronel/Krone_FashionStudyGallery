@@ -1,0 +1,75 @@
+{
+  "id": "a-line-method",
+  "name": "Aラインの作り方",
+  "reading": "えーらいんのつくりかた",
+  "aliases": [],
+  "summary": "上半身をコンパクトにまとめ、裾に向かって広がるボトムスを合わせて、Aラインのシルエットを作る方法です。",
+  "description": "トップスは体に沿うコンパクトなものや短い丈のものを選び、フレアスカートやワイドパンツなど裾が広がるボトムスを合わせます。可愛らしく軽やかな印象になり、下半身の体型をカバーしやすいのが特徴です。",
+  "tags": [
+    "シルエット",
+    "Aライン",
+    "可愛い"
+  ],
+  "attributes": {
+    "gender": [
+      "unisex"
+    ],
+    "formality": "casual",
+    "era": "modern",
+    "level": "beginner",
+    "vrchat": true
+  },
+  "related": {
+    "styles": [
+      "girly",
+      "lolita",
+      "feminine"
+    ],
+    "terms": [
+      "a-line",
+      "flare"
+    ],
+    "items": [
+      "flare-skirt",
+      "wide-pants"
+    ],
+    "techniques": [
+      "volume-balance",
+      "x-line-method"
+    ]
+  },
+  "sources": [
+    {
+      "title": "A-line (clothing)（Wikipedia英語版）",
+      "url": "https://en.wikipedia.org/wiki/A-line_(clothing)",
+      "publisher": "Wikipedia",
+      "accessedAt": "2026-12-06"
+    }
+  ],
+  "createdAt": "2026-12-06",
+  "updatedAt": "2026-12-06",
+  "verification": "source-linked",
+  "diagram": "a-line",
+  "kind": "technique",
+  "group": "silhouette",
+  "whatIs": "上を小さく、下を広げることで台形のシルエットを作る技法です。",
+  "howTo": [
+    "トップスをコンパクトにする（短い丈・細身・インする）",
+    "裾が広がるボトムスを選ぶ（フレアスカート、ワイドパンツ）",
+    "靴はボリュームを控えめにすると、裾の広がりが引き立つ"
+  ],
+  "why": "肩まわりが小さく見えることで、顔や上半身が華奢に見え、裾の広がりとの対比でシルエットが印象的になります。",
+  "goodExamples": [
+    "コンパクトなニット＋フレアスカート",
+    "短め丈のシャツ＋ワイドパンツ"
+  ],
+  "badExamples": [
+    "ボリュームのあるトップス＋フレアスカート（全身が大きく見える）"
+  ],
+  "combinations": [
+    "ブラウス＋プリーツスカート",
+    "クロップドTシャツ＋ワイドデニム"
+  ],
+  "vrchat": "Aラインのスカートは物理ボーンの設定がしやすく、アバターでも揺れの表現がきれいに出ます。",
+  "palettes": []
+}

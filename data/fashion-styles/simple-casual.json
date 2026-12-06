@@ -1,0 +1,137 @@
+{
+  "id": "simple-casual",
+  "name": "シンプルカジュアル",
+  "reading": "しんぷるかじゅある",
+  "aliases": [
+    "シンプルコーデ",
+    "ベーシックカジュアル"
+  ],
+  "summary": "無地・ベーシックカラーの定番アイテムを組み合わせる、飾りすぎないカジュアルスタイルです。",
+  "description": "柄や装飾を控え、白・黒・ネイビー・ベージュなどの基本色と、Tシャツ・シャツ・デニム・チノパンなどの定番アイテムで構成します。流行に左右されにくく、着回しがしやすいのが特徴です。\nシンプルな分、サイズ感・素材の質・色の組み合わせがそのまま印象に出るため、「サイズを合わせる」「色数を絞る」という基本を学ぶのに最適なスタイルです。",
+  "tags": [
+    "初心者",
+    "基本",
+    "着回し",
+    "無地"
+  ],
+  "attributes": {
+    "gender": [
+      "unisex"
+    ],
+    "formality": "casual",
+    "era": "modern",
+    "level": "beginner",
+    "vrchat": false
+  },
+  "related": {
+    "styles": [],
+    "terms": [
+      "sashiiro",
+      "silhouette-balance"
+    ],
+    "items": [
+      "t-shirt",
+      "shirt",
+      "denim-pants",
+      "sneakers"
+    ],
+    "techniques": [
+      "color-count-balance",
+      "accent-color-usage",
+      "base-assort-accent"
+    ]
+  },
+  "sources": [
+    {
+      "title": "Casual wear（Wikipedia英語版）",
+      "url": "https://en.wikipedia.org/wiki/Casual_wear",
+      "publisher": "Wikipedia",
+      "accessedAt": "2026-12-06"
+    }
+  ],
+  "createdAt": "2026-12-06",
+  "updatedAt": "2026-12-06",
+  "verification": "source-linked",
+  "kind": "style",
+  "group": "casual",
+  "history": "1990年代以降のミニマルな美意識の広がりや、ベーシックな服を手頃な価格で提供する衣料品チェーンの普及により、日常着の定番として定着しました。",
+  "features": [
+    "無地中心で柄や装飾が少ない",
+    "ベーシックカラー中心の配色",
+    "定番アイテムの組み合わせで構成"
+  ],
+  "silhouettes": [
+    "Iライン",
+    "ほどよいゆとりのある標準的なシルエット"
+  ],
+  "colors": [
+    {
+      "name": "ホワイト",
+      "hex": "#f7f7f5"
+    },
+    {
+      "name": "ブラック",
+      "hex": "#1b1b1b"
+    },
+    {
+      "name": "ネイビー",
+      "hex": "#1f2a44"
+    },
+    {
+      "name": "ベージュ",
+      "hex": "#d8c3a5"
+    },
+    {
+      "name": "グレー",
+      "hex": "#9a9a9a"
+    }
+  ],
+  "tops": [
+    "無地Tシャツ",
+    "オックスフォードシャツ",
+    "クルーネックニット"
+  ],
+  "bottoms": [
+    "デニムパンツ",
+    "チノパン",
+    "スラックス"
+  ],
+  "shoes": [
+    "白スニーカー",
+    "ローファー"
+  ],
+  "accessories": [
+    "シンプルな腕時計",
+    "レザーベルト",
+    "キャンバストート"
+  ],
+  "points": [
+    "サイズ感を最優先する（肩幅・着丈・裾の長さ）",
+    "差し色を1点だけ入れると単調さを防げる",
+    "素材感（ニットの凹凸、リネンの風合い）で変化をつける"
+  ],
+  "compatible": [
+    "kireime-casual",
+    "minimal",
+    "normcore"
+  ],
+  "similar": [
+    "casual",
+    "normcore",
+    "minimal"
+  ],
+  "confusing": [
+    {
+      "id": "normcore",
+      "difference": "ノームコアは「あえて普通」を意図的に選ぶ思想的なスタイルで、平凡さそのものを表現します。シンプルカジュアルは単に飾りすぎない着こなしを指します。"
+    },
+    {
+      "id": "minimal",
+      "difference": "ミニマルはデザインや構造まで削ぎ落としたモード寄りのスタイルで、シンプルカジュアルより洗練・緊張感を重視します。"
+    }
+  ],
+  "vrchatTips": [
+    "単色のテクスチャでも、陰影（ノーマルマップ・AO）を加えると安っぽく見えにくくなります",
+    "どのアバターにも合わせやすく、髪色やアクセサリーで個性を出す土台になります"
+  ]
+}

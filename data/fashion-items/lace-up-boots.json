@@ -1,0 +1,73 @@
+{
+  "id": "lace-up-boots",
+  "name": "レースアップブーツ",
+  "reading": "れーすあっぷぶーつ",
+  "aliases": [
+    "編み上げブーツ",
+    "ワークブーツ"
+  ],
+  "summary": "靴紐で編み上げて履く、くるぶしより上まであるブーツです。",
+  "description": "靴紐で足首まわりを締めるブーツで、ワークブーツ、ミリタリーブーツ、ヴィクトリア朝風の細身のブーツなど多様です。足元に重さと存在感が出て、コーディネートを引き締めます。",
+  "tags": [
+    "靴",
+    "ブーツ",
+    "ファンタジー"
+  ],
+  "attributes": {
+    "gender": [
+      "unisex"
+    ],
+    "formality": "casual",
+    "era": "classic",
+    "level": "beginner",
+    "vrchat": true
+  },
+  "related": {
+    "styles": [
+      "amekaji",
+      "gothic",
+      "steampunk",
+      "adventurer",
+      "punk"
+    ],
+    "terms": [
+      "leather"
+    ],
+    "items": [],
+    "techniques": [
+      "shoes-matching",
+      "center-of-gravity"
+    ]
+  },
+  "sources": [
+    {
+      "title": "Boot（Wikipedia英語版）",
+      "url": "https://en.wikipedia.org/wiki/Boot",
+      "publisher": "Wikipedia",
+      "accessedAt": "2026-12-06"
+    },
+    {
+      "title": "Work boot（Wikipedia英語版）",
+      "url": "https://en.wikipedia.org/wiki/Work_boot",
+      "publisher": "Wikipedia",
+      "accessedAt": "2026-12-06"
+    }
+  ],
+  "createdAt": "2026-12-06",
+  "updatedAt": "2026-12-06",
+  "verification": "source-linked",
+  "kind": "item",
+  "group": "shoes",
+  "usage": [
+    "ワークブーツでアメカジに",
+    "厚底の編み上げブーツでゴシックに"
+  ],
+  "similarTerms": [],
+  "confusingTerms": [
+    {
+      "id": "platform-shoes",
+      "difference": "厚底シューズは底の厚さが特徴、レースアップブーツは紐で編み上げる形が特徴です。両方を兼ねたものもあります。"
+    }
+  ],
+  "vrchatUsage": "足元に重さのある靴は、アバターの立ち姿を安定して見せます。"
+}

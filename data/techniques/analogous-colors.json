@@ -1,0 +1,119 @@
+{
+  "id": "analogous-colors",
+  "name": "類似色の組み合わせ",
+  "reading": "るいじしょくのくみあわせ",
+  "aliases": [
+    "類似色相配色",
+    "アナロガス"
+  ],
+  "summary": "色相環で隣り合う、似た色同士を組み合わせることで、自然でまとまりのある配色にする方法です。",
+  "description": "色相環上で近い位置にある色（例：黄・黄緑・緑）を組み合わせる配色です。色みが近いため調和しやすく、穏やかで落ち着いた印象になります。単調になる場合は、明度の差をつけるとメリハリが生まれます。",
+  "tags": [
+    "配色",
+    "初心者",
+    "まとまり"
+  ],
+  "attributes": {
+    "gender": [
+      "unisex"
+    ],
+    "formality": "casual",
+    "era": "modern",
+    "level": "beginner",
+    "vrchat": true
+  },
+  "related": {
+    "styles": [
+      "mori-girl",
+      "minimal"
+    ],
+    "terms": [
+      "one-tone"
+    ],
+    "items": [],
+    "techniques": [
+      "hue-basics",
+      "value-saturation",
+      "one-tone-coordinate"
+    ]
+  },
+  "sources": [
+    {
+      "title": "Color scheme（Wikipedia英語版）",
+      "url": "https://en.wikipedia.org/wiki/Color_scheme",
+      "publisher": "Wikipedia",
+      "accessedAt": "2026-12-06"
+    },
+    {
+      "title": "Analogous colors（Wikipedia英語版）",
+      "url": "https://en.wikipedia.org/wiki/Analogous_colors",
+      "publisher": "Wikipedia",
+      "accessedAt": "2026-12-06"
+    }
+  ],
+  "createdAt": "2026-12-06",
+  "updatedAt": "2026-12-06",
+  "verification": "source-linked",
+  "diagram": "color-wheel",
+  "kind": "technique",
+  "group": "color",
+  "whatIs": "色相環で隣り合う2〜3色を選んで組み合わせる配色技法です。",
+  "howTo": [
+    "主役の色を決める",
+    "色相環でその色の両隣の色を選ぶ",
+    "明るい色と暗い色を混ぜて明暗の差をつける",
+    "小物で白や黒などの無彩色を足して引き締める"
+  ],
+  "why": "色みの共通点が多いため、目が自然に「まとまっている」と感じます。自然界の紅葉や夕焼けにも多い組み合わせで、違和感が出にくいのです。",
+  "goodExamples": [
+    "ベージュのニット＋キャメルのコート＋ブラウンの靴",
+    "水色のシャツ＋ネイビーのパンツ"
+  ],
+  "badExamples": [
+    "類似色だけで明るさまで同じにする（ぼやけて見える）"
+  ],
+  "combinations": [
+    "秋の暖色コーデ：マスタード＋オレンジ＋ブラウン",
+    "寒色コーデ：ライトブルー＋ブルー＋ネイビー"
+  ],
+  "vrchat": "髪色と衣装を類似色にするとキャラクターの統一感が増します。例えば、金髪に黄〜オレンジ系の衣装など。",
+  "palettes": [
+    {
+      "label": "暖色の類似色",
+      "good": true,
+      "colors": [
+        {
+          "name": "マスタード",
+          "hex": "#c9a14a"
+        },
+        {
+          "name": "キャメル",
+          "hex": "#b58a5a"
+        },
+        {
+          "name": "ブラウン",
+          "hex": "#6b4a32"
+        }
+      ]
+    },
+    {
+      "label": "明度差のない類似色",
+      "good": false,
+      "colors": [
+        {
+          "name": "ライトブルー",
+          "hex": "#a9c6e8"
+        },
+        {
+          "name": "ライトシアン",
+          "hex": "#a6d8e6"
+        },
+        {
+          "name": "ライトラベンダー",
+          "hex": "#b9b6e8"
+        }
+      ],
+      "note": "ぼやけた印象に"
+    }
+  ]
+}

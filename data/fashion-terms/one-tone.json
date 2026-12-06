@@ -1,0 +1,69 @@
+{
+  "id": "one-tone",
+  "name": "ワントーン",
+  "reading": "わんとーん",
+  "aliases": [
+    "ワントーンコーデ"
+  ],
+  "summary": "同じ色、または近い色の濃淡だけで全身をまとめる配色のことです。",
+  "description": "ベージュ・ブラウン系、グレー系など、一つの色相の濃淡で上から下までまとめる配色です。統一感と洗練された印象が出せる一方、単調になりやすいので、明るさの差や素材感の違いでメリハリを付けます。",
+  "tags": [
+    "配色",
+    "初心者",
+    "統一感"
+  ],
+  "attributes": {
+    "gender": [
+      "unisex"
+    ],
+    "formality": "casual",
+    "era": "modern",
+    "level": "beginner",
+    "vrchat": true
+  },
+  "related": {
+    "styles": [
+      "minimal",
+      "monotone"
+    ],
+    "terms": [],
+    "items": [],
+    "techniques": [
+      "one-tone-coordinate",
+      "value-saturation"
+    ]
+  },
+  "sources": [
+    {
+      "title": "Monochromatic color（Wikipedia英語版）",
+      "url": "https://en.wikipedia.org/wiki/Monochromatic_color",
+      "publisher": "Wikipedia",
+      "accessedAt": "2026-12-06"
+    },
+    {
+      "title": "Color scheme（Wikipedia英語版）",
+      "url": "https://en.wikipedia.org/wiki/Color_scheme",
+      "publisher": "Wikipedia",
+      "accessedAt": "2026-12-06"
+    }
+  ],
+  "createdAt": "2026-12-06",
+  "updatedAt": "2026-12-06",
+  "verification": "source-linked",
+  "kind": "term",
+  "group": "jargon",
+  "usage": [
+    "ベージュのワントーンコーデ",
+    "グレーの濃淡で全身をまとめる"
+  ],
+  "similarTerms": [
+    "sashiiro"
+  ],
+  "confusingTerms": [
+    {
+      "id": "sashiiro",
+      "difference": "差し色は違う色を少量入れる手法、ワントーンは同じ系統の色でまとめる手法です。"
+    }
+  ],
+  "vrchatUsage": "ワントーンの衣装は髪色や肌の色との対比がはっきりし、キャラクターが引き立ちます。"
+}

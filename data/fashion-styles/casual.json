@@ -1,0 +1,129 @@
+{
+  "id": "casual",
+  "name": "カジュアル",
+  "reading": "かじゅある",
+  "aliases": [
+    "カジュアルスタイル"
+  ],
+  "summary": "Tシャツやデニムなど、日常で気軽に着られる服を中心にした、もっとも基本的なファッションのスタイルです。",
+  "description": "カジュアルは「格式ばらない」「くだけた」という意味で、仕事着や礼服などのフォーマルな服装と対になる考え方です。特定のアイテムに縛られず、動きやすさ・手入れのしやすさ・リラックス感を重視します。\n多くのジャンル（アメカジ、フレンチカジュアル、ストリートなど）はカジュアルを土台に派生しており、まず基本となる「型」として理解すると他のジャンルの違いが分かりやすくなります。",
+  "tags": [
+    "初心者",
+    "基本",
+    "日常着"
+  ],
+  "attributes": {
+    "gender": [
+      "unisex"
+    ],
+    "formality": "casual",
+    "era": "modern",
+    "level": "beginner",
+    "vrchat": false
+  },
+  "related": {
+    "styles": [],
+    "terms": [
+      "silhouette-balance"
+    ],
+    "items": [
+      "t-shirt",
+      "denim-pants",
+      "sneakers",
+      "hoodie"
+    ],
+    "techniques": [
+      "color-count-balance",
+      "volume-balance"
+    ]
+  },
+  "sources": [
+    {
+      "title": "Casual wear（Wikipedia英語版）",
+      "url": "https://en.wikipedia.org/wiki/Casual_wear",
+      "publisher": "Wikipedia",
+      "accessedAt": "2026-12-06"
+    }
+  ],
+  "createdAt": "2026-12-06",
+  "updatedAt": "2026-12-06",
+  "verification": "source-linked",
+  "kind": "style",
+  "group": "casual",
+  "history": "20世紀半ば以降、余暇の拡大やスポーツウェア・ワークウェアの日常着化によって広がりました。1990年代には企業でも「ビジネスカジュアル」が導入され、カジュアルな服装は社会全体に浸透しました。",
+  "features": [
+    "動きやすく、締めつけの少ない服が中心",
+    "コットンやデニムなど丈夫で洗いやすい素材が多い",
+    "ルールが少なく、個人の好みを反映しやすい"
+  ],
+  "silhouettes": [
+    "ストレート〜ややゆったりしたIライン",
+    "トップスに少しゆとりを持たせたリラックスシルエット"
+  ],
+  "colors": [
+    {
+      "name": "ネイビー",
+      "hex": "#1f2a44"
+    },
+    {
+      "name": "ホワイト",
+      "hex": "#f7f7f5"
+    },
+    {
+      "name": "グレー",
+      "hex": "#9a9a9a"
+    },
+    {
+      "name": "ベージュ",
+      "hex": "#d8c3a5"
+    },
+    {
+      "name": "インディゴ",
+      "hex": "#3b4d7a"
+    }
+  ],
+  "tops": [
+    "Tシャツ",
+    "スウェット",
+    "シャツ",
+    "パーカー"
+  ],
+  "bottoms": [
+    "デニムパンツ",
+    "チノパン",
+    "ワイドパンツ"
+  ],
+  "shoes": [
+    "スニーカー",
+    "サンダル"
+  ],
+  "accessories": [
+    "キャップ",
+    "トートバッグ",
+    "リュック"
+  ],
+  "points": [
+    "色数を3色以内に抑えるとまとまりやすい",
+    "サイズ感を合わせるだけで清潔感が大きく変わる",
+    "シャツやローファーなどきれいめアイテムを1点入れると大人っぽくなる"
+  ],
+  "compatible": [
+    "street",
+    "sports-mix",
+    "french-casual"
+  ],
+  "similar": [
+    "simple-casual",
+    "amekaji"
+  ],
+  "confusing": [
+    {
+      "id": "simple-casual",
+      "difference": "シンプルカジュアルはカジュアルのうち、装飾や柄を抑えて無地・ベーシックカラーで構成するものを指します。カジュアルはより広い総称です。"
+    }
+  ],
+  "vrchatTips": [
+    "Tシャツ＋デニムなどの定番は多くのアバター用衣装として配布・販売されており、改変の入門に向いています",
+    "シワや生地感をテクスチャで表現すると、単純な形でも現実感が出ます"
+  ]
+}

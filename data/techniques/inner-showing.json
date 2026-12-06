@@ -1,0 +1,79 @@
+{
+  "id": "inner-showing",
+  "name": "インナーの見せ方",
+  "reading": "いんなーのみせかた",
+  "aliases": [
+    "インナー使い"
+  ],
+  "summary": "アウターやトップスの下に着たインナーを、襟元・裾・袖からのぞかせて、コーデに奥行きを出す方法です。",
+  "description": "重ね着の中で、内側の服を少しだけ見せることで、色や素材の変化を加えるテクニックです。白Tシャツの裾をニットから出す、シャツの襟をニットの上に出す、タートルネックをジャケットの下に合わせる、などが代表例です。見せる量は「少し」が基本です。",
+  "tags": [
+    "レイヤード",
+    "インナー",
+    "初心者"
+  ],
+  "attributes": {
+    "gender": [
+      "unisex"
+    ],
+    "formality": "casual",
+    "era": "modern",
+    "level": "beginner",
+    "vrchat": true
+  },
+  "related": {
+    "styles": [
+      "preppy",
+      "street"
+    ],
+    "terms": [
+      "layered",
+      "layering"
+    ],
+    "items": [
+      "t-shirt",
+      "tank-top",
+      "mock-neck",
+      "shirt"
+    ],
+    "techniques": [
+      "collar-sleeve-hem",
+      "color-layering"
+    ]
+  },
+  "sources": [
+    {
+      "title": "Layered clothing（Wikipedia英語版）",
+      "url": "https://en.wikipedia.org/wiki/Layered_clothing",
+      "publisher": "Wikipedia",
+      "accessedAt": "2026-12-06"
+    }
+  ],
+  "createdAt": "2026-12-06",
+  "updatedAt": "2026-12-06",
+  "verification": "source-linked",
+  "diagram": "layer",
+  "kind": "technique",
+  "group": "layered",
+  "whatIs": "内側の服の一部を外に見せて、重ね着のアクセントにする技法です。",
+  "howTo": [
+    "インナーとして見せる場所（襟元・裾・袖口）を決める",
+    "見せる幅は1〜5cm程度を目安にする",
+    "インナーの色はアウターと対比させるか、同系色にするかを決める",
+    "インナーは薄手のものを選び、もたつかないようにする"
+  ],
+  "why": "服の境目に違う色や素材がのぞくと、そこに「重ね」の情報が生まれ、単調さがなくなります。見える面積が小さいため、強い色でも取り入れやすくなります。",
+  "goodExamples": [
+    "ネイビーのニットの裾から白Tシャツを少しのぞかせる",
+    "ジャケットの下に黒のタートルネック"
+  ],
+  "badExamples": [
+    "インナーが大きくはみ出して、どちらが主役か分からない"
+  ],
+  "combinations": [
+    "シャツ＋ニットベスト（襟と袖を見せる）",
+    "ワンピース＋Tシャツ（袖を見せる）"
+  ],
+  "vrchat": "見せたいインナーの部分だけをメッシュとして残し、隠れる部分を削除すると、軽量で貫通しにくい衣装になります。",
+  "palettes": []
+}

@@ -1,0 +1,65 @@
+{
+  "id": "belt",
+  "name": "ベルト",
+  "reading": "べると",
+  "aliases": [],
+  "summary": "腰に巻いてボトムスを固定したり、ウエストを強調したりする帯状の小物です。",
+  "description": "ボトムスを固定する実用品であると同時に、ウエストマークでシルエットを変えるアクセサリーでもあります。革靴とベルトの色をそろえるのが基本ルールで、太さやバックルの形で印象が変わります。",
+  "tags": [
+    "アクセサリー",
+    "ウエスト",
+    "小物"
+  ],
+  "attributes": {
+    "gender": [
+      "unisex"
+    ],
+    "formality": "both",
+    "era": "modern",
+    "level": "beginner",
+    "vrchat": true
+  },
+  "related": {
+    "styles": [
+      "adventurer",
+      "military",
+      "punk",
+      "steampunk"
+    ],
+    "terms": [
+      "belt-loop",
+      "leather",
+      "x-line"
+    ],
+    "items": [],
+    "techniques": [
+      "belt-usage",
+      "x-line-method"
+    ]
+  },
+  "sources": [
+    {
+      "title": "Belt (clothing)（Wikipedia英語版）",
+      "url": "https://en.wikipedia.org/wiki/Belt_(clothing)",
+      "publisher": "Wikipedia",
+      "accessedAt": "2026-12-06"
+    }
+  ],
+  "createdAt": "2026-12-06",
+  "updatedAt": "2026-12-06",
+  "verification": "source-linked",
+  "kind": "item",
+  "group": "accessory",
+  "usage": [
+    "ワンピースの上からベルトでウエストマーク",
+    "靴とベルトの色をそろえる"
+  ],
+  "similarTerms": [],
+  "confusingTerms": [
+    {
+      "id": "belt-loop",
+      "difference": "ベルトループはベルトを通す輪、ベルトはそこに通す小物です。"
+    }
+  ],
+  "vrchatUsage": "ファンタジー衣装ではベルトを重ねたりポーチを付けたりして、役割を表現できます。"
+}

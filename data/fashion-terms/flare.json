@@ -1,0 +1,69 @@
+{
+  "id": "flare",
+  "name": "フレア",
+  "reading": "ふれあ",
+  "aliases": [
+    "フレアー"
+  ],
+  "summary": "裾に向かってゆるやかに広がり、揺れるような形のことです。",
+  "description": "英語で「広がる」という意味で、スカートやパンツの裾が朝顔のように広がる形を指します。フレアスカート、フレアパンツ（ベルボトム）などがあり、動くたびに揺れる軽やかさが特徴です。",
+  "tags": [
+    "シルエット",
+    "揺れ感"
+  ],
+  "attributes": {
+    "gender": [
+      "unisex"
+    ],
+    "formality": "both",
+    "era": "modern",
+    "level": "beginner",
+    "vrchat": true
+  },
+  "related": {
+    "styles": [
+      "feminine",
+      "retro"
+    ],
+    "terms": [],
+    "items": [
+      "flare-skirt"
+    ],
+    "techniques": [
+      "a-line-method"
+    ]
+  },
+  "sources": [
+    {
+      "title": "Bell-bottoms（Wikipedia英語版）",
+      "url": "https://en.wikipedia.org/wiki/Bell-bottoms",
+      "publisher": "Wikipedia",
+      "accessedAt": "2026-12-06"
+    },
+    {
+      "title": "Circle skirt（Wikipedia英語版）",
+      "url": "https://en.wikipedia.org/wiki/Circle_skirt",
+      "publisher": "Wikipedia",
+      "accessedAt": "2026-12-06"
+    }
+  ],
+  "createdAt": "2026-12-06",
+  "updatedAt": "2026-12-06",
+  "verification": "source-linked",
+  "kind": "term",
+  "group": "silhouette",
+  "usage": [
+    "フレアスカートで柔らかい印象に",
+    "フレアパンツでレトロな雰囲気に"
+  ],
+  "similarTerms": [
+    "a-line"
+  ],
+  "confusingTerms": [
+    {
+      "id": "gather",
+      "difference": "ギャザーは布を縫い縮めて作るふくらみ、フレアは布の裁断（円形など）で作る広がりです。"
+    }
+  ],
+  "vrchatUsage": "フレアの広がりは物理ボーンで揺らすと動きが出ます。"
+}

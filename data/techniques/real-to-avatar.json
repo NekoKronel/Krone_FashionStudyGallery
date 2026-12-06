@@ -1,0 +1,83 @@
+{
+  "id": "real-to-avatar",
+  "name": "現実のファッションをアバターに落とし込む方法",
+  "reading": "げんじつのふぁっしょんをあばたーにおとしこむほうほう",
+  "aliases": [
+    "リアルクローズのアバター化"
+  ],
+  "summary": "現実のファッションのジャンル・着こなしの知識を、アバター衣装の選び方や改変に応用する方法です。",
+  "description": "現実のファッションで培われた配色・シルエット・レイヤード・小物使いの知識は、アバター衣装にもそのまま応用できます。一方で、アバターではプロポーションや素材の表現（テクスチャ・マテリアル）、動き（揺れもの）、負荷などの制約があるため、現実の服を「そのまま」再現するのではなく、特徴を抽出して落とし込むことが大切です。",
+  "tags": [
+    "VRChat",
+    "アバター改変",
+    "リアルクローズ",
+    "上級者"
+  ],
+  "attributes": {
+    "gender": [
+      "unisex"
+    ],
+    "formality": "casual",
+    "era": "fantasy",
+    "level": "advanced",
+    "vrchat": true
+  },
+  "related": {
+    "styles": [
+      "street",
+      "french-casual",
+      "techwear"
+    ],
+    "terms": [
+      "brand-designer-basics"
+    ],
+    "items": [],
+    "techniques": [
+      "avatar-body-type",
+      "texture-color-matching",
+      "material-unity",
+      "main-item"
+    ]
+  },
+  "sources": [
+    {
+      "title": "Avatars（VRChat Creator Documentation）",
+      "url": "https://creators.vrchat.com/avatars/",
+      "publisher": "VRChat",
+      "accessedAt": "2026-12-06"
+    },
+    {
+      "title": "Avatar Performance Ranking System（VRChat Creator Documentation）",
+      "url": "https://creators.vrchat.com/avatars/avatar-performance-ranking-system/",
+      "publisher": "VRChat",
+      "accessedAt": "2026-12-06"
+    }
+  ],
+  "createdAt": "2026-12-06",
+  "updatedAt": "2026-12-06",
+  "verification": "source-linked",
+  "kind": "technique",
+  "group": "vrchat",
+  "whatIs": "現実の着こなしの「なぜ」を理解し、アバターの制約に合わせて翻訳する考え方です。",
+  "howTo": [
+    "再現したいジャンル・着こなしの特徴を図鑑で調べる（色・シルエット・代表アイテム）",
+    "特徴の中で、最も印象を決める要素（例：ストリートならオーバーサイズとスニーカー）を抽出する",
+    "アバターのプロポーションに合わせてシルエットを調整する",
+    "素材感はテクスチャとマテリアルで表現し、負荷とのバランスを取る"
+  ],
+  "why": "ファッションの印象は、少数の特徴的な要素で決まります。その要素を正しく抽出できれば、細部をすべて再現しなくても、ジャンルの雰囲気を伝えられます。",
+  "goodExamples": [
+    "フレンチカジュアル：ボーダー・ベレー帽・赤の差し色を押さえる",
+    "テックウェア：黒・ストラップ・テーパードパンツを押さえる"
+  ],
+  "badExamples": [
+    "細部をすべて再現しようとしてポリゴンとマテリアルが増えすぎる",
+    "実在ブランドのロゴやデザインをそのまま複製する"
+  ],
+  "combinations": [
+    "現実のコーデ写真の配色比率をテクスチャに反映",
+    "ジャンル図鑑の小物欄を参考にアクセサリーを追加"
+  ],
+  "vrchat": "実在ブランドのデザインの無断複製は権利侵害になるおそれがあるため、ジャンルの特徴を参考にしたオリジナルのデザインにします。",
+  "palettes": []
+}

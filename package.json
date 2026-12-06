@@ -1,0 +1,54 @@
+{
+  "name": "krone-fashion-study-gallery",
+  "version": "1.0.0",
+  "description": "ファッション総合図鑑・コーディネート学習サイト",
+  "scripts": {
+    "dev": "vite",
+    "build": "npm run validate && npm run build:site",
+    "build:site": "vite build && vite build --ssr src/entry-server.tsx --outDir dist-ssr && node scripts/build/prerender.mjs",
+    "preview": "vite preview",
+    "typecheck": "tsc -p tsconfig.json",
+    "validate": "tsx scripts/validate/validate-data.ts",
+    "duplicate-check": "tsx scripts/duplicate-check/check-duplicates.ts",
+    "check:links": "tsx scripts/validate/check-links.ts",
+    "test": "vitest run",
+    "test:site": "node tests/site-smoke.mjs",
+    "collect": "tsx scripts/collect/collect.ts",
+    "generate": "tsx scripts/generate/generate-trends.ts",
+    "archive-trends": "tsx scripts/generate/archive-trends.ts",
+    "automerge-check": "tsx scripts/validate/automerge-check.ts"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/NekoKronel/Krone_FashionStudyGallery.git"
+  },
+  "license": "UNLICENSED",
+  "bugs": {
+    "url": "https://github.com/NekoKronel/Krone_FashionStudyGallery/issues"
+  },
+  "homepage": "https://github.com/NekoKronel/Krone_FashionStudyGallery#readme",
+  "dependencies": {
+    "react": "^19.3.1",
+    "react-dom": "^19.3.1",
+    "react-router-dom": "^7.18.7"
+  },
+  "devDependencies": {
+    "@anthropic-ai/sdk": "^1.17.0",
+    "@types/node": "^26.6.11",
+    "@types/react": "^19.3.3",
+    "@types/react-dom": "^19.3.0",
+    "@vitejs/plugin-react": "^6.3.1",
+    "fast-xml-parser": "^5.12.1",
+    "tsx": "^4.23.15",
+    "typescript": "^7.0.2",
+    "undici": "^7.30.5",
+    "vite": "^8.4.1",
+    "vitest": "^5.1.2",
+    "zod": "^4.6.7"
+  },
+  "private": true,
+  "type": "module",
+  "engines": {
+    "node": ">=20"
+  }
+}

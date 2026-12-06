@@ -1,0 +1,64 @@
+{
+  "id": "setup",
+  "name": "セットアップ",
+  "reading": "せっとあっぷ",
+  "aliases": [
+    "上下セット"
+  ],
+  "summary": "同じ生地・色で作られた上下の服を組み合わせて着ることです。",
+  "description": "ジャケットとパンツ、トップスとスカートなど、共布（同じ生地）で作られた上下の組み合わせを指します。スーツに似ていますが、よりカジュアルな素材や形のものが多く、上下を別々に着回すこともできます。",
+  "tags": [
+    "上下",
+    "着回し",
+    "きれいめ"
+  ],
+  "attributes": {
+    "gender": [
+      "unisex"
+    ],
+    "formality": "both",
+    "era": "modern",
+    "level": "beginner",
+    "vrchat": false
+  },
+  "related": {
+    "styles": [
+      "kireime-casual",
+      "dress-casual",
+      "mannish"
+    ],
+    "terms": [],
+    "items": [
+      "tailored-jacket",
+      "slacks"
+    ],
+    "techniques": [
+      "casual-formal-balance"
+    ]
+  },
+  "sources": [
+    {
+      "title": "Suit（Wikipedia英語版）",
+      "url": "https://en.wikipedia.org/wiki/Suit",
+      "publisher": "Wikipedia",
+      "accessedAt": "2026-12-06"
+    }
+  ],
+  "createdAt": "2026-12-06",
+  "updatedAt": "2026-12-06",
+  "verification": "source-linked",
+  "kind": "term",
+  "group": "jargon",
+  "usage": [
+    "リネンのセットアップで夏らしく",
+    "セットアップのジャケットだけをデニムに合わせる"
+  ],
+  "similarTerms": [],
+  "confusingTerms": [
+    {
+      "id": "one-tone",
+      "difference": "ワントーンは近い色でまとめる配色、セットアップは同じ生地の上下の組み合わせです。"
+    }
+  ],
+  "vrchatUsage": "上下の生地をそろえることで、アバター衣装でもまとまりと完成度が出ます。"
+}

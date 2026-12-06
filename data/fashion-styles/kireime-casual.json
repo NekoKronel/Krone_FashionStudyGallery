@@ -1,0 +1,137 @@
+{
+  "id": "kireime-casual",
+  "name": "きれいめカジュアル",
+  "reading": "きれいめかじゅある",
+  "aliases": [
+    "キレイめカジュアル",
+    "スマートカジュアル"
+  ],
+  "summary": "カジュアルを基本に、シャツやジャケット・革靴などの上品なアイテムを取り入れた、清潔感のあるスタイルです。",
+  "description": "カジュアルの気楽さを残しながら、きちんと見えるアイテムを組み合わせるスタイルです。オフィスカジュアルや食事会など、ラフすぎる服装を避けたい場面で重宝します。\n英語圏の「スマートカジュアル」に近い考え方で、カジュアル要素とフォーマル要素の比率（例：7:3）を調整することで印象をコントロールします。",
+  "tags": [
+    "初心者",
+    "オフィス",
+    "清潔感"
+  ],
+  "attributes": {
+    "gender": [
+      "unisex"
+    ],
+    "formality": "both",
+    "era": "modern",
+    "level": "beginner",
+    "vrchat": false
+  },
+  "related": {
+    "styles": [],
+    "terms": [
+      "silhouette-balance",
+      "setup"
+    ],
+    "items": [
+      "shirt",
+      "tailored-jacket",
+      "slacks",
+      "loafers"
+    ],
+    "techniques": [
+      "casual-formal-balance",
+      "base-assort-accent"
+    ]
+  },
+  "sources": [
+    {
+      "title": "Smart casual（Wikipedia英語版）",
+      "url": "https://en.wikipedia.org/wiki/Smart_casual",
+      "publisher": "Wikipedia",
+      "accessedAt": "2026-12-06"
+    },
+    {
+      "title": "Business casual（Wikipedia英語版）",
+      "url": "https://en.wikipedia.org/wiki/Business_casual",
+      "publisher": "Wikipedia",
+      "accessedAt": "2026-12-06"
+    }
+  ],
+  "createdAt": "2026-12-06",
+  "updatedAt": "2026-12-06",
+  "verification": "source-linked",
+  "kind": "style",
+  "group": "casual",
+  "history": "1990年代以降、職場の服装規定が緩やかになる中で「カジュアルだがだらしなく見えない」装いとして広まりました。日本ではファッション誌を中心に「きれいめ」という表現が定着しています。",
+  "features": [
+    "シャツ・ジャケット・スラックスなどのきれいめアイテムを含む",
+    "落ち着いた色使い",
+    "清潔感・上品さを重視"
+  ],
+  "silhouettes": [
+    "Iライン",
+    "ジャストサイズ〜ややゆとりのあるシルエット"
+  ],
+  "colors": [
+    {
+      "name": "ネイビー",
+      "hex": "#1f2a44"
+    },
+    {
+      "name": "ホワイト",
+      "hex": "#f7f7f5"
+    },
+    {
+      "name": "グレージュ",
+      "hex": "#b8ab9c"
+    },
+    {
+      "name": "ブラウン",
+      "hex": "#6b4a32"
+    },
+    {
+      "name": "ライトブルー",
+      "hex": "#a9c6e8"
+    }
+  ],
+  "tops": [
+    "ブロードシャツ",
+    "ニット",
+    "テーラードジャケット"
+  ],
+  "bottoms": [
+    "スラックス",
+    "センタープレス入りワイドパンツ",
+    "きれいめデニム"
+  ],
+  "shoes": [
+    "ローファー",
+    "レザースニーカー",
+    "パンプス"
+  ],
+  "accessories": [
+    "レザーバッグ",
+    "腕時計",
+    "シンプルなネックレス"
+  ],
+  "points": [
+    "カジュアル7：きれいめ3程度を目安に配分する",
+    "靴とバッグをレザーにするだけで印象が上がる",
+    "シワの少ない素材を選ぶ"
+  ],
+  "compatible": [
+    "simple-casual",
+    "french-casual",
+    "dress-casual",
+    "trad"
+  ],
+  "similar": [
+    "dress-casual"
+  ],
+  "confusing": [
+    {
+      "id": "dress-casual",
+      "difference": "ドレスカジュアルはドレス（フォーマル）寄りの比率がより高く、ジャケットや革靴を軸に組みます。きれいめカジュアルはあくまでカジュアルが土台です。"
+    }
+  ],
+  "vrchatTips": [
+    "シャツの襟やジャケットのラペルなど「形の正確さ」が上品さを左右するため、ポリゴンの破綻に注意します",
+    "落ち着いた色でまとめ、アクセサリーは控えめにすると大人っぽいアバターに合います"
+  ]
+}

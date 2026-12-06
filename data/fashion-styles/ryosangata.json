@@ -1,0 +1,124 @@
+{
+  "id": "ryosangata",
+  "name": "量産型",
+  "reading": "りょうさんがた",
+  "aliases": [
+    "量産型ファッション",
+    "量産型女子"
+  ],
+  "summary": "ピンクや白、フリル、リボンを使った甘めの服で、アイドルを応援する文化とともに広がったスタイルです。",
+  "description": "淡いピンクや白、ラベンダーなどの甘い色、フリルやレースのブラウス、ミニスカート、厚底シューズ、ツインテールなどの髪型が特徴です。名前は「同じような服装の人が多い」ことに由来します。\nアイドルのライブやイベントへの参加文化と結びつき、推しのメンバーカラーを取り入れる着こなしも見られます。",
+  "tags": [
+    "アイドル",
+    "ピンク",
+    "SNS"
+  ],
+  "attributes": {
+    "gender": [
+      "ladies"
+    ],
+    "formality": "casual",
+    "era": "modern",
+    "level": "intermediate",
+    "vrchat": true
+  },
+  "related": {
+    "styles": [],
+    "terms": [
+      "frill",
+      "lace"
+    ],
+    "items": [
+      "blouse",
+      "platform-shoes"
+    ],
+    "techniques": [
+      "value-saturation"
+    ]
+  },
+  "sources": [
+    {
+      "title": "Japanese idol（Wikipedia英語版）",
+      "url": "https://en.wikipedia.org/wiki/Japanese_idol",
+      "publisher": "Wikipedia",
+      "accessedAt": "2026-12-06"
+    },
+    {
+      "title": "Kawaii（Wikipedia英語版）",
+      "url": "https://en.wikipedia.org/wiki/Kawaii",
+      "publisher": "Wikipedia",
+      "accessedAt": "2026-12-06"
+    }
+  ],
+  "createdAt": "2026-12-06",
+  "updatedAt": "2026-12-06",
+  "verification": "source-linked",
+  "kind": "style",
+  "group": "subculture",
+  "history": "2010年代後半、日本のアイドル文化やSNSを背景に広まり、地雷系と並んで語られるようになりました。",
+  "features": [
+    "淡い甘い色",
+    "フリル・レース・リボン",
+    "厚底シューズとツインテール"
+  ],
+  "silhouettes": [
+    "Aライン",
+    "ウエストを絞ったXライン"
+  ],
+  "colors": [
+    {
+      "name": "ピンク",
+      "hex": "#f6b8cc"
+    },
+    {
+      "name": "ホワイト",
+      "hex": "#fbf7f4"
+    },
+    {
+      "name": "ラベンダー",
+      "hex": "#c8b6e2"
+    },
+    {
+      "name": "ミント",
+      "hex": "#bfe3d0"
+    }
+  ],
+  "tops": [
+    "フリルブラウス",
+    "ニットカーディガン"
+  ],
+  "bottoms": [
+    "フリルミニスカート",
+    "ジャンパースカート"
+  ],
+  "shoes": [
+    "厚底ストラップシューズ"
+  ],
+  "accessories": [
+    "リボンバッグ",
+    "ヘアリボン",
+    "ハイソックス"
+  ],
+  "points": [
+    "色の明るさをそろえて柔らかい印象に",
+    "メンバーカラーなど小物で個性を出す"
+  ],
+  "compatible": [
+    "jirai-kei",
+    "girly",
+    "lolita"
+  ],
+  "similar": [
+    "jirai-kei",
+    "girly"
+  ],
+  "confusing": [
+    {
+      "id": "jirai-kei",
+      "difference": "地雷系は黒を多く使ったダークな甘さ、量産型は明るく淡い色の甘さが中心です。"
+    }
+  ],
+  "vrchatTips": [
+    "イベントでのお揃いコーデやカラー分けに応用できます"
+  ]
+}

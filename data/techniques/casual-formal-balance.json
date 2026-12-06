@@ -1,0 +1,83 @@
+{
+  "id": "casual-formal-balance",
+  "name": "カジュアルとフォーマルのバランス",
+  "reading": "かじゅあるとふぉーまるのばらんす",
+  "aliases": [
+    "きれいめとカジュアルの比率"
+  ],
+  "summary": "場面に合わせて、カジュアルなアイテムとフォーマル（きれいめ）なアイテムの比率を調整する方法です。",
+  "description": "コーディネートは、カジュアル要素とフォーマル要素の比率で印象が決まります。オフィスやレストランならフォーマル寄り、友人と遊ぶならカジュアル寄りに調整します。アイテムごとに「カジュアル度」を意識すると、場面に合った服装を選びやすくなります。",
+  "tags": [
+    "考え方",
+    "TPO",
+    "きれいめ"
+  ],
+  "attributes": {
+    "gender": [
+      "unisex"
+    ],
+    "formality": "both",
+    "era": "modern",
+    "level": "beginner",
+    "vrchat": false
+  },
+  "related": {
+    "styles": [
+      "kireime-casual",
+      "dress-casual",
+      "trad"
+    ],
+    "terms": [
+      "setup"
+    ],
+    "items": [
+      "tailored-jacket",
+      "slacks",
+      "loafers"
+    ],
+    "techniques": [
+      "hazushi-technique",
+      "genre-mixing"
+    ]
+  },
+  "sources": [
+    {
+      "title": "Dress code（Wikipedia英語版）",
+      "url": "https://en.wikipedia.org/wiki/Dress_code",
+      "publisher": "Wikipedia",
+      "accessedAt": "2026-12-06"
+    },
+    {
+      "title": "Smart casual（Wikipedia英語版）",
+      "url": "https://en.wikipedia.org/wiki/Smart_casual",
+      "publisher": "Wikipedia",
+      "accessedAt": "2026-12-06"
+    }
+  ],
+  "createdAt": "2026-12-06",
+  "updatedAt": "2026-12-06",
+  "verification": "source-linked",
+  "kind": "technique",
+  "group": "concept",
+  "whatIs": "アイテムのカジュアル度を足し合わせて、場面に合った服装にする考え方です。",
+  "howTo": [
+    "行く場面（TPO：時・場所・場合）を確認する",
+    "アイテムを「カジュアル」「中間」「フォーマル」に分類する",
+    "場面に合わせて比率を決める（例：オフィスカジュアルはフォーマル6：カジュアル4）",
+    "迷ったら少しフォーマル寄りにしておく"
+  ],
+  "why": "場面にふさわしい服装は、周囲への敬意を示し、自分自身も安心して過ごせます。比率で考えると、手持ちの服で柔軟に調整できます。",
+  "goodExamples": [
+    "ジャケット＋Tシャツ＋スラックス＋スニーカー（中間）",
+    "シャツ＋スラックス＋ローファー（フォーマル寄り）"
+  ],
+  "badExamples": [
+    "格式のある場所にTシャツ＋ハーフパンツ＋サンダル"
+  ],
+  "combinations": [
+    "きれいめカジュアル（カジュアル6：フォーマル4）",
+    "ドレスカジュアル（カジュアル3：フォーマル7）"
+  ],
+  "vrchat": "イベントの雰囲気（フォーマルなパーティー、カジュアルな集まり）に合わせて衣装を選ぶと、ほかの参加者とも自然になじめます。",
+  "palettes": []
+}

@@ -1,0 +1,66 @@
+{
+  "id": "trench-coat",
+  "name": "トレンチコート",
+  "reading": "とれんちこーと",
+  "aliases": [
+    "トレンチ"
+  ],
+  "summary": "ベルトや肩章が付いた、軍服に由来する春秋向けのロングコートです。",
+  "description": "第一次世界大戦期の塹壕（トレンチ）で将校が着たコートが起源とされています。ダブルの前合わせ、エポレット（肩章）、ガンフラップ、ウエストベルトなどのディテールが特徴で、現在では春と秋の定番アウターです。",
+  "tags": [
+    "アウター",
+    "春秋",
+    "ミリタリー"
+  ],
+  "attributes": {
+    "gender": [
+      "unisex"
+    ],
+    "formality": "both",
+    "era": "classic",
+    "level": "beginner",
+    "vrchat": true
+  },
+  "related": {
+    "styles": [
+      "french-casual",
+      "military",
+      "trad"
+    ],
+    "terms": [
+      "fashion-history"
+    ],
+    "items": [],
+    "techniques": [
+      "vertical-line",
+      "outer-combination"
+    ]
+  },
+  "sources": [
+    {
+      "title": "Trench coat（Wikipedia英語版）",
+      "url": "https://en.wikipedia.org/wiki/Trench_coat",
+      "publisher": "Wikipedia",
+      "accessedAt": "2026-12-06"
+    }
+  ],
+  "createdAt": "2026-12-06",
+  "updatedAt": "2026-12-06",
+  "verification": "source-linked",
+  "kind": "item",
+  "group": "outer",
+  "usage": [
+    "ベルトを後ろで結んでラフに",
+    "ボタンを開けて羽織るとIラインが作れる"
+  ],
+  "similarTerms": [
+    "chester-coat"
+  ],
+  "confusingTerms": [
+    {
+      "id": "chester-coat",
+      "difference": "チェスターコートは装飾の少ないシンプルなコート、トレンチは肩章・ベルトなど軍服由来のディテールが多いコートです。"
+    }
+  ],
+  "vrchatUsage": "ベルトや襟などのディテールが多く、探偵風などのキャラクター衣装にも使えます。"
+}

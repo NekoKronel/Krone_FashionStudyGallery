@@ -1,0 +1,138 @@
+{
+  "id": "fantasy",
+  "name": "ファンタジー",
+  "reading": "ふぁんたじー",
+  "aliases": [
+    "ファンタジー衣装",
+    "ファンタジー系"
+  ],
+  "summary": "魔法や異世界を舞台にした物語に登場するような、非日常的で装飾的な衣装のスタイルです。",
+  "description": "剣と魔法の世界、妖精、神話などをモチーフにした衣装の総称です。マント、ローブ、コルセット、甲冑風のパーツ、宝石・紋章の装飾など、現実の歴史衣装をベースに大胆にアレンジしたものが多いです。\nゲーム・アニメ・コスプレ・アバター衣装で特に重要なジャンルで、「どの世界観か（王道・ダーク・和風など）」を決めることが作り込みの出発点になります。",
+  "tags": [
+    "ファンタジー",
+    "異世界",
+    "RPG",
+    "コスプレ"
+  ],
+  "attributes": {
+    "gender": [
+      "unisex"
+    ],
+    "formality": "both",
+    "era": "fantasy",
+    "level": "intermediate",
+    "vrchat": true
+  },
+  "related": {
+    "styles": [],
+    "terms": [
+      "embroidery",
+      "velvet"
+    ],
+    "items": [
+      "cape",
+      "lace-up-boots"
+    ],
+    "techniques": [
+      "worldview-costume",
+      "decoration-density",
+      "theme-unity"
+    ]
+  },
+  "sources": [
+    {
+      "title": "Fantasy（Wikipedia英語版）",
+      "url": "https://en.wikipedia.org/wiki/Fantasy",
+      "publisher": "Wikipedia",
+      "accessedAt": "2026-12-06"
+    },
+    {
+      "title": "Cosplay（Wikipedia英語版）",
+      "url": "https://en.wikipedia.org/wiki/Cosplay",
+      "publisher": "Wikipedia",
+      "accessedAt": "2026-12-06"
+    }
+  ],
+  "createdAt": "2026-12-06",
+  "updatedAt": "2026-12-06",
+  "verification": "source-linked",
+  "kind": "style",
+  "group": "fantasy",
+  "history": "19〜20世紀のファンタジー文学や、その後のテーブルトークRPG、コンピューターゲーム、アニメによってイメージが形成されてきました。",
+  "features": [
+    "マント・ローブ・コルセットなどの歴史衣装由来のアイテム",
+    "宝石・紋章・刺繍などの装飾",
+    "現実離れしたシルエットや配色"
+  ],
+  "silhouettes": [
+    "ロングマントによるAライン",
+    "コルセットで絞ったXライン"
+  ],
+  "colors": [
+    {
+      "name": "ロイヤルブルー",
+      "hex": "#2a4aa0"
+    },
+    {
+      "name": "ゴールド",
+      "hex": "#c9a23e"
+    },
+    {
+      "name": "ワイン",
+      "hex": "#6b2235"
+    },
+    {
+      "name": "フォレストグリーン",
+      "hex": "#2f5a3a"
+    },
+    {
+      "name": "アイボリー",
+      "hex": "#efe9dd"
+    }
+  ],
+  "tops": [
+    "チュニック",
+    "コルセットベスト",
+    "ブラウス"
+  ],
+  "bottoms": [
+    "ロングスカート",
+    "ブリーチズ",
+    "スリムパンツ"
+  ],
+  "shoes": [
+    "ロングブーツ",
+    "レースアップブーツ"
+  ],
+  "accessories": [
+    "マント",
+    "ベルトポーチ",
+    "宝石のペンダント",
+    "サークレット"
+  ],
+  "points": [
+    "世界観（王道・ダーク・妖精・和風など）を最初に決める",
+    "金属パーツと布の比率で「戦う人」「魔法使い」などの役割を表す",
+    "配色は3色＋金属色に絞ると統一感が出る"
+  ],
+  "compatible": [
+    "medieval-european",
+    "wizard",
+    "adventurer",
+    "dark-fantasy"
+  ],
+  "similar": [
+    "medieval-european",
+    "dark-fantasy"
+  ],
+  "confusing": [
+    {
+      "id": "medieval-european",
+      "difference": "中世ヨーロッパ風は歴史考証を重視した衣装、ファンタジーは歴史を土台に自由にアレンジしたものです。"
+    }
+  ],
+  "vrchatTips": [
+    "マントやスカートの物理ボーンは揺れ幅を抑えると上品に見えます",
+    "装飾の多い衣装はマテリアル数が増えやすいので、テクスチャをまとめて負荷を抑えます"
+  ]
+}

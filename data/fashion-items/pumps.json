@@ -1,0 +1,61 @@
+{
+  "id": "pumps",
+  "name": "パンプス",
+  "reading": "ぱんぷす",
+  "aliases": [],
+  "summary": "留め具や紐がなく、甲が浅く開いた女性向けの靴です。",
+  "description": "紐やストラップのない、甲の浅い靴の総称で、ヒールの高さや形によって印象が変わります。オフィスやフォーマルな場面の定番で、脚をきれいに見せる効果があります。",
+  "tags": [
+    "靴",
+    "フォーマル",
+    "大人"
+  ],
+  "attributes": {
+    "gender": [
+      "ladies"
+    ],
+    "formality": "formal",
+    "era": "modern",
+    "level": "beginner",
+    "vrchat": true
+  },
+  "related": {
+    "styles": [
+      "feminine",
+      "kireime-casual"
+    ],
+    "terms": [],
+    "items": [],
+    "techniques": [
+      "shoes-matching",
+      "vertical-line"
+    ]
+  },
+  "sources": [
+    {
+      "title": "Pump (shoe)（Wikipedia英語版）",
+      "url": "https://en.wikipedia.org/wiki/Pump_(shoe)",
+      "publisher": "Wikipedia",
+      "accessedAt": "2026-12-06"
+    }
+  ],
+  "createdAt": "2026-12-06",
+  "updatedAt": "2026-12-06",
+  "verification": "source-linked",
+  "kind": "item",
+  "group": "shoes",
+  "usage": [
+    "ポインテッドトゥのパンプスで脚長効果",
+    "フラットパンプスで歩きやすく"
+  ],
+  "similarTerms": [
+    "mary-jane"
+  ],
+  "confusingTerms": [
+    {
+      "id": "mary-jane",
+      "difference": "ストラップシューズは甲にストラップがあり、パンプスにはありません。"
+    }
+  ],
+  "vrchatUsage": "ヒールのある靴はアバターの足首の角度とつま先の形に合わせる必要があります。"
+}

@@ -1,0 +1,136 @@
+{
+  "id": "trad",
+  "name": "トラッド",
+  "reading": "とらっど",
+  "aliases": [
+    "トラディショナル",
+    "ブリティッシュトラッド"
+  ],
+  "summary": "ジャケット・チェック柄・革靴など、イギリスやアメリカの伝統的な紳士服を基本にした、品のあるスタイルです。",
+  "description": "「トラディショナル（伝統的）」の略で、長い歴史の中で形が確立された服を、基本に忠実に着こなすスタイルです。英国の紳士服を源流とする「ブリティッシュトラッド」と、アメリカ東部の大学文化から生まれた「アメリカントラッド（アイビー）」が代表的です。\nツイードやウール、タータンチェック、ブレザー、ローファーなど、素材と形のルールを理解することで品格のある装いになります。",
+  "tags": [
+    "イギリス",
+    "アメリカ",
+    "チェック",
+    "伝統"
+  ],
+  "attributes": {
+    "gender": [
+      "unisex",
+      "mens"
+    ],
+    "formality": "both",
+    "era": "classic",
+    "level": "intermediate",
+    "vrchat": false
+  },
+  "related": {
+    "styles": [],
+    "terms": [
+      "tweed",
+      "wool"
+    ],
+    "items": [
+      "tailored-jacket",
+      "loafers",
+      "shirt"
+    ],
+    "techniques": [
+      "casual-formal-balance",
+      "texture-unity"
+    ]
+  },
+  "sources": [
+    {
+      "title": "Ivy League (clothes)（Wikipedia英語版）",
+      "url": "https://en.wikipedia.org/wiki/Ivy_League_(clothes)",
+      "publisher": "Wikipedia",
+      "accessedAt": "2026-12-06"
+    },
+    {
+      "title": "Tweed (cloth)（Wikipedia英語版）",
+      "url": "https://en.wikipedia.org/wiki/Tweed_(cloth)",
+      "publisher": "Wikipedia",
+      "accessedAt": "2026-12-06"
+    }
+  ],
+  "createdAt": "2026-12-06",
+  "updatedAt": "2026-12-06",
+  "verification": "source-linked",
+  "kind": "style",
+  "group": "casual",
+  "history": "英国では狩猟や乗馬、カントリーウェアから生まれた服が紳士服として発展しました。20世紀にはアメリカの大学生の服装が「アイビースタイル」として整理され、1960年代の日本でもアイビーブームが起こり、トラッドの基礎が広まりました。",
+  "features": [
+    "伝統的な形と素材を重視",
+    "チェック柄・ストライプなどのクラシック柄",
+    "ジャケットと革靴を基本とする"
+  ],
+  "silhouettes": [
+    "Iライン",
+    "肩や胸の形が整ったジャストサイズ"
+  ],
+  "colors": [
+    {
+      "name": "ネイビー",
+      "hex": "#1f2a44"
+    },
+    {
+      "name": "ブラウン",
+      "hex": "#6b4a32"
+    },
+    {
+      "name": "グリーン",
+      "hex": "#2f4f3a"
+    },
+    {
+      "name": "ボルドー",
+      "hex": "#6b2235"
+    },
+    {
+      "name": "キャメル",
+      "hex": "#b58a5a"
+    }
+  ],
+  "tops": [
+    "オックスフォードボタンダウンシャツ",
+    "ケーブルニット",
+    "紺ブレザー"
+  ],
+  "bottoms": [
+    "グレースラックス",
+    "チノパン",
+    "タータンチェックスカート"
+  ],
+  "shoes": [
+    "ローファー",
+    "ブローグシューズ"
+  ],
+  "accessories": [
+    "レジメンタルタイ",
+    "レザーベルト",
+    "ハンチング"
+  ],
+  "points": [
+    "ジャケットは肩幅をジャストに合わせる",
+    "柄は1〜2か所に絞る",
+    "ベルトと靴の色をそろえる"
+  ],
+  "compatible": [
+    "preppy",
+    "kireime-casual",
+    "classical"
+  ],
+  "similar": [
+    "preppy"
+  ],
+  "confusing": [
+    {
+      "id": "preppy",
+      "difference": "プレッピーはトラッドを土台にした、アメリカの名門私立学校の生徒のような若々しくカラフルな着こなしを指します。トラッドはより正統派で落ち着いた印象です。"
+    }
+  ],
+  "vrchatTips": [
+    "ツイードやチェック柄はテクスチャの解像度が低いと潰れやすいので、柄の大きさに注意します",
+    "学生服・制服系の改変の参考になります"
+  ]
+}

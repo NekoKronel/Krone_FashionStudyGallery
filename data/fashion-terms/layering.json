@@ -1,0 +1,62 @@
+{
+  "id": "layering",
+  "name": "レイヤリング",
+  "reading": "れいやりんぐ",
+  "aliases": [
+    "重ね着"
+  ],
+  "summary": "服を重ねる技術や組み立て方のことで、レイヤードとほぼ同じ意味で使われます。",
+  "description": "暑さ寒さに応じて重ね着する機能的な意味（アウトドアの「ベースレイヤー・ミドルレイヤー・アウターレイヤー」など）と、見た目の変化を楽しむファッション的な意味の両方で使われます。",
+  "tags": [
+    "重ね着",
+    "機能性"
+  ],
+  "attributes": {
+    "gender": [
+      "unisex"
+    ],
+    "formality": "casual",
+    "era": "modern",
+    "level": "intermediate",
+    "vrchat": true
+  },
+  "related": {
+    "styles": [
+      "techwear",
+      "mori-girl"
+    ],
+    "terms": [],
+    "items": [],
+    "techniques": [
+      "outer-combination",
+      "inner-showing"
+    ]
+  },
+  "sources": [
+    {
+      "title": "Layered clothing（Wikipedia英語版）",
+      "url": "https://en.wikipedia.org/wiki/Layered_clothing",
+      "publisher": "Wikipedia",
+      "accessedAt": "2026-12-06"
+    }
+  ],
+  "createdAt": "2026-12-06",
+  "updatedAt": "2026-12-06",
+  "verification": "source-linked",
+  "kind": "term",
+  "group": "jargon",
+  "usage": [
+    "インナー・ミドル・アウターの3層でレイヤリング",
+    "薄手のアイテムを重ねて体温調整"
+  ],
+  "similarTerms": [
+    "layered"
+  ],
+  "confusingTerms": [
+    {
+      "id": "layered",
+      "difference": "レイヤードは重ね着したスタイル、レイヤリングは重ねる行為・技術を指すことが多いです。"
+    }
+  ],
+  "vrchatUsage": "重ねる層ごとにメッシュを分け、見えない部分を削除すると負荷と貫通を減らせます。"
+}

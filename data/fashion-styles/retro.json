@@ -1,0 +1,130 @@
+{
+  "id": "retro",
+  "name": "レトロ",
+  "reading": "れとろ",
+  "aliases": [
+    "レトロファッション",
+    "昭和レトロ"
+  ],
+  "summary": "過去の時代（主に1950〜80年代）の雰囲気を、懐かしさとともに現代風に取り入れるスタイルです。",
+  "description": "「懐古的」という意味で、昔の流行を思わせる柄・色・シルエットを取り入れます。ドット柄、花柄、ハイウエスト、フレアパンツ、丸襟、レトロな眼鏡などが代表的です。日本では「昭和レトロ」「平成レトロ」などの表現もあります。\n実際の古着でなくても、その雰囲気があればレトロと呼ばれます。",
+  "tags": [
+    "昭和",
+    "懐かしい",
+    "柄"
+  ],
+  "attributes": {
+    "gender": [
+      "unisex"
+    ],
+    "formality": "casual",
+    "era": "classic",
+    "level": "beginner",
+    "vrchat": true
+  },
+  "related": {
+    "styles": [],
+    "terms": [
+      "era-trends",
+      "flare"
+    ],
+    "items": [
+      "flare-skirt"
+    ],
+    "techniques": [
+      "theme-unity",
+      "warm-cool"
+    ]
+  },
+  "sources": [
+    {
+      "title": "Retro style（Wikipedia英語版）",
+      "url": "https://en.wikipedia.org/wiki/Retro_style",
+      "publisher": "Wikipedia",
+      "accessedAt": "2026-12-06"
+    },
+    {
+      "title": "1970s in fashion（Wikipedia英語版）",
+      "url": "https://en.wikipedia.org/wiki/1970s_in_fashion",
+      "publisher": "Wikipedia",
+      "accessedAt": "2026-12-06"
+    }
+  ],
+  "createdAt": "2026-12-06",
+  "updatedAt": "2026-12-06",
+  "verification": "source-linked",
+  "kind": "style",
+  "group": "subculture",
+  "history": "過去の流行は周期的にリバイバルします。日本では2010年代後半から昭和レトロ、2020年代からは平成レトロ（Y2Kと重なる）も注目されています。",
+  "features": [
+    "ドット・花柄・チェックなどの懐かしい柄",
+    "ハイウエスト・フレア",
+    "くすんだ暖色系"
+  ],
+  "silhouettes": [
+    "ハイウエストのXライン",
+    "フレアパンツのAライン"
+  ],
+  "colors": [
+    {
+      "name": "マスタード",
+      "hex": "#c9a14a"
+    },
+    {
+      "name": "オレンジ",
+      "hex": "#d9822b"
+    },
+    {
+      "name": "ブラウン",
+      "hex": "#6b4a32"
+    },
+    {
+      "name": "グリーン",
+      "hex": "#5d7a4a"
+    },
+    {
+      "name": "クリーム",
+      "hex": "#f6ecc9"
+    }
+  ],
+  "tops": [
+    "丸襟ブラウス",
+    "ポロニット",
+    "柄シャツ"
+  ],
+  "bottoms": [
+    "フレアパンツ",
+    "ハイウエストスカート"
+  ],
+  "shoes": [
+    "ローファー",
+    "厚底サンダル"
+  ],
+  "accessories": [
+    "丸眼鏡",
+    "スカーフ",
+    "がま口バッグ"
+  ],
+  "points": [
+    "柄物を1点に絞り、ほかは無地で",
+    "色を暖色系でまとめると雰囲気が出る"
+  ],
+  "compatible": [
+    "vintage",
+    "classical",
+    "y2k"
+  ],
+  "similar": [
+    "vintage",
+    "classical"
+  ],
+  "confusing": [
+    {
+      "id": "vintage",
+      "difference": "ヴィンテージは実際の年代物、レトロは懐かしい雰囲気そのものを指します。"
+    }
+  ],
+  "vrchatTips": [
+    "昭和レトロ風ワールドなどとの相性が良いです"
+  ]
+}

@@ -1,0 +1,62 @@
+{
+  "id": "drape",
+  "name": "ドレープ",
+  "reading": "どれーぷ",
+  "aliases": [],
+  "summary": "布が重力で自然に垂れ下がってできる、ゆるやかなひだやたるみのことです。",
+  "description": "柔らかい布が垂れたときにできる、なめらかで立体的なひだのことです。とろみのある素材や、斜めに裁断した布で生まれやすく、エレガントでモードな印象を作ります。",
+  "tags": [
+    "布の動き",
+    "エレガント",
+    "モード"
+  ],
+  "attributes": {
+    "gender": [
+      "unisex"
+    ],
+    "formality": "both",
+    "era": "modern",
+    "level": "intermediate",
+    "vrchat": true
+  },
+  "related": {
+    "styles": [
+      "mode",
+      "feminine"
+    ],
+    "terms": [],
+    "items": [
+      "blouse"
+    ],
+    "techniques": [
+      "material-mixing"
+    ]
+  },
+  "sources": [
+    {
+      "title": "Drape（Wikipedia英語版）",
+      "url": "https://en.wikipedia.org/wiki/Drape",
+      "publisher": "Wikipedia",
+      "accessedAt": "2026-12-06"
+    }
+  ],
+  "createdAt": "2026-12-06",
+  "updatedAt": "2026-12-06",
+  "verification": "source-linked",
+  "kind": "term",
+  "group": "jargon",
+  "usage": [
+    "ドレープの美しいブラウス",
+    "ドレープの入ったスカートで女性らしく"
+  ],
+  "similarTerms": [
+    "gather"
+  ],
+  "confusingTerms": [
+    {
+      "id": "gather",
+      "difference": "ギャザーは縫い縮めて作る人工的なひだ、ドレープは重力で自然に生まれるたるみです。"
+    }
+  ],
+  "vrchatUsage": "ドレープは形状で作り込むか、クロスシミュレーションで形を作ってから固定すると自然です。"
+}

@@ -1,0 +1,80 @@
+{
+  "id": "material-unity",
+  "name": "マテリアルの質感統一",
+  "reading": "まてりあるのしつかんとういつ",
+  "aliases": [
+    "シェーダーの統一"
+  ],
+  "summary": "衣装・アクセサリー・アバター本体のマテリアル（質感の設定）をそろえて、全体の一体感を出す方法です。",
+  "description": "マテリアルは、色だけでなく、光沢、影の付き方、輪郭線などの質感を決める設定です。パーツごとにシェーダーや影の設定がばらばらだと、照明の下で一部だけ浮いて見えます。影の色や強さ、光沢の基準をそろえることで、全体が一つの絵のようになじみます。",
+  "tags": [
+    "VRChat",
+    "アバター改変",
+    "質感",
+    "中級者"
+  ],
+  "attributes": {
+    "gender": [
+      "unisex"
+    ],
+    "formality": "casual",
+    "era": "fantasy",
+    "level": "intermediate",
+    "vrchat": true
+  },
+  "related": {
+    "styles": [
+      "cyberpunk",
+      "steampunk",
+      "y2k"
+    ],
+    "terms": [
+      "leather",
+      "satin"
+    ],
+    "items": [],
+    "techniques": [
+      "texture-unity",
+      "material-mixing"
+    ]
+  },
+  "sources": [
+    {
+      "title": "Avatars（VRChat Creator Documentation）",
+      "url": "https://creators.vrchat.com/avatars/",
+      "publisher": "VRChat",
+      "accessedAt": "2026-12-06"
+    },
+    {
+      "title": "Avatar Performance Ranking System（VRChat Creator Documentation）",
+      "url": "https://creators.vrchat.com/avatars/avatar-performance-ranking-system/",
+      "publisher": "VRChat",
+      "accessedAt": "2026-12-06"
+    }
+  ],
+  "createdAt": "2026-12-06",
+  "updatedAt": "2026-12-06",
+  "verification": "source-linked",
+  "kind": "technique",
+  "group": "vrchat",
+  "whatIs": "複数のパーツのマテリアル設定の基準をそろえる技法です。",
+  "howTo": [
+    "使用するシェーダーをできるだけ統一する",
+    "影の色・強さ、輪郭線の設定をそろえる",
+    "素材の違い（布・革・金属）は光沢や粗さで描き分ける",
+    "複数のワールドの照明で確認する"
+  ],
+  "why": "現実の写真では、すべての物が同じ光を受けているため自然に見えます。3Dでもマテリアルの基準がそろっていると、同じ光の中にいるように見え、一体感が出ます。",
+  "goodExamples": [
+    "衣装とアクセサリーの影の色をそろえる",
+    "布はマット、金属は光沢と、素材ごとに描き分ける"
+  ],
+  "badExamples": [
+    "アクセサリーだけ影が付かず、浮いて見える"
+  ],
+  "combinations": [
+    "レザー（中程度の光沢）＋金属（強い光沢）＋布（マット）"
+  ],
+  "vrchat": "マテリアルの数が多いと負荷が上がるため、テクスチャをまとめて（アトラス化）マテリアル数を減らすことも検討します。",
+  "palettes": []
+}

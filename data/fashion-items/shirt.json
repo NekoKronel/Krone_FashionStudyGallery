@@ -1,0 +1,74 @@
+{
+  "id": "shirt",
+  "name": "シャツ",
+  "reading": "しゃつ",
+  "aliases": [
+    "ワイシャツ",
+    "ボタンダウンシャツ"
+  ],
+  "summary": "襟と前開きのボタンが付いた、布帛（織物）で作られたトップスです。",
+  "description": "襟と前立て（ボタンの並ぶ部分）、カフス（袖口）を持つトップスで、ビジネスからカジュアルまで幅広く使われます。オックスフォード、ブロード、デニム、ネルなど素材によって印象が変わります。襟の形（レギュラー、ボタンダウン、バンドカラーなど）にも多くの種類があります。",
+  "tags": [
+    "トップス",
+    "きれいめ",
+    "定番"
+  ],
+  "attributes": {
+    "gender": [
+      "unisex"
+    ],
+    "formality": "both",
+    "era": "modern",
+    "level": "beginner",
+    "vrchat": true
+  },
+  "related": {
+    "styles": [
+      "kireime-casual",
+      "trad",
+      "simple-casual"
+    ],
+    "terms": [
+      "cotton",
+      "layered"
+    ],
+    "items": [],
+    "techniques": [
+      "collar-sleeve-hem",
+      "inner-showing"
+    ]
+  },
+  "sources": [
+    {
+      "title": "Shirt（Wikipedia英語版）",
+      "url": "https://en.wikipedia.org/wiki/Shirt",
+      "publisher": "Wikipedia",
+      "accessedAt": "2026-12-06"
+    },
+    {
+      "title": "Dress shirt（Wikipedia英語版）",
+      "url": "https://en.wikipedia.org/wiki/Dress_shirt",
+      "publisher": "Wikipedia",
+      "accessedAt": "2026-12-06"
+    }
+  ],
+  "createdAt": "2026-12-06",
+  "updatedAt": "2026-12-06",
+  "verification": "source-linked",
+  "kind": "item",
+  "group": "tops",
+  "usage": [
+    "白シャツできれいめに",
+    "シャツを羽織りとして使う"
+  ],
+  "similarTerms": [
+    "blouse"
+  ],
+  "confusingTerms": [
+    {
+      "id": "blouse",
+      "difference": "ブラウスは主に女性向けの柔らかいデザインのトップス、シャツは襟と前開きの構造を持つトップスです。"
+    }
+  ],
+  "vrchatUsage": "襟の形がきれいに作られているかで、衣装の品質の印象が大きく変わります。"
+}

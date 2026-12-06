@@ -1,0 +1,129 @@
+{
+  "id": "hue-basics",
+  "name": "色相の基礎",
+  "reading": "しきそうのきそ",
+  "aliases": [
+    "色相環",
+    "色の三属性"
+  ],
+  "summary": "色は「色相（色み）」「明度（明るさ）」「彩度（鮮やかさ）」の3つで説明でき、色相を円に並べたものを色相環と呼びます。",
+  "description": "色の性質は、赤・黄・青などの色みを表す「色相」、明るさを表す「明度」、鮮やかさを表す「彩度」の3つ（色の三属性）で整理できます。色相を円環状に並べた「色相環」を使うと、似た色（隣り合う色）や反対の色（向かい合う色）の関係が一目で分かります。\n白・黒・グレーのように色みのない色を「無彩色」、それ以外を「有彩色」と呼びます。",
+  "tags": [
+    "配色",
+    "色彩",
+    "初心者",
+    "基礎"
+  ],
+  "attributes": {
+    "gender": [
+      "unisex"
+    ],
+    "formality": "casual",
+    "era": "modern",
+    "level": "beginner",
+    "vrchat": true
+  },
+  "related": {
+    "styles": [
+      "casual"
+    ],
+    "terms": [
+      "sashiiro",
+      "one-tone"
+    ],
+    "items": [],
+    "techniques": [
+      "analogous-colors",
+      "complementary-colors",
+      "value-saturation"
+    ]
+  },
+  "sources": [
+    {
+      "title": "Color wheel（Wikipedia英語版）",
+      "url": "https://en.wikipedia.org/wiki/Color_wheel",
+      "publisher": "Wikipedia",
+      "accessedAt": "2026-12-06"
+    },
+    {
+      "title": "Hue（Wikipedia英語版）",
+      "url": "https://en.wikipedia.org/wiki/Hue",
+      "publisher": "Wikipedia",
+      "accessedAt": "2026-12-06"
+    },
+    {
+      "title": "Colorfulness（Wikipedia英語版）",
+      "url": "https://en.wikipedia.org/wiki/Colorfulness",
+      "publisher": "Wikipedia",
+      "accessedAt": "2026-12-06"
+    }
+  ],
+  "createdAt": "2026-12-06",
+  "updatedAt": "2026-12-06",
+  "verification": "source-linked",
+  "diagram": "color-wheel",
+  "kind": "technique",
+  "group": "color",
+  "whatIs": "色の関係を理解するための「地図」です。色相環上の位置関係で、組み合わせたときの印象を予測できるようになります。",
+  "howTo": [
+    "色相環で、使いたい色の位置を確認する",
+    "隣り合う色（類似色）か、向かい合う色（補色）かを見る",
+    "明るさと鮮やかさをそろえるか、差をつけるかを決める"
+  ],
+  "why": "人は色の組み合わせを「似ている／反対」で感じ取るため、色相環で関係を把握すると、なぜその組み合わせが調和するのかを説明できるようになります。",
+  "goodExamples": [
+    "ネイビーと水色（同じ色相で明るさだけ違う）",
+    "ベージュとブラウン（色相が近い）"
+  ],
+  "badExamples": [
+    "鮮やかな赤・緑・紫を同じ量ずつ使う（主役が分からなくなる）"
+  ],
+  "combinations": [
+    "類似色コーデ：黄緑＋緑＋青緑",
+    "補色の差し色：ネイビー全体＋オレンジの小物"
+  ],
+  "vrchat": "テクスチャを作るときも、色相・明度・彩度を分けて考えると、照明が変わっても破綻しにくい配色にできます。HSVで数値を確認する習慣を付けると便利です。",
+  "palettes": [
+    {
+      "label": "色相が近い組み合わせ",
+      "good": true,
+      "colors": [
+        {
+          "name": "イエロー",
+          "hex": "#e3c14d"
+        },
+        {
+          "name": "イエローグリーン",
+          "hex": "#a7c957"
+        },
+        {
+          "name": "グリーン",
+          "hex": "#4f9d69"
+        }
+      ]
+    },
+    {
+      "label": "色相・明度・彩度がばらばら",
+      "good": false,
+      "colors": [
+        {
+          "name": "ショッキングピンク",
+          "hex": "#ff2fa8"
+        },
+        {
+          "name": "ライム",
+          "hex": "#c6e86b"
+        },
+        {
+          "name": "パープル",
+          "hex": "#6a2cff"
+        },
+        {
+          "name": "オレンジ",
+          "hex": "#ff8a00"
+        }
+      ],
+      "note": "主役が分からず落ち着かない"
+    }
+  ]
+}

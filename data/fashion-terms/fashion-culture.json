@@ -1,0 +1,72 @@
+{
+  "id": "fashion-culture",
+  "name": "ファッション文化",
+  "reading": "ふぁっしょんぶんか",
+  "aliases": [
+    "服飾文化"
+  ],
+  "summary": "服装が、音楽・地域・コミュニティ・価値観とどのように結びついているかという視点です。",
+  "description": "服装は個人の好みだけでなく、所属するコミュニティや文化を表します。パンクやヒップホップのように音楽と結びついたもの、原宿や下北沢のように街と結びついたもの、民族衣装のように地域や伝統と結びついたものがあります。\nほかの文化の衣装を取り入れる際には、その背景や意味を理解し、敬意を持つことが大切です。",
+  "tags": [
+    "文化",
+    "サブカルチャー",
+    "知識"
+  ],
+  "attributes": {
+    "gender": [
+      "unisex"
+    ],
+    "formality": "casual",
+    "era": "modern",
+    "level": "intermediate",
+    "vrchat": true
+  },
+  "related": {
+    "styles": [
+      "street",
+      "punk",
+      "gothic",
+      "ethnic",
+      "wafuu",
+      "subculture"
+    ],
+    "terms": [],
+    "items": [],
+    "techniques": [
+      "worldview-costume"
+    ]
+  },
+  "sources": [
+    {
+      "title": "Subculture（Wikipedia英語版）",
+      "url": "https://en.wikipedia.org/wiki/Subculture",
+      "publisher": "Wikipedia",
+      "accessedAt": "2026-12-06"
+    },
+    {
+      "title": "Cultural appropriation（Wikipedia英語版）",
+      "url": "https://en.wikipedia.org/wiki/Cultural_appropriation",
+      "publisher": "Wikipedia",
+      "accessedAt": "2026-12-06"
+    }
+  ],
+  "createdAt": "2026-12-06",
+  "updatedAt": "2026-12-06",
+  "verification": "source-linked",
+  "kind": "term",
+  "group": "culture",
+  "usage": [
+    "ジャンルの背景にある音楽を知ると着こなしが深まる",
+    "民族衣装の模様の意味を調べてから取り入れる"
+  ],
+  "similarTerms": [
+    "fashion-history"
+  ],
+  "confusingTerms": [
+    {
+      "id": "fashion-history",
+      "difference": "歴史は時間の流れ、文化は社会やコミュニティとの関わりに注目した見方です。"
+    }
+  ],
+  "vrchatUsage": "VRChatのイベントやコミュニティにも独自のファッション文化があり、衣装の貸し借りやお揃いなどの楽しみ方があります。"
+}

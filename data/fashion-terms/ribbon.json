@@ -1,0 +1,61 @@
+{
+  "id": "ribbon",
+  "name": "リボン",
+  "reading": "りぼん",
+  "aliases": [],
+  "summary": "細長い布や、それを蝶結びにした飾りのことです。",
+  "description": "細長い布テープ、またはそれを蝶結びにした装飾です。襟元、ウエスト、髪飾り、靴などに使われ、可愛らしさや華やかさを加えます。素材（サテン、ベルベット、グログラン）によって印象が大きく変わります。",
+  "tags": [
+    "装飾",
+    "可愛い"
+  ],
+  "attributes": {
+    "gender": [
+      "unisex",
+      "ladies"
+    ],
+    "formality": "casual",
+    "era": "modern",
+    "level": "beginner",
+    "vrchat": true
+  },
+  "related": {
+    "styles": [
+      "girly",
+      "lolita",
+      "jirai-kei",
+      "french-girly"
+    ],
+    "terms": [],
+    "items": [],
+    "techniques": [
+      "decoration-density",
+      "accessory-placement"
+    ]
+  },
+  "sources": [
+    {
+      "title": "Ribbon（Wikipedia英語版）",
+      "url": "https://en.wikipedia.org/wiki/Ribbon",
+      "publisher": "Wikipedia",
+      "accessedAt": "2026-12-06"
+    }
+  ],
+  "createdAt": "2026-12-06",
+  "updatedAt": "2026-12-06",
+  "verification": "source-linked",
+  "kind": "term",
+  "group": "detail",
+  "usage": [
+    "襟元のリボンタイ",
+    "髪をリボンでまとめる"
+  ],
+  "similarTerms": [],
+  "confusingTerms": [
+    {
+      "id": "frill",
+      "difference": "フリルは布を波打たせた装飾、リボンは細長い布や蝶結びの飾りです。"
+    }
+  ],
+  "vrchatUsage": "リボンの端（テール）に揺れボーンを入れると、動きのある可愛らしい表現になります。"
+}

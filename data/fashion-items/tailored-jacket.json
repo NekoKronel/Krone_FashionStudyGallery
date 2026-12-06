@@ -1,0 +1,75 @@
+{
+  "id": "tailored-jacket",
+  "name": "テーラードジャケット",
+  "reading": "てーらーどじゃけっと",
+  "aliases": [
+    "ブレザー",
+    "ジャケット"
+  ],
+  "summary": "背広のような襟（ラペル）を持つ、仕立てのきちんとしたジャケットです。",
+  "description": "紳士服の仕立て（テーラリング）で作られたジャケットで、下襟と上襟が段になったラペルが特徴です。スーツの上着として、またデニムなどと合わせるきれいめカジュアルとしても使われます。紺色のものはブレザーとも呼ばれます。",
+  "tags": [
+    "アウター",
+    "きれいめ",
+    "定番"
+  ],
+  "attributes": {
+    "gender": [
+      "unisex"
+    ],
+    "formality": "formal",
+    "era": "classic",
+    "level": "beginner",
+    "vrchat": true
+  },
+  "related": {
+    "styles": [
+      "kireime-casual",
+      "trad",
+      "dress-casual",
+      "mannish"
+    ],
+    "terms": [
+      "setup",
+      "tweed"
+    ],
+    "items": [],
+    "techniques": [
+      "casual-formal-balance",
+      "outer-combination"
+    ]
+  },
+  "sources": [
+    {
+      "title": "Blazer（Wikipedia英語版）",
+      "url": "https://en.wikipedia.org/wiki/Blazer",
+      "publisher": "Wikipedia",
+      "accessedAt": "2026-12-06"
+    },
+    {
+      "title": "Sport coat（Wikipedia英語版）",
+      "url": "https://en.wikipedia.org/wiki/Sport_coat",
+      "publisher": "Wikipedia",
+      "accessedAt": "2026-12-06"
+    }
+  ],
+  "createdAt": "2026-12-06",
+  "updatedAt": "2026-12-06",
+  "verification": "source-linked",
+  "kind": "item",
+  "group": "outer",
+  "usage": [
+    "Tシャツの上に羽織ってきれいめカジュアル",
+    "セットアップで着る"
+  ],
+  "similarTerms": [
+    "chester-coat"
+  ],
+  "confusingTerms": [
+    {
+      "id": "chester-coat",
+      "difference": "チェスターコートはテーラードジャケットに似た襟を持つ、丈の長いコートです。"
+    }
+  ],
+  "vrchatUsage": "ラペルの形の正確さが品質の印象を左右します。"
+}

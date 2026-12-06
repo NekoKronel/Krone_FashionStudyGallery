@@ -1,0 +1,66 @@
+{
+  "id": "cotton",
+  "name": "コットン",
+  "reading": "こっとん",
+  "aliases": [
+    "綿",
+    "木綿"
+  ],
+  "summary": "綿花から作られる天然繊維で、肌触りが良く丈夫な、もっとも身近な素材です。",
+  "description": "綿の種の周りの繊維から作られます。吸湿性が高く肌触りが良い、洗濯に強い、染色しやすいといった利点があり、Tシャツ・シャツ・デニムなど幅広い服に使われます。一方でシワになりやすく、乾きにくい面もあります。",
+  "tags": [
+    "素材",
+    "天然繊維",
+    "初心者"
+  ],
+  "attributes": {
+    "gender": [
+      "unisex"
+    ],
+    "formality": "casual",
+    "era": "modern",
+    "level": "beginner",
+    "vrchat": false
+  },
+  "related": {
+    "styles": [
+      "casual",
+      "mori-girl"
+    ],
+    "terms": [],
+    "items": [
+      "t-shirt",
+      "shirt"
+    ],
+    "techniques": [
+      "texture-unity"
+    ]
+  },
+  "sources": [
+    {
+      "title": "Cotton（Wikipedia英語版）",
+      "url": "https://en.wikipedia.org/wiki/Cotton",
+      "publisher": "Wikipedia",
+      "accessedAt": "2026-12-06"
+    }
+  ],
+  "createdAt": "2026-12-06",
+  "updatedAt": "2026-12-06",
+  "verification": "source-linked",
+  "kind": "term",
+  "group": "material",
+  "usage": [
+    "夏は通気性の良いコットンシャツ",
+    "コットン100%のTシャツ"
+  ],
+  "similarTerms": [
+    "linen"
+  ],
+  "confusingTerms": [
+    {
+      "id": "linen",
+      "difference": "リネン（麻）はさらりとして通気性が高くシワが出やすい素材、コットンは柔らかく肌なじみが良い素材です。"
+    }
+  ],
+  "vrchatUsage": "コットンは光沢の少ないマットなマテリアルで表現します。"
+}

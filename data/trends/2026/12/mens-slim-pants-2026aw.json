@@ -1,0 +1,89 @@
+{
+  "id": "mens-slim-pants-2026aw",
+  "name": "メンズの細身パンツ回帰",
+  "reading": "めんずのほそみぱんつかいき",
+  "aliases": [
+    "スリムパンツ",
+    "モダンダッフル"
+  ],
+  "summary": "メンズでは、長く続いたワイドシルエットに代わり、細身のパンツが提案されているとの報道があります（情報源が1つのため要観察）。",
+  "description": "日本のファッションメディアのメンズ2026年秋冬トレンド記事では、ワイドシルエットに代わる細身のパンツ、鮮烈なレッド、懐かしさを感じさせるニット、ダッフルコートの再解釈などが特徴として挙げられています。\n現時点では確認できた情報源が1つのため、本サイトでは「要観察」として扱っています。シルエットの大きな転換は時間をかけて広がることが多いため、今後の動向を引き続き確認します。",
+  "tags": [
+    "メンズ",
+    "2026年秋冬",
+    "シルエット",
+    "要観察"
+  ],
+  "attributes": {
+    "gender": [
+      "mens"
+    ],
+    "formality": "casual",
+    "era": "modern",
+    "level": "intermediate",
+    "vrchat": false
+  },
+  "related": {
+    "styles": [
+      "trad",
+      "kireime-casual"
+    ],
+    "terms": [
+      "tapered",
+      "tight"
+    ],
+    "items": [
+      "duffle-coat",
+      "slacks"
+    ],
+    "techniques": [
+      "volume-balance",
+      "y-line-method"
+    ]
+  },
+  "sources": [
+    {
+      "title": "26AW メンズキートレンド（FASHIONSNAP）",
+      "url": "https://www.fashionsnap.com/article/26aw-key-trend-mens/",
+      "publisher": "FASHIONSNAP",
+      "accessedAt": "2026-12-06"
+    }
+  ],
+  "createdAt": "2026-12-06",
+  "updatedAt": "2026-12-06",
+  "verification": "source-linked",
+  "kind": "trend",
+  "trendType": "item",
+  "targetMonth": "2026-12",
+  "fetchedAt": "2026-12-06",
+  "status": "watch",
+  "confidence": "low",
+  "archived": false,
+  "reasons": [
+    "ワイドシルエットの流行が長く続いた反動として、細身のシルエットが提案されているため"
+  ],
+  "features": [
+    "細身〜テーパードのパンツ",
+    "ダッフルコートの再解釈",
+    "懐かしさを感じるニット"
+  ],
+  "examples": [
+    "ダッフルコート＋細身のパンツ＋ローファー",
+    "ニット＋テーパードパンツ"
+  ],
+  "colors": [
+    {
+      "name": "レッド",
+      "hex": "#b3202a"
+    },
+    {
+      "name": "キャメル",
+      "hex": "#b58a5a"
+    },
+    {
+      "name": "ネイビー",
+      "hex": "#1f2a44"
+    }
+  ],
+  "generatedBy": "human"
+}

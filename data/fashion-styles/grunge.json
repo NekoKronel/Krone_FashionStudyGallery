@@ -1,0 +1,129 @@
+{
+  "id": "grunge",
+  "name": "グランジ",
+  "reading": "ぐらんじ",
+  "aliases": [
+    "グランジファッション"
+  ],
+  "summary": "ネルシャツや着古したデニムを無造作に重ねる、気だるくラフな雰囲気のスタイルです。",
+  "description": "「汚れた」「薄汚い」という意味の言葉に由来し、ネルシャツ、ダメージデニム、大きめのニット、ブーツなどを無造作に重ね着するスタイルです。ファッションに気を遣っていないように見える、反ファッション的な雰囲気が特徴です。",
+  "tags": [
+    "1990年代",
+    "ロック",
+    "重ね着"
+  ],
+  "attributes": {
+    "gender": [
+      "unisex"
+    ],
+    "formality": "casual",
+    "era": "modern",
+    "level": "intermediate",
+    "vrchat": false
+  },
+  "related": {
+    "styles": [],
+    "terms": [
+      "layered",
+      "denim"
+    ],
+    "items": [
+      "shirt",
+      "beanie"
+    ],
+    "techniques": [
+      "inner-showing",
+      "length-difference"
+    ]
+  },
+  "sources": [
+    {
+      "title": "Grunge fashion（Wikipedia英語版）",
+      "url": "https://en.wikipedia.org/wiki/Grunge_fashion",
+      "publisher": "Wikipedia",
+      "accessedAt": "2026-12-06"
+    },
+    {
+      "title": "Grunge（Wikipedia英語版）",
+      "url": "https://en.wikipedia.org/wiki/Grunge",
+      "publisher": "Wikipedia",
+      "accessedAt": "2026-12-06"
+    }
+  ],
+  "createdAt": "2026-12-06",
+  "updatedAt": "2026-12-06",
+  "verification": "source-linked",
+  "kind": "style",
+  "group": "subculture",
+  "history": "1990年代初頭、アメリカ・シアトルのグランジ・ロックのミュージシャンの服装から広まり、同時期にハイファッションのコレクションでも取り上げられました。",
+  "features": [
+    "ネルシャツ・ダメージデニム",
+    "大きめのサイズを無造作に重ねる",
+    "くすんだ色と着古した風合い"
+  ],
+  "silhouettes": [
+    "ゆったりしたトップス＋ストレートパンツ",
+    "重ね着によるルーズなシルエット"
+  ],
+  "colors": [
+    {
+      "name": "ボルドー",
+      "hex": "#6b2235"
+    },
+    {
+      "name": "モスグリーン",
+      "hex": "#4f5a3a"
+    },
+    {
+      "name": "ブラウン",
+      "hex": "#6b4a32"
+    },
+    {
+      "name": "ブラック",
+      "hex": "#1b1b1b"
+    },
+    {
+      "name": "ウォッシュドブルー",
+      "hex": "#7d93ad"
+    }
+  ],
+  "tops": [
+    "ネルシャツ",
+    "オーバーサイズニット",
+    "バンドTシャツ"
+  ],
+  "bottoms": [
+    "ダメージデニム",
+    "スリップドレス＋レギンス"
+  ],
+  "shoes": [
+    "ワークブーツ",
+    "ハイカットスニーカー"
+  ],
+  "accessories": [
+    "ビーニー",
+    "レザーブレスレット"
+  ],
+  "points": [
+    "あえて無造作に、でもサイズの組み合わせは意識する",
+    "色をくすませて統一感を出す"
+  ],
+  "compatible": [
+    "punk",
+    "vintage",
+    "skater"
+  ],
+  "similar": [
+    "punk",
+    "vintage"
+  ],
+  "confusing": [
+    {
+      "id": "punk",
+      "difference": "パンクは攻撃的な装飾、グランジは気だるく無造作な重ね着が特徴です。"
+    }
+  ],
+  "vrchatTips": [
+    "着古した風合いはテクスチャの色ムラや毛羽立ちで表現します"
+  ]
+}

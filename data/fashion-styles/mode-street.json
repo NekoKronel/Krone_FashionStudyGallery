@@ -1,0 +1,132 @@
+{
+  "id": "mode-street",
+  "name": "モードストリート",
+  "reading": "もーどすとりーと",
+  "aliases": [
+    "モード系ストリート",
+    "ラグジュアリーストリート"
+  ],
+  "summary": "ストリートのアイテムを、モード（ハイファッション）的な色使いや形で洗練させたスタイルです。",
+  "description": "パーカーやスニーカーといったストリートアイテムを、黒やモノトーンの配色、独特なシルエット、上質な素材で構成し、都会的でとがった印象に仕上げます。\nハイブランドのストリート化と、ストリートブランドの高級化の両方の流れから生まれた、2010年代以降を代表するスタイルの一つです。",
+  "tags": [
+    "モード",
+    "黒",
+    "モノトーン",
+    "上級者"
+  ],
+  "attributes": {
+    "gender": [
+      "unisex"
+    ],
+    "formality": "casual",
+    "era": "modern",
+    "level": "advanced",
+    "vrchat": true
+  },
+  "related": {
+    "styles": [],
+    "terms": [
+      "oversize",
+      "layered"
+    ],
+    "items": [
+      "hoodie",
+      "sneakers"
+    ],
+    "techniques": [
+      "monotone-coordinate",
+      "length-difference",
+      "texture-unity"
+    ]
+  },
+  "sources": [
+    {
+      "title": "Streetwear（Wikipedia英語版）",
+      "url": "https://en.wikipedia.org/wiki/Streetwear",
+      "publisher": "Wikipedia",
+      "accessedAt": "2026-12-06"
+    },
+    {
+      "title": "Haute couture（Wikipedia英語版）",
+      "url": "https://en.wikipedia.org/wiki/Haute_couture",
+      "publisher": "Wikipedia",
+      "accessedAt": "2026-12-06"
+    }
+  ],
+  "createdAt": "2026-12-06",
+  "updatedAt": "2026-12-06",
+  "verification": "source-linked",
+  "kind": "style",
+  "group": "street",
+  "history": "2010年代、ラグジュアリーブランドがスニーカーやパーカーを積極的に発表し、ストリートブランドとの協業も相次いだことで定着しました。",
+  "features": [
+    "モノトーン中心の配色",
+    "誇張されたシルエット（極端なオーバーサイズ、ロング丈）",
+    "ストリートアイテムを上質な素材で構成"
+  ],
+  "silhouettes": [
+    "ロング丈を重ねたIライン",
+    "ビッグトップス＋細身ボトムスのYライン"
+  ],
+  "colors": [
+    {
+      "name": "ブラック",
+      "hex": "#111111"
+    },
+    {
+      "name": "ホワイト",
+      "hex": "#f7f7f5"
+    },
+    {
+      "name": "グレー",
+      "hex": "#7a7a7a"
+    },
+    {
+      "name": "チャコール",
+      "hex": "#3a3a3a"
+    }
+  ],
+  "tops": [
+    "ロング丈Tシャツ",
+    "オーバーサイズパーカー",
+    "レザージャケット"
+  ],
+  "bottoms": [
+    "スキニーパンツ",
+    "ワイドスラックス",
+    "スウェットパンツ"
+  ],
+  "shoes": [
+    "ボリュームスニーカー",
+    "レザーブーツ"
+  ],
+  "accessories": [
+    "シルバーアクセサリー",
+    "レザーバッグ"
+  ],
+  "points": [
+    "黒を主役にして素材感の違い（レザー、コットン、ナイロン）で変化をつける",
+    "丈の長さを重ねて縦長のシルエットを作る",
+    "ロゴは控えめにして形で見せる"
+  ],
+  "compatible": [
+    "mode",
+    "street",
+    "techwear",
+    "monotone"
+  ],
+  "similar": [
+    "mode",
+    "street"
+  ],
+  "confusing": [
+    {
+      "id": "mode",
+      "difference": "モードはデザイナーの作品性やコンセプトを重視した服全般、モードストリートはそれをストリートアイテムで表現したものです。"
+    }
+  ],
+  "vrchatTips": [
+    "ロング丈の服は脚の動きで破綻しやすいため、スカート用の物理ボーンや分割を検討します",
+    "黒の素材感の違いをマテリアル（光沢・粗さ）で描き分けると高級感が出ます"
+  ]
+}

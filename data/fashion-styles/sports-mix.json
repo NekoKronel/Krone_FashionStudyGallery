@@ -1,0 +1,133 @@
+{
+  "id": "sports-mix",
+  "name": "スポーツミックス",
+  "reading": "すぽーつみっくす",
+  "aliases": [
+    "スポミックス",
+    "アスレジャー"
+  ],
+  "summary": "ジャージやスニーカーなどのスポーツウェアを、普段の服や きれいめの服と組み合わせるスタイルです。",
+  "description": "スポーツウェアの機能性やデザインを日常のコーディネートに取り入れる考え方です。トラックジャケット、ジャージパンツ、レギンス、スニーカーなどを、シャツやスカート、ジャケットなどと混ぜることで、カジュアルすぎず軽快な印象を作ります。\n英語の「アスレジャー（athletic＋leisure）」もほぼ同じ文脈で使われます。",
+  "tags": [
+    "スポーツ",
+    "ジャージ",
+    "ミックス"
+  ],
+  "attributes": {
+    "gender": [
+      "unisex"
+    ],
+    "formality": "casual",
+    "era": "modern",
+    "level": "beginner",
+    "vrchat": true
+  },
+  "related": {
+    "styles": [],
+    "terms": [
+      "hazushi"
+    ],
+    "items": [
+      "sneakers",
+      "cap"
+    ],
+    "techniques": [
+      "genre-mixing",
+      "hazushi-technique",
+      "material-mixing"
+    ]
+  },
+  "sources": [
+    {
+      "title": "Athleisure（Wikipedia英語版）",
+      "url": "https://en.wikipedia.org/wiki/Athleisure",
+      "publisher": "Wikipedia",
+      "accessedAt": "2026-12-06"
+    },
+    {
+      "title": "Tracksuit（Wikipedia英語版）",
+      "url": "https://en.wikipedia.org/wiki/Tracksuit",
+      "publisher": "Wikipedia",
+      "accessedAt": "2026-12-06"
+    }
+  ],
+  "createdAt": "2026-12-06",
+  "updatedAt": "2026-12-06",
+  "verification": "source-linked",
+  "kind": "style",
+  "group": "street",
+  "history": "1980年代のヒップホップ文化でトラックスーツが広まり、2010年代にはヨガウェアやレギンスを日常着とするアスレジャーが世界的に流行しました。",
+  "features": [
+    "ジャージ・ナイロン・スウェットなどのスポーツ素材",
+    "サイドライン（側章）やロゴ",
+    "異なるテイストとの組み合わせ（ミックス）"
+  ],
+  "silhouettes": [
+    "トップスはゆったり、ボトムスはスッキリ",
+    "ジャージパンツ＋ジャケットなどのIライン"
+  ],
+  "colors": [
+    {
+      "name": "ブラック",
+      "hex": "#1b1b1b"
+    },
+    {
+      "name": "ホワイト",
+      "hex": "#f7f7f5"
+    },
+    {
+      "name": "ネイビー",
+      "hex": "#1f2a44"
+    },
+    {
+      "name": "レッド",
+      "hex": "#c0392b"
+    },
+    {
+      "name": "グリーン",
+      "hex": "#2f8f5b"
+    }
+  ],
+  "tops": [
+    "トラックジャケット",
+    "スウェット",
+    "ロゴT"
+  ],
+  "bottoms": [
+    "ジャージパンツ",
+    "レギンス",
+    "ナイロンパンツ"
+  ],
+  "shoes": [
+    "ランニングシューズ",
+    "ハイテクスニーカー"
+  ],
+  "accessories": [
+    "キャップ",
+    "ボディバッグ",
+    "スポーツソックス"
+  ],
+  "points": [
+    "スポーツアイテムは1〜2点にして、ほかをきれいめにする",
+    "ラインの色と他のアイテムの色をそろえる",
+    "素材の光沢感（ナイロン）とマットな素材を組み合わせる"
+  ],
+  "compatible": [
+    "street",
+    "casual",
+    "kireime-casual"
+  ],
+  "similar": [
+    "street"
+  ],
+  "confusing": [
+    {
+      "id": "street",
+      "difference": "ストリートは若者文化の総称で、スポーツミックスはスポーツウェアと別テイストを「混ぜる」ことに焦点を当てたスタイルです。"
+    }
+  ],
+  "vrchatTips": [
+    "サイドラインは体のラインを強調でき、手足を長く見せる効果があります",
+    "ナイロン素材は光沢のあるマテリアルで表現できます"
+  ]
+}
