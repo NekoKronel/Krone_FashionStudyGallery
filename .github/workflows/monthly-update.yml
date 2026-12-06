@@ -1,13 +1,13 @@
-# 月次トレンド自動更新
-#   毎月1日 03:00 UTC（日本時間 12:00）に実行。手動実行も可能。
+# 月次トレンド更新（Claude API 版・手動実行のみ）
+#   現在の月次更新は Claude Code の定期タスクで行っている（docs/MONTHLY_UPDATE_TASK.md）。
+#   このワークフローは Secret ANTHROPIC_API_KEY を登録した場合にだけ使う予備の経路。
+#   定期実行させる場合は、on: に schedule: - cron: '0 3 1 * *' を戻す。
 #   収集 → 前月分アーカイブ → AI記事生成 → 検証 → 重複チェック → テスト → ビルド
 #   → ブランチ作成 → push → PR作成 → 条件をすべて満たす場合のみ自動マージ → デプロイ
 #   条件を満たさない場合はPRを開いたまま残し、人が確認する。
-name: Monthly trend update
+name: Monthly trend update (API)
 
 on:
-  schedule:
-    - cron: '0 3 1 * *'
   workflow_dispatch:
     inputs:
       target_month:

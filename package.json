@@ -16,7 +16,10 @@
     "collect": "tsx scripts/collect/collect.ts",
     "generate": "tsx scripts/generate/generate-trends.ts",
     "archive-trends": "tsx scripts/generate/archive-trends.ts",
-    "automerge-check": "tsx scripts/validate/automerge-check.ts"
+    "automerge-check": "tsx scripts/validate/automerge-check.ts",
+    "monthly:prepare": "npm run collect && npm run archive-trends",
+    "monthly:write": "tsx scripts/generate/generate-trends.ts --from-response",
+    "monthly:verify": "npm run typecheck && npm run validate && npm run duplicate-check && npm test && npm run build:site && npm run test:site && npm run check:links -- --trends --strict && npm run automerge-check"
   },
   "repository": {
     "type": "git",

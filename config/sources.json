@@ -1,5 +1,5 @@
 {
-  "$comment": "月次トレンド収集の情報源。RSS/Atomフィードのみを取得し、記事本文は取得・保存しない（タイトル・短い要約・URL・日付のみ）。取得前に各サイトの robots.txt を確認し、拒否されている場合はスキップする。利用規約で自動取得が禁止されているサイトは追加しないこと。verified=false は開発環境から到達確認できなかったフィード（初回の Actions 実行ログで確認すること）。",
+  "$comment": "月次トレンド収集の情報源。RSS/Atomフィードのみを取得し、記事本文は取得・保存しない（タイトル・短い要約・URL・日付のみ）。取得前に各サイトの robots.txt を確認し、拒否されている場合はスキップする。利用規約で自動取得が禁止されているサイトは追加しないこと。verified=true は 2026-12-06 に取得と robots.txt 許可を確認済み。fashion-press.net は robots.txt で未登録クローラーを拒否しているため対象外。",
   "userAgentToken": "FashionStudyGallery-Bot",
   "maxItemsPerFeed": 30,
   "maxAgeDays": 45,
@@ -8,16 +8,66 @@
   "minItems": 10,
   "requestIntervalMs": 1500,
   "feeds": [
-    { "id": "fashionsnap", "name": "FASHIONSNAP", "url": "https://www.fashionsnap.com/rss.xml", "lang": "ja", "topic": "fashion", "verified": false },
-    { "id": "wwdjapan", "name": "WWDJAPAN", "url": "https://www.wwdjapan.com/feed", "lang": "ja", "topic": "fashion", "verified": false },
-    { "id": "fashion-press", "name": "ファッションプレス", "url": "https://www.fashion-press.net/news/feed", "lang": "ja", "topic": "fashion", "verified": false },
-    { "id": "wwd", "name": "WWD", "url": "https://wwd.com/fashion-news/feed/", "lang": "en", "topic": "fashion", "verified": false },
-    { "id": "fashionista", "name": "Fashionista", "url": "https://fashionista.com/feed", "lang": "en", "topic": "fashion", "verified": false },
-    { "id": "fashionunited", "name": "FashionUnited", "url": "https://fashionunited.com/rss/news", "lang": "en", "topic": "fashion", "verified": false },
-    { "id": "moguravr", "name": "MoguraVR", "url": "https://www.moguravr.com/feed/", "lang": "ja", "topic": "vrchat", "verified": false }
+    {
+      "id": "fashionsnap",
+      "name": "FASHIONSNAP",
+      "url": "https://www.fashionsnap.com/rss.xml",
+      "lang": "ja",
+      "topic": "fashion",
+      "verified": true
+    },
+    {
+      "id": "wwdjapan",
+      "name": "WWDJAPAN",
+      "url": "https://www.wwdjapan.com/feed",
+      "lang": "ja",
+      "topic": "fashion",
+      "verified": true
+    },
+    {
+      "id": "wwd",
+      "name": "WWD",
+      "url": "https://wwd.com/fashion-news/feed/",
+      "lang": "en",
+      "topic": "fashion",
+      "verified": true
+    },
+    {
+      "id": "fashionista",
+      "name": "Fashionista",
+      "url": "https://fashionista.com/feed",
+      "lang": "en",
+      "topic": "fashion",
+      "verified": true
+    },
+    {
+      "id": "fashionunited",
+      "name": "FashionUnited",
+      "url": "https://fashionunited.com/rss-news",
+      "lang": "en",
+      "topic": "fashion",
+      "verified": true
+    },
+    {
+      "id": "moguravr",
+      "name": "MoguraVR",
+      "url": "https://www.moguravr.com/feed/",
+      "lang": "ja",
+      "topic": "vrchat",
+      "verified": true
+    }
   ],
   "allowedSourceDomains": [
-    "fashionsnap.com", "wwdjapan.com", "fashion-press.net", "wwd.com", "fashionista.com",
-    "fashionunited.com", "moguravr.com", "pantone.com", "vogue.com", "vogue.co.jp", "elle.com", "harpersbazaar.com"
+    "fashionsnap.com",
+    "wwdjapan.com",
+    "wwd.com",
+    "fashionista.com",
+    "fashionunited.com",
+    "moguravr.com",
+    "pantone.com",
+    "vogue.com",
+    "vogue.co.jp",
+    "elle.com",
+    "harpersbazaar.com"
   ]
 }
