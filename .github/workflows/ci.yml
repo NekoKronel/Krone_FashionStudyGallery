@@ -1,0 +1,42 @@
+# プルリクエスト・作業ブランチへのpush時の検証（デプロイはしない）
+name: CI
+
+on:
+  pull_request:
+  push:
+    branches-ignore: [main]
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: ci-${{ github.ref }}
+  cancel-in-progress: true
+
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+          cache: npm
+      - run: npm ci
+      - name: 型チェック
+        run: npm run typecheck
+      - name: データ検証
+        run: npm run validate
+      - name: 重複チェック
+        run: npm run duplicate-check
+      - name: ユニットテスト
+        run: npm test
+      - name: ビルド
+        run: npm run build:site
+      - name: ビルド成果物のスモークテスト（サイト内リンク切れ含む）
+        run: npm run test:site
+      - name: トレンド出典のリンクチェック（警告のみ）
+        run: npm run check:links -- --trends
+        continue-on-error: true

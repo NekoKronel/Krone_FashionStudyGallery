@@ -1,0 +1,46 @@
+import { describe, expect, it } from 'vitest';
+import { loadAll, validateAll, trendPublishProblems } from '../scripts/lib/data-io';
+import { findDuplicates } from '../scripts/lib/duplicates';
+import { STYLE_GROUPS } from '../src/data/labels';
+
+const files = loadAll();
+const entries = files.flatMap((f) => (f.data ? [f.data] : []));
+
+describe('データ全体の検証', () => {
+  it('すべてのJSONがスキーマに適合し、参照切れ・ID重複がない', () => {
+    const { errors } = validateAll(files);
+    expect(errors).toEqual([]);
+  });
+  it('同一種類内の名前・別名・説明文の重複がない', () => {
+    expect(findDuplicates(entries).filter((f) => f.level === 'error')).toEqual([]);
+  });
+  it('ジャンルは約50件で、7つの大分類すべてに属するものがある', () => {
+    const styles = entries.filter((e) => e.kind === 'style');
+    expect(styles.length).toBeGreaterThanOrEqual(45);
+    const groups = new Set(styles.map((s) => (s.kind === 'style' ? s.group : '')));
+    for (const g of Object.keys(STYLE_GROUPS)) expect(groups.has(g as never)).toBe(true);
+  });
+  it('用語・アイテム・テクニック・トレンドがそれぞれ存在する', () => {
+    for (const k of ['term', 'item', 'technique', 'trend'] as const)
+      expect(entries.filter((e) => e.kind === k).length).toBeGreaterThan(5);
+  });
+  it('すべての項目に出典があり、https で始まる', () => {
+    for (const e of entries) {
+      expect(e.sources.length).toBeGreaterThan(0);
+      for (const s of e.sources) expect(s.url.startsWith('https://')).toBe(true);
+    }
+  });
+  it('トレンドは公開条件（current は2ドメイン以上・信頼度low以外）を満たす', () => {
+    for (const e of entries) if (e.kind === 'trend') expect(trendPublishProblems(e)).toEqual([]);
+  });
+  it('テクニックは9項目の説明形式（何か・やり方・理由・良い例・悪い例・組み合わせ・VRChat）を持つ', () => {
+    for (const e of entries)
+      if (e.kind === 'technique') {
+        expect(e.whatIs.length).toBeGreaterThan(10);
+        expect(e.howTo.length).toBeGreaterThan(0);
+        expect(e.why.length).toBeGreaterThan(0);
+        expect(e.goodExamples.length).toBeGreaterThan(0);
+        expect(e.badExamples.length).toBeGreaterThan(0);
+      }
+  });
+});

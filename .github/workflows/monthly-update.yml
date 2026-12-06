@@ -1,0 +1,158 @@
+# 月次トレンド自動更新
+#   毎月1日 03:00 UTC（日本時間 12:00）に実行。手動実行も可能。
+#   収集 → 前月分アーカイブ → AI記事生成 → 検証 → 重複チェック → テスト → ビルド
+#   → ブランチ作成 → push → PR作成 → 条件をすべて満たす場合のみ自動マージ → デプロイ
+#   条件を満たさない場合はPRを開いたまま残し、人が確認する。
+name: Monthly trend update
+
+on:
+  schedule:
+    - cron: '0 3 1 * *'
+  workflow_dispatch:
+    inputs:
+      target_month:
+        description: '対象年月（YYYY-MM）。空欄なら実行月'
+        required: false
+        default: ''
+      auto_merge:
+        description: '条件を満たした場合に自動マージする'
+        type: boolean
+        default: true
+
+permissions: {}
+
+concurrency:
+  group: monthly-update
+  cancel-in-progress: false
+
+jobs:
+  update:
+    runs-on: ubuntu-latest
+    timeout-minutes: 40
+    permissions:
+      contents: write       # ブランチの push・マージ
+      pull-requests: write  # PR の作成・マージ
+      actions: write        # マージ後に deploy.yml を起動（GITHUB_TOKEN による push ではワークフローが起動しないため）
+    env:
+      TARGET_MONTH: ${{ inputs.target_month }}
+      GH_TOKEN: ${{ secrets.AUTOMATION_TOKEN || github.token }}
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+          cache: npm
+      - run: npm ci
+
+      - name: 対象月の決定
+        id: month
+        run: |
+          month="${TARGET_MONTH:-$(date -u +%Y-%m)}"
+          if ! [[ "$month" =~ ^[0-9]{4}-(0[1-9]|1[0-2])$ ]]; then echo "不正な対象年月: $month"; exit 1; fi
+          echo "TARGET_MONTH=$month" >> "$GITHUB_ENV"
+          echo "month=$month" >> "$GITHUB_OUTPUT"
+          echo "branch=auto/trends-$month-${GITHUB_RUN_ID}" >> "$GITHUB_OUTPUT"
+
+      - name: 情報収集（RSS・robots.txt 遵守）
+        run: npm run collect
+
+      - name: 前月以前のトレンドをアーカイブ
+        run: npm run archive-trends
+
+      - name: AIによるトレンド記事生成
+        env:
+          ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
+        run: npm run generate
+
+      - name: 検証（型・データ・重複・テスト・ビルド・スモーク）
+        id: checks
+        continue-on-error: true
+        run: |
+          set -euo pipefail
+          npm run typecheck
+          npm run validate
+          npm run duplicate-check
+          npm test
+          npm run build:site
+          npm run test:site
+
+      - name: 出典リンクチェック（新規トレンド・厳格）
+        id: links
+        continue-on-error: true
+        run: npm run check:links -- --trends --strict
+
+      - name: ブランチ作成・コミット・push
+        id: commit
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git switch -c "${{ steps.month.outputs.branch }}"
+          git add data/trends
+          if git diff --cached --quiet; then
+            echo "変更がないため終了します"
+            echo "changed=false" >> "$GITHUB_OUTPUT"
+            exit 0
+          fi
+          git commit -m "トレンド自動更新: ${TARGET_MONTH}"
+          git push -u origin "${{ steps.month.outputs.branch }}"
+          echo "changed=true" >> "$GITHUB_OUTPUT"
+
+      - name: 自動マージ条件（差分ポリシー）の判定
+        id: policy
+        if: steps.commit.outputs.changed == 'true'
+        continue-on-error: true
+        env:
+          BASE_REF: origin/${{ github.event.repository.default_branch }}
+        run: npm run automerge-check
+
+      - name: PR 作成
+        id: pr
+        if: steps.commit.outputs.changed == 'true'
+        run: |
+          {
+            cat "scripts/.out/generate-report-${TARGET_MONTH}.md"
+            echo
+            echo "## 自動検証の結果"
+            echo "| 項目 | 結果 |"
+            echo "|---|---|"
+            echo "| 型・データ検証・重複チェック・テスト・ビルド | ${{ steps.checks.outcome }} |"
+            echo "| 出典リンクチェック | ${{ steps.links.outcome }} |"
+            echo "| 差分ポリシー（data/trends のみ・削除なし等） | ${{ steps.policy.outcome }} |"
+            echo
+            echo "実行ログ: ${GITHUB_SERVER_URL}/${GITHUB_REPOSITORY}/actions/runs/${GITHUB_RUN_ID}"
+          } > pr-body.md
+          url=$(gh pr create --base "${{ github.event.repository.default_branch }}" \
+            --head "${{ steps.month.outputs.branch }}" \
+            --title "トレンド自動更新: ${TARGET_MONTH}" --body-file pr-body.md)
+          echo "url=$url" >> "$GITHUB_OUTPUT"
+          echo "PR: $url" >> "$GITHUB_STEP_SUMMARY"
+
+      - name: 自動マージ（全条件を満たす場合のみ）
+        id: merge
+        if: >-
+          steps.commit.outputs.changed == 'true' &&
+          steps.checks.outcome == 'success' &&
+          steps.links.outcome == 'success' &&
+          steps.policy.outcome == 'success' &&
+          (github.event_name == 'schedule' || inputs.auto_merge)
+        run: |
+          gh pr merge "${{ steps.pr.outputs.url }}" --squash --delete-branch
+          echo "merged=true" >> "$GITHUB_OUTPUT"
+
+      - name: 自動マージしなかった理由をPRに記録
+        if: always() && steps.pr.outputs.url != '' && steps.merge.outcome != 'success'
+        run: |
+          gh pr comment "${{ steps.pr.outputs.url }}" --body "自動マージ条件を満たさなかったため、PRを開いたままにしています。上の「自動検証の結果」と実行ログを確認し、問題がなければ手動でマージしてください（マージ後に自動でデプロイされます）。"
+          echo "自動マージしませんでした（人による確認待ち）" >> "$GITHUB_STEP_SUMMARY"
+
+      - name: デプロイの起動
+        # GITHUB_TOKEN でのマージは push イベントを発生させないため、明示的に deploy.yml を起動する
+        # （AUTOMATION_TOKEN を使っている場合はマージ時の push で deploy.yml が起動するので不要）
+        if: steps.merge.outputs.merged == 'true'
+        env:
+          HAS_PAT: ${{ secrets.AUTOMATION_TOKEN != '' }}
+        run: |
+          if [ "$HAS_PAT" = "true" ]; then echo "push イベントでデプロイされます"; exit 0; fi
+          gh workflow run deploy.yml --ref "${{ github.event.repository.default_branch }}"

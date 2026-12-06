@@ -25,7 +25,9 @@ export const OUT_DIR = path.join(process.cwd(), 'scripts', '.out');
 export const loadSourcesConfig = (): SourcesConfig => JSON.parse(fs.readFileSync(path.join(process.cwd(), 'config', 'sources.json'), 'utf8'));
 
 export function currentTargetMonth(now = new Date()) {
-  return process.env.TARGET_MONTH || now.toISOString().slice(0, 7);
+  const m = process.env.TARGET_MONTH || now.toISOString().slice(0, 7);
+  if (!/^\d{4}-(0[1-9]|1[0-2])$/.test(m)) throw new Error(`TARGET_MONTH は YYYY-MM 形式で指定してください: ${m}`);
+  return m;
 }
 
 /** HTMLタグ・実体参照を除去して短く切り詰める（本文の転載にならないよう要約の先頭だけ） */
