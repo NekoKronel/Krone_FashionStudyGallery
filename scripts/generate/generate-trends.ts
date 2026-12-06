@@ -1,6 +1,6 @@
 // 月次トレンド記事の生成（Claude API）
 //   必要な環境変数: ANTHROPIC_API_KEY（GitHub Secrets から渡す。コード・ログに出力しない）
-//   任意: TARGET_MONTH=YYYY-MM / MAX_TRENDS（既定8） / TREND_MODEL（既定 claude-opus-5-5）
+//   任意: TARGET_MONTH=YYYY-MM / MAX_TRENDS（既定8） / TREND_MODEL（既定値は下の MODEL 定数）
 //   入力: scripts/.out/collected-YYYY-MM.json（npm run collect の出力）
 //   出力: data/trends/YYYY/MM/<id>.json と scripts/.out/generate-report-YYYY-MM.md
 //   --from-response <file> を付けるとAPIを呼ばず、保存済みの応答JSONから生成する（検証用）
