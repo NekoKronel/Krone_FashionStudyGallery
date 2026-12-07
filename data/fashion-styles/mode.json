@@ -41,20 +41,20 @@
   },
   "sources": [
     {
-      "title": "Haute couture（Wikipedia英語版）",
-      "url": "https://en.wikipedia.org/wiki/Haute_couture",
+      "title": "オートクチュール（Wikipedia日本語版）",
+      "url": "https://ja.wikipedia.org/wiki/%E3%82%AA%E3%83%BC%E3%83%88%E3%82%AF%E3%83%81%E3%83%A5%E3%83%BC%E3%83%AB",
       "publisher": "Wikipedia",
-      "accessedAt": "2026-12-06"
+      "accessedAt": "2026-12-07"
     },
     {
-      "title": "Japanese fashion（Wikipedia英語版）",
-      "url": "https://en.wikipedia.org/wiki/Japanese_fashion",
+      "title": "日本のストリートファッション（Wikipedia日本語版）",
+      "url": "https://ja.wikipedia.org/wiki/%E6%97%A5%E6%9C%AC%E3%81%AE%E3%82%B9%E3%83%88%E3%83%AA%E3%83%BC%E3%83%88%E3%83%95%E3%82%A1%E3%83%83%E3%82%B7%E3%83%A7%E3%83%B3",
       "publisher": "Wikipedia",
-      "accessedAt": "2026-12-06"
+      "accessedAt": "2026-12-07"
     }
   ],
   "createdAt": "2026-12-06",
-  "updatedAt": "2026-12-06",
+  "updatedAt": "2026-12-07",
   "verification": "source-linked",
   "kind": "style",
   "group": "mode",

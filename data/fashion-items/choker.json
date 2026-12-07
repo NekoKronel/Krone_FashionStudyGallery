@@ -37,14 +37,14 @@
   },
   "sources": [
     {
-      "title": "Choker（Wikipedia英語版）",
-      "url": "https://en.wikipedia.org/wiki/Choker",
+      "title": "首輪（Wikipedia日本語版）",
+      "url": "https://ja.wikipedia.org/wiki/%E9%A6%96%E8%BC%AA",
       "publisher": "Wikipedia",
-      "accessedAt": "2026-12-06"
+      "accessedAt": "2026-12-07"
     }
   ],
   "createdAt": "2026-12-06",
-  "updatedAt": "2026-12-06",
+  "updatedAt": "2026-12-07",
   "verification": "source-linked",
   "kind": "item",
   "group": "accessory",

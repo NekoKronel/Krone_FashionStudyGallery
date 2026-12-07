@@ -40,20 +40,20 @@
   },
   "sources": [
     {
-      "title": "Shirt（Wikipedia英語版）",
-      "url": "https://en.wikipedia.org/wiki/Shirt",
+      "title": "シャツ（Wikipedia日本語版）",
+      "url": "https://ja.wikipedia.org/wiki/%E3%82%B7%E3%83%A3%E3%83%84",
       "publisher": "Wikipedia",
-      "accessedAt": "2026-12-06"
+      "accessedAt": "2026-12-07"
     },
     {
-      "title": "Dress shirt（Wikipedia英語版）",
-      "url": "https://en.wikipedia.org/wiki/Dress_shirt",
+      "title": "ワイシャツ（Wikipedia日本語版）",
+      "url": "https://ja.wikipedia.org/wiki/%E3%83%AF%E3%82%A4%E3%82%B7%E3%83%A3%E3%83%84",
       "publisher": "Wikipedia",
-      "accessedAt": "2026-12-06"
+      "accessedAt": "2026-12-07"
     }
   ],
   "createdAt": "2026-12-06",
-  "updatedAt": "2026-12-06",
+  "updatedAt": "2026-12-07",
   "verification": "source-linked",
   "kind": "item",
   "group": "tops",

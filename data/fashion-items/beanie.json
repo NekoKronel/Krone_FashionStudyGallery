@@ -39,20 +39,14 @@
   },
   "sources": [
     {
-      "title": "Beanie (North America)（Wikipedia英語版）",
-      "url": "https://en.wikipedia.org/wiki/Beanie_(North_America)",
+      "title": "ニット帽（Wikipedia日本語版）",
+      "url": "https://ja.wikipedia.org/wiki/%E3%83%8B%E3%83%83%E3%83%88%E5%B8%BD",
       "publisher": "Wikipedia",
-      "accessedAt": "2026-12-06"
-    },
-    {
-      "title": "Knit cap（Wikipedia英語版）",
-      "url": "https://en.wikipedia.org/wiki/Knit_cap",
-      "publisher": "Wikipedia",
-      "accessedAt": "2026-12-06"
+      "accessedAt": "2026-12-07"
     }
   ],
   "createdAt": "2026-12-06",
-  "updatedAt": "2026-12-06",
+  "updatedAt": "2026-12-07",
   "verification": "source-linked",
   "kind": "item",
   "group": "hat",

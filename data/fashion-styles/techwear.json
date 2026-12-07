@@ -41,20 +41,14 @@
   },
   "sources": [
     {
-      "title": "Techwear（Wikipedia英語版）",
-      "url": "https://en.wikipedia.org/wiki/Techwear",
+      "title": "ゴアテックス（Wikipedia日本語版）",
+      "url": "https://ja.wikipedia.org/wiki/%E3%82%B4%E3%82%A2%E3%83%86%E3%83%83%E3%82%AF%E3%82%B9",
       "publisher": "Wikipedia",
-      "accessedAt": "2026-12-06"
-    },
-    {
-      "title": "Gore-Tex（Wikipedia英語版）",
-      "url": "https://en.wikipedia.org/wiki/Gore-Tex",
-      "publisher": "Wikipedia",
-      "accessedAt": "2026-12-06"
+      "accessedAt": "2026-12-07"
     }
   ],
   "createdAt": "2026-12-06",
-  "updatedAt": "2026-12-06",
+  "updatedAt": "2026-12-07",
   "verification": "source-linked",
   "kind": "style",
   "group": "street",

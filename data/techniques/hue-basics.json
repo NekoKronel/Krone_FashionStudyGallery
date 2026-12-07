@@ -40,26 +40,26 @@
   },
   "sources": [
     {
-      "title": "Color wheel（Wikipedia英語版）",
-      "url": "https://en.wikipedia.org/wiki/Color_wheel",
+      "title": "色相（Wikipedia日本語版）",
+      "url": "https://ja.wikipedia.org/wiki/%E8%89%B2%E7%9B%B8#%E8%89%B2%E7%9B%B8%E7%92%B0",
       "publisher": "Wikipedia",
-      "accessedAt": "2026-12-06"
+      "accessedAt": "2026-12-07"
     },
     {
-      "title": "Hue（Wikipedia英語版）",
-      "url": "https://en.wikipedia.org/wiki/Hue",
+      "title": "色相（Wikipedia日本語版）",
+      "url": "https://ja.wikipedia.org/wiki/%E8%89%B2%E7%9B%B8",
       "publisher": "Wikipedia",
-      "accessedAt": "2026-12-06"
+      "accessedAt": "2026-12-07"
     },
     {
-      "title": "Colorfulness（Wikipedia英語版）",
-      "url": "https://en.wikipedia.org/wiki/Colorfulness",
+      "title": "彩度（Wikipedia日本語版）",
+      "url": "https://ja.wikipedia.org/wiki/%E5%BD%A9%E5%BA%A6",
       "publisher": "Wikipedia",
-      "accessedAt": "2026-12-06"
+      "accessedAt": "2026-12-07"
     }
   ],
   "createdAt": "2026-12-06",
-  "updatedAt": "2026-12-06",
+  "updatedAt": "2026-12-07",
   "verification": "source-linked",
   "diagram": "color-wheel",
   "kind": "technique",

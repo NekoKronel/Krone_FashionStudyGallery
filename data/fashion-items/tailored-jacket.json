@@ -41,20 +41,20 @@
   },
   "sources": [
     {
-      "title": "Blazer（Wikipedia英語版）",
-      "url": "https://en.wikipedia.org/wiki/Blazer",
+      "title": "ブレザー（Wikipedia日本語版）",
+      "url": "https://ja.wikipedia.org/wiki/%E3%83%96%E3%83%AC%E3%82%B6%E3%83%BC",
       "publisher": "Wikipedia",
-      "accessedAt": "2026-12-06"
+      "accessedAt": "2026-12-07"
     },
     {
-      "title": "Sport coat（Wikipedia英語版）",
-      "url": "https://en.wikipedia.org/wiki/Sport_coat",
+      "title": "スポーツジャケット（Wikipedia日本語版）",
+      "url": "https://ja.wikipedia.org/wiki/%E3%82%B9%E3%83%9D%E3%83%BC%E3%83%84%E3%82%B8%E3%83%A3%E3%82%B1%E3%83%83%E3%83%88",
       "publisher": "Wikipedia",
-      "accessedAt": "2026-12-06"
+      "accessedAt": "2026-12-07"
     }
   ],
   "createdAt": "2026-12-06",
-  "updatedAt": "2026-12-06",
+  "updatedAt": "2026-12-07",
   "verification": "source-linked",
   "kind": "item",
   "group": "outer",

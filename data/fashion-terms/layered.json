@@ -40,14 +40,14 @@
   },
   "sources": [
     {
-      "title": "Layered clothing（Wikipedia英語版）",
-      "url": "https://en.wikipedia.org/wiki/Layered_clothing",
+      "title": "重ね着（Wikipedia日本語版）",
+      "url": "https://ja.wikipedia.org/wiki/%E9%87%8D%E3%81%AD%E7%9D%80",
       "publisher": "Wikipedia",
-      "accessedAt": "2026-12-06"
+      "accessedAt": "2026-12-07"
     }
   ],
   "createdAt": "2026-12-06",
-  "updatedAt": "2026-12-06",
+  "updatedAt": "2026-12-07",
   "verification": "source-linked",
   "diagram": "layer",
   "kind": "term",

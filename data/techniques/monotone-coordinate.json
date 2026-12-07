@@ -42,20 +42,20 @@
   },
   "sources": [
     {
-      "title": "Monochrome（Wikipedia英語版）",
-      "url": "https://en.wikipedia.org/wiki/Monochrome",
+      "title": "モノクローム（Wikipedia日本語版）",
+      "url": "https://ja.wikipedia.org/wiki/%E3%83%A2%E3%83%8E%E3%82%AF%E3%83%AD%E3%83%BC%E3%83%A0",
       "publisher": "Wikipedia",
-      "accessedAt": "2026-12-06"
+      "accessedAt": "2026-12-07"
     },
     {
-      "title": "Achromatic color（Wikipedia英語版）",
-      "url": "https://en.wikipedia.org/wiki/Achromatic_color",
+      "title": "無彩色（Wikipedia日本語版）",
+      "url": "https://ja.wikipedia.org/wiki/%E7%84%A1%E5%BD%A9%E8%89%B2",
       "publisher": "Wikipedia",
-      "accessedAt": "2026-12-06"
+      "accessedAt": "2026-12-07"
     }
   ],
   "createdAt": "2026-12-06",
-  "updatedAt": "2026-12-06",
+  "updatedAt": "2026-12-07",
   "verification": "source-linked",
   "kind": "technique",
   "group": "color",

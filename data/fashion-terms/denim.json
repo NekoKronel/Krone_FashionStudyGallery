@@ -37,14 +37,14 @@
   },
   "sources": [
     {
-      "title": "Denim（Wikipedia英語版）",
-      "url": "https://en.wikipedia.org/wiki/Denim",
+      "title": "デニム（Wikipedia日本語版）",
+      "url": "https://ja.wikipedia.org/wiki/%E3%83%87%E3%83%8B%E3%83%A0",
       "publisher": "Wikipedia",
-      "accessedAt": "2026-12-06"
+      "accessedAt": "2026-12-07"
     }
   ],
   "createdAt": "2026-12-06",
-  "updatedAt": "2026-12-06",
+  "updatedAt": "2026-12-07",
   "verification": "source-linked",
   "kind": "term",
   "group": "material",

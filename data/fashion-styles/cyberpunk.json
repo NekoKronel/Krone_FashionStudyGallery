@@ -38,20 +38,20 @@
   },
   "sources": [
     {
-      "title": "Cyberpunk（Wikipedia英語版）",
-      "url": "https://en.wikipedia.org/wiki/Cyberpunk",
+      "title": "サイバーパンク（Wikipedia日本語版）",
+      "url": "https://ja.wikipedia.org/wiki/%E3%82%B5%E3%82%A4%E3%83%90%E3%83%BC%E3%83%91%E3%83%B3%E3%82%AF",
       "publisher": "Wikipedia",
-      "accessedAt": "2026-12-06"
+      "accessedAt": "2026-12-07"
     },
     {
-      "title": "Cyberpunk derivatives（Wikipedia英語版）",
-      "url": "https://en.wikipedia.org/wiki/Cyberpunk_derivatives",
+      "title": "サイバーパンクからの派生（Wikipedia日本語版）",
+      "url": "https://ja.wikipedia.org/wiki/%E3%82%B5%E3%82%A4%E3%83%90%E3%83%BC%E3%83%91%E3%83%B3%E3%82%AF%E3%81%8B%E3%82%89%E3%81%AE%E6%B4%BE%E7%94%9F",
       "publisher": "Wikipedia",
-      "accessedAt": "2026-12-06"
+      "accessedAt": "2026-12-07"
     }
   ],
   "createdAt": "2026-12-06",
-  "updatedAt": "2026-12-06",
+  "updatedAt": "2026-12-07",
   "verification": "source-linked",
   "kind": "style",
   "group": "subculture",

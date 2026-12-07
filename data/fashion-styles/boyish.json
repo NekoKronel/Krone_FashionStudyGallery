@@ -35,14 +35,14 @@
   },
   "sources": [
     {
-      "title": "Tomboy（Wikipedia英語版）",
-      "url": "https://en.wikipedia.org/wiki/Tomboy",
+      "title": "お転婆（Wikipedia日本語版）",
+      "url": "https://ja.wikipedia.org/wiki/%E3%81%8A%E8%BB%A2%E5%A9%86",
       "publisher": "Wikipedia",
-      "accessedAt": "2026-12-06"
+      "accessedAt": "2026-12-07"
     }
   ],
   "createdAt": "2026-12-06",
-  "updatedAt": "2026-12-06",
+  "updatedAt": "2026-12-07",
   "verification": "source-linked",
   "kind": "style",
   "group": "gender",

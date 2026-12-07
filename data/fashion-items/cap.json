@@ -39,14 +39,14 @@
   },
   "sources": [
     {
-      "title": "Baseball cap（Wikipedia英語版）",
-      "url": "https://en.wikipedia.org/wiki/Baseball_cap",
+      "title": "野球帽（Wikipedia日本語版）",
+      "url": "https://ja.wikipedia.org/wiki/%E9%87%8E%E7%90%83%E5%B8%BD",
       "publisher": "Wikipedia",
-      "accessedAt": "2026-12-06"
+      "accessedAt": "2026-12-07"
     }
   ],
   "createdAt": "2026-12-06",
-  "updatedAt": "2026-12-06",
+  "updatedAt": "2026-12-07",
   "verification": "source-linked",
   "kind": "item",
   "group": "hat",

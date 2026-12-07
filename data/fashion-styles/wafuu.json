@@ -39,16 +39,16 @@
   },
   "sources": [
     {
-      "title": "Kimono（Wikipedia英語版）",
-      "url": "https://en.wikipedia.org/wiki/Kimono",
+      "title": "和服（Wikipedia日本語版）",
+      "url": "https://ja.wikipedia.org/wiki/%E5%92%8C%E6%9C%8D",
       "publisher": "Wikipedia",
-      "accessedAt": "2026-12-06"
+      "accessedAt": "2026-12-07"
     },
     {
-      "title": "Hakama（Wikipedia英語版）",
-      "url": "https://en.wikipedia.org/wiki/Hakama",
+      "title": "袴（Wikipedia日本語版）",
+      "url": "https://ja.wikipedia.org/wiki/%E8%A2%B4",
       "publisher": "Wikipedia",
-      "accessedAt": "2026-12-06"
+      "accessedAt": "2026-12-07"
     },
     {
       "title": "着物（Wikipedia日本語版）",
@@ -58,7 +58,7 @@
     }
   ],
   "createdAt": "2026-12-06",
-  "updatedAt": "2026-12-06",
+  "updatedAt": "2026-12-07",
   "verification": "source-linked",
   "kind": "style",
   "group": "fantasy",

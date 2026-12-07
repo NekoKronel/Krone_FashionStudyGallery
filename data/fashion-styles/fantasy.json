@@ -41,20 +41,20 @@
   },
   "sources": [
     {
-      "title": "Fantasy（Wikipedia英語版）",
-      "url": "https://en.wikipedia.org/wiki/Fantasy",
+      "title": "ファンタジー（Wikipedia日本語版）",
+      "url": "https://ja.wikipedia.org/wiki/%E3%83%95%E3%82%A1%E3%83%B3%E3%82%BF%E3%82%B8%E3%83%BC",
       "publisher": "Wikipedia",
-      "accessedAt": "2026-12-06"
+      "accessedAt": "2026-12-07"
     },
     {
-      "title": "Cosplay（Wikipedia英語版）",
-      "url": "https://en.wikipedia.org/wiki/Cosplay",
+      "title": "コスプレ（Wikipedia日本語版）",
+      "url": "https://ja.wikipedia.org/wiki/%E3%82%B3%E3%82%B9%E3%83%97%E3%83%AC",
       "publisher": "Wikipedia",
-      "accessedAt": "2026-12-06"
+      "accessedAt": "2026-12-07"
     }
   ],
   "createdAt": "2026-12-06",
-  "updatedAt": "2026-12-06",
+  "updatedAt": "2026-12-07",
   "verification": "source-linked",
   "kind": "style",
   "group": "fantasy",

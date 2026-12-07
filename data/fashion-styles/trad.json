@@ -42,20 +42,20 @@
   },
   "sources": [
     {
-      "title": "Ivy League (clothes)（Wikipedia英語版）",
-      "url": "https://en.wikipedia.org/wiki/Ivy_League_(clothes)",
+      "title": "アイビールック（Wikipedia日本語版）",
+      "url": "https://ja.wikipedia.org/wiki/%E3%82%A2%E3%82%A4%E3%83%93%E3%83%BC%E3%83%AB%E3%83%83%E3%82%AF",
       "publisher": "Wikipedia",
-      "accessedAt": "2026-12-06"
+      "accessedAt": "2026-12-07"
     },
     {
-      "title": "Tweed (cloth)（Wikipedia英語版）",
-      "url": "https://en.wikipedia.org/wiki/Tweed_(cloth)",
+      "title": "ツイード（Wikipedia日本語版）",
+      "url": "https://ja.wikipedia.org/wiki/%E3%83%84%E3%82%A4%E3%83%BC%E3%83%89",
       "publisher": "Wikipedia",
-      "accessedAt": "2026-12-06"
+      "accessedAt": "2026-12-07"
     }
   ],
   "createdAt": "2026-12-06",
-  "updatedAt": "2026-12-06",
+  "updatedAt": "2026-12-07",
   "verification": "source-linked",
   "kind": "style",
   "group": "casual",

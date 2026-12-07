@@ -36,26 +36,26 @@
   },
   "sources": [
     {
-      "title": "Lightness（Wikipedia英語版）",
-      "url": "https://en.wikipedia.org/wiki/Lightness",
+      "title": "明度（Wikipedia日本語版）",
+      "url": "https://ja.wikipedia.org/wiki/%E6%98%8E%E5%BA%A6",
       "publisher": "Wikipedia",
-      "accessedAt": "2026-12-06"
+      "accessedAt": "2026-12-07"
     },
     {
-      "title": "Colorfulness（Wikipedia英語版）",
-      "url": "https://en.wikipedia.org/wiki/Colorfulness",
+      "title": "彩度（Wikipedia日本語版）",
+      "url": "https://ja.wikipedia.org/wiki/%E5%BD%A9%E5%BA%A6",
       "publisher": "Wikipedia",
-      "accessedAt": "2026-12-06"
+      "accessedAt": "2026-12-07"
     },
     {
-      "title": "Tints and shades（Wikipedia英語版）",
-      "url": "https://en.wikipedia.org/wiki/Tints_and_shades",
+      "title": "色調（Wikipedia日本語版）",
+      "url": "https://ja.wikipedia.org/wiki/%E8%89%B2%E8%AA%BF",
       "publisher": "Wikipedia",
-      "accessedAt": "2026-12-06"
+      "accessedAt": "2026-12-07"
     }
   ],
   "createdAt": "2026-12-06",
-  "updatedAt": "2026-12-06",
+  "updatedAt": "2026-12-07",
   "verification": "source-linked",
   "kind": "technique",
   "group": "color",

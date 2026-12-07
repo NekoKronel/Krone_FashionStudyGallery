@@ -38,14 +38,14 @@
   },
   "sources": [
     {
-      "title": "Satin（Wikipedia英語版）",
-      "url": "https://en.wikipedia.org/wiki/Satin",
+      "title": "本しゅす（Wikipedia日本語版）",
+      "url": "https://ja.wikipedia.org/wiki/%E6%9C%AC%E3%81%97%E3%82%85%E3%81%99",
       "publisher": "Wikipedia",
-      "accessedAt": "2026-12-06"
+      "accessedAt": "2026-12-07"
     }
   ],
   "createdAt": "2026-12-06",
-  "updatedAt": "2026-12-06",
+  "updatedAt": "2026-12-07",
   "verification": "source-linked",
   "kind": "term",
   "group": "material",

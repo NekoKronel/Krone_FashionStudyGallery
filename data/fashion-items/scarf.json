@@ -40,14 +40,14 @@
   },
   "sources": [
     {
-      "title": "Scarf（Wikipedia英語版）",
-      "url": "https://en.wikipedia.org/wiki/Scarf",
+      "title": "スカーフ（Wikipedia日本語版）",
+      "url": "https://ja.wikipedia.org/wiki/%E3%82%B9%E3%82%AB%E3%83%BC%E3%83%95",
       "publisher": "Wikipedia",
-      "accessedAt": "2026-12-06"
+      "accessedAt": "2026-12-07"
     }
   ],
   "createdAt": "2026-12-06",
-  "updatedAt": "2026-12-06",
+  "updatedAt": "2026-12-07",
   "verification": "source-linked",
   "kind": "item",
   "group": "accessory",

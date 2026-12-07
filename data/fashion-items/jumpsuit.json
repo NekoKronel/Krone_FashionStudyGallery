@@ -37,20 +37,20 @@
   },
   "sources": [
     {
-      "title": "Jumpsuit（Wikipedia英語版）",
-      "url": "https://en.wikipedia.org/wiki/Jumpsuit",
+      "title": "つなぎ（Wikipedia日本語版）",
+      "url": "https://ja.wikipedia.org/wiki/%E3%81%A4%E3%81%AA%E3%81%8E",
       "publisher": "Wikipedia",
-      "accessedAt": "2026-12-06"
+      "accessedAt": "2026-12-07"
     },
     {
-      "title": "Overall（Wikipedia英語版）",
-      "url": "https://en.wikipedia.org/wiki/Overall",
+      "title": "オーバーオール（Wikipedia日本語版）",
+      "url": "https://ja.wikipedia.org/wiki/%E3%82%AA%E3%83%BC%E3%83%90%E3%83%BC%E3%82%AA%E3%83%BC%E3%83%AB",
       "publisher": "Wikipedia",
-      "accessedAt": "2026-12-06"
+      "accessedAt": "2026-12-07"
     }
   ],
   "createdAt": "2026-12-06",
-  "updatedAt": "2026-12-06",
+  "updatedAt": "2026-12-07",
   "verification": "source-linked",
   "kind": "item",
   "group": "onepiece",

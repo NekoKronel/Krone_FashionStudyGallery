@@ -43,10 +43,10 @@
   },
   "sources": [
     {
-      "title": "Optical illusion（Wikipedia英語版）",
-      "url": "https://en.wikipedia.org/wiki/Optical_illusion",
+      "title": "錯視（Wikipedia日本語版）",
+      "url": "https://ja.wikipedia.org/wiki/%E9%8C%AF%E8%A6%96",
       "publisher": "Wikipedia",
-      "accessedAt": "2026-12-06"
+      "accessedAt": "2026-12-07"
     },
     {
       "title": "Pinstripe（Wikipedia英語版）",
@@ -56,7 +56,7 @@
     }
   ],
   "createdAt": "2026-12-06",
-  "updatedAt": "2026-12-06",
+  "updatedAt": "2026-12-07",
   "verification": "source-linked",
   "kind": "technique",
   "group": "silhouette",

@@ -40,10 +40,10 @@
   },
   "sources": [
     {
-      "title": "Victorian fashion（Wikipedia英語版）",
-      "url": "https://en.wikipedia.org/wiki/Victorian_fashion",
+      "title": "ヴィクトリア朝の服飾（Wikipedia日本語版）",
+      "url": "https://ja.wikipedia.org/wiki/%E3%83%B4%E3%82%A3%E3%82%AF%E3%83%88%E3%83%AA%E3%82%A2%E6%9C%9D%E3%81%AE%E6%9C%8D%E9%A3%BE",
       "publisher": "Wikipedia",
-      "accessedAt": "2026-12-06"
+      "accessedAt": "2026-12-07"
     },
     {
       "title": "1910s in Western fashion（Wikipedia英語版）",
@@ -53,7 +53,7 @@
     }
   ],
   "createdAt": "2026-12-06",
-  "updatedAt": "2026-12-06",
+  "updatedAt": "2026-12-07",
   "verification": "source-linked",
   "kind": "style",
   "group": "girly",

@@ -36,26 +36,26 @@
   },
   "sources": [
     {
-      "title": "Haute couture（Wikipedia英語版）",
-      "url": "https://en.wikipedia.org/wiki/Haute_couture",
+      "title": "オートクチュール（Wikipedia日本語版）",
+      "url": "https://ja.wikipedia.org/wiki/%E3%82%AA%E3%83%BC%E3%83%88%E3%82%AF%E3%83%81%E3%83%A5%E3%83%BC%E3%83%AB",
       "publisher": "Wikipedia",
-      "accessedAt": "2026-12-06"
+      "accessedAt": "2026-12-07"
     },
     {
-      "title": "Fashion week（Wikipedia英語版）",
-      "url": "https://en.wikipedia.org/wiki/Fashion_week",
+      "title": "ファッション・ウィーク（Wikipedia日本語版）",
+      "url": "https://ja.wikipedia.org/wiki/%E3%83%95%E3%82%A1%E3%83%83%E3%82%B7%E3%83%A7%E3%83%B3%E3%83%BB%E3%82%A6%E3%82%A3%E3%83%BC%E3%82%AF",
       "publisher": "Wikipedia",
-      "accessedAt": "2026-12-06"
+      "accessedAt": "2026-12-07"
     },
     {
-      "title": "Prêt-à-porter（Wikipedia英語版）",
-      "url": "https://en.wikipedia.org/wiki/Pr%C3%AAt-%C3%A0-porter",
+      "title": "プレタポルテ（Wikipedia日本語版）",
+      "url": "https://ja.wikipedia.org/wiki/%E3%83%97%E3%83%AC%E3%82%BF%E3%83%9D%E3%83%AB%E3%83%86",
       "publisher": "Wikipedia",
-      "accessedAt": "2026-12-06"
+      "accessedAt": "2026-12-07"
     }
   ],
   "createdAt": "2026-12-06",
-  "updatedAt": "2026-12-06",
+  "updatedAt": "2026-12-07",
   "verification": "source-linked",
   "kind": "style",
   "group": "mode",

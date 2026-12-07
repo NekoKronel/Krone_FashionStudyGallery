@@ -41,20 +41,20 @@
   },
   "sources": [
     {
-      "title": "Jirai kei（Wikipedia英語版）",
-      "url": "https://en.wikipedia.org/wiki/Jirai_kei",
+      "title": "量産型・地雷系（Wikipedia日本語版）",
+      "url": "https://ja.wikipedia.org/wiki/%E9%87%8F%E7%94%A3%E5%9E%8B%E3%83%BB%E5%9C%B0%E9%9B%B7%E7%B3%BB",
       "publisher": "Wikipedia",
-      "accessedAt": "2026-12-06"
+      "accessedAt": "2026-12-07"
     },
     {
-      "title": "Lolita fashion（Wikipedia英語版）",
-      "url": "https://en.wikipedia.org/wiki/Lolita_fashion",
+      "title": "ロリータ・ファッション（Wikipedia日本語版）",
+      "url": "https://ja.wikipedia.org/wiki/%E3%83%AD%E3%83%AA%E3%83%BC%E3%82%BF%E3%83%BB%E3%83%95%E3%82%A1%E3%83%83%E3%82%B7%E3%83%A7%E3%83%B3",
       "publisher": "Wikipedia",
-      "accessedAt": "2026-12-06"
+      "accessedAt": "2026-12-07"
     }
   ],
   "createdAt": "2026-12-06",
-  "updatedAt": "2026-12-06",
+  "updatedAt": "2026-12-07",
   "verification": "source-linked",
   "kind": "style",
   "group": "subculture",

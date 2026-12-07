@@ -35,20 +35,20 @@
   },
   "sources": [
     {
-      "title": "Monochromatic color（Wikipedia英語版）",
-      "url": "https://en.wikipedia.org/wiki/Monochromatic_color",
+      "title": "モノクローム（Wikipedia日本語版）",
+      "url": "https://ja.wikipedia.org/wiki/%E3%83%A2%E3%83%8E%E3%82%AF%E3%83%AD%E3%83%BC%E3%83%A0",
       "publisher": "Wikipedia",
-      "accessedAt": "2026-12-06"
+      "accessedAt": "2026-12-07"
     },
     {
-      "title": "Color scheme（Wikipedia英語版）",
-      "url": "https://en.wikipedia.org/wiki/Color_scheme",
+      "title": "配色（Wikipedia日本語版）",
+      "url": "https://ja.wikipedia.org/wiki/%E9%85%8D%E8%89%B2",
       "publisher": "Wikipedia",
-      "accessedAt": "2026-12-06"
+      "accessedAt": "2026-12-07"
     }
   ],
   "createdAt": "2026-12-06",
-  "updatedAt": "2026-12-06",
+  "updatedAt": "2026-12-07",
   "verification": "source-linked",
   "kind": "term",
   "group": "jargon",

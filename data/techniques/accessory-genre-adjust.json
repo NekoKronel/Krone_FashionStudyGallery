@@ -41,14 +41,14 @@
   },
   "sources": [
     {
-      "title": "Fashion accessory（Wikipedia英語版）",
-      "url": "https://en.wikipedia.org/wiki/Fashion_accessory",
+      "title": "装身具（Wikipedia日本語版）",
+      "url": "https://ja.wikipedia.org/wiki/%E8%A3%85%E8%BA%AB%E5%85%B7",
       "publisher": "Wikipedia",
-      "accessedAt": "2026-12-06"
+      "accessedAt": "2026-12-07"
     }
   ],
   "createdAt": "2026-12-06",
-  "updatedAt": "2026-12-06",
+  "updatedAt": "2026-12-07",
   "verification": "source-linked",
   "kind": "technique",
   "group": "accessory",

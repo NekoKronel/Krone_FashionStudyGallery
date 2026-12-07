@@ -37,14 +37,14 @@
   },
   "sources": [
     {
-      "title": "Velvet（Wikipedia英語版）",
-      "url": "https://en.wikipedia.org/wiki/Velvet",
+      "title": "ベルベット（Wikipedia日本語版）",
+      "url": "https://ja.wikipedia.org/wiki/%E3%83%99%E3%83%AB%E3%83%99%E3%83%83%E3%83%88",
       "publisher": "Wikipedia",
-      "accessedAt": "2026-12-06"
+      "accessedAt": "2026-12-07"
     }
   ],
   "createdAt": "2026-12-06",
-  "updatedAt": "2026-12-06",
+  "updatedAt": "2026-12-07",
   "verification": "source-linked",
   "kind": "term",
   "group": "material",

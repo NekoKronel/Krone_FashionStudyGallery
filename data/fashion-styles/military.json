@@ -41,26 +41,26 @@
   },
   "sources": [
     {
-      "title": "Military uniform（Wikipedia英語版）",
-      "url": "https://en.wikipedia.org/wiki/Military_uniform",
+      "title": "軍服（Wikipedia日本語版）",
+      "url": "https://ja.wikipedia.org/wiki/%E8%BB%8D%E6%9C%8D",
       "publisher": "Wikipedia",
-      "accessedAt": "2026-12-06"
+      "accessedAt": "2026-12-07"
     },
     {
-      "title": "Flight jacket（Wikipedia英語版）",
-      "url": "https://en.wikipedia.org/wiki/Flight_jacket",
+      "title": "フライトジャケット（Wikipedia日本語版）",
+      "url": "https://ja.wikipedia.org/wiki/%E3%83%95%E3%83%A9%E3%82%A4%E3%83%88%E3%82%B8%E3%83%A3%E3%82%B1%E3%83%83%E3%83%88",
       "publisher": "Wikipedia",
-      "accessedAt": "2026-12-06"
+      "accessedAt": "2026-12-07"
     },
     {
-      "title": "Trench coat（Wikipedia英語版）",
-      "url": "https://en.wikipedia.org/wiki/Trench_coat",
+      "title": "トレンチコート（Wikipedia日本語版）",
+      "url": "https://ja.wikipedia.org/wiki/%E3%83%88%E3%83%AC%E3%83%B3%E3%83%81%E3%82%B3%E3%83%BC%E3%83%88",
       "publisher": "Wikipedia",
-      "accessedAt": "2026-12-06"
+      "accessedAt": "2026-12-07"
     }
   ],
   "createdAt": "2026-12-06",
-  "updatedAt": "2026-12-06",
+  "updatedAt": "2026-12-07",
   "verification": "source-linked",
   "kind": "style",
   "group": "fantasy",

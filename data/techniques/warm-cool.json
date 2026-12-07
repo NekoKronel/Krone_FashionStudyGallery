@@ -34,10 +34,10 @@
   },
   "sources": [
     {
-      "title": "Color temperature（Wikipedia英語版）",
-      "url": "https://en.wikipedia.org/wiki/Color_temperature",
+      "title": "色温度（Wikipedia日本語版）",
+      "url": "https://ja.wikipedia.org/wiki/%E8%89%B2%E6%B8%A9%E5%BA%A6",
       "publisher": "Wikipedia",
-      "accessedAt": "2026-12-06"
+      "accessedAt": "2026-12-07"
     },
     {
       "title": "Color psychology（Wikipedia英語版）",
@@ -47,7 +47,7 @@
     }
   ],
   "createdAt": "2026-12-06",
-  "updatedAt": "2026-12-06",
+  "updatedAt": "2026-12-07",
   "verification": "source-linked",
   "kind": "technique",
   "group": "color",

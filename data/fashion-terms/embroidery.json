@@ -37,14 +37,14 @@
   },
   "sources": [
     {
-      "title": "Embroidery（Wikipedia英語版）",
-      "url": "https://en.wikipedia.org/wiki/Embroidery",
+      "title": "刺繡（Wikipedia日本語版）",
+      "url": "https://ja.wikipedia.org/wiki/%E5%88%BA%E7%B9%A1",
       "publisher": "Wikipedia",
-      "accessedAt": "2026-12-06"
+      "accessedAt": "2026-12-07"
     }
   ],
   "createdAt": "2026-12-06",
-  "updatedAt": "2026-12-06",
+  "updatedAt": "2026-12-07",
   "verification": "source-linked",
   "kind": "term",
   "group": "detail",

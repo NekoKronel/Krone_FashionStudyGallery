@@ -40,10 +40,10 @@
   },
   "sources": [
     {
-      "title": "Y2K aesthetic（Wikipedia英語版）",
-      "url": "https://en.wikipedia.org/wiki/Y2K_aesthetic",
+      "title": "Y2K (美学)（Wikipedia日本語版）",
+      "url": "https://ja.wikipedia.org/wiki/Y2K_(%E7%BE%8E%E5%AD%A6)",
       "publisher": "Wikipedia",
-      "accessedAt": "2026-12-06"
+      "accessedAt": "2026-12-07"
     },
     {
       "title": "2000s in fashion（Wikipedia英語版）",
@@ -53,7 +53,7 @@
     }
   ],
   "createdAt": "2026-12-06",
-  "updatedAt": "2026-12-06",
+  "updatedAt": "2026-12-07",
   "verification": "source-linked",
   "kind": "style",
   "group": "subculture",

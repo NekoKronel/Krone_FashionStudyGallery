@@ -38,14 +38,14 @@
   },
   "sources": [
     {
-      "title": "Suit（Wikipedia英語版）",
-      "url": "https://en.wikipedia.org/wiki/Suit",
+      "title": "背広（Wikipedia日本語版）",
+      "url": "https://ja.wikipedia.org/wiki/%E8%83%8C%E5%BA%83",
       "publisher": "Wikipedia",
-      "accessedAt": "2026-12-06"
+      "accessedAt": "2026-12-07"
     }
   ],
   "createdAt": "2026-12-06",
-  "updatedAt": "2026-12-06",
+  "updatedAt": "2026-12-07",
   "verification": "source-linked",
   "kind": "term",
   "group": "jargon",

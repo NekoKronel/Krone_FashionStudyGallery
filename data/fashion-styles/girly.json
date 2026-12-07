@@ -41,20 +41,20 @@
   },
   "sources": [
     {
-      "title": "Kawaii（Wikipedia英語版）",
-      "url": "https://en.wikipedia.org/wiki/Kawaii",
+      "title": "可愛い（Wikipedia日本語版）",
+      "url": "https://ja.wikipedia.org/wiki/%E5%8F%AF%E6%84%9B%E3%81%84",
       "publisher": "Wikipedia",
-      "accessedAt": "2026-12-06"
+      "accessedAt": "2026-12-07"
     },
     {
-      "title": "Lolita fashion（Wikipedia英語版）",
-      "url": "https://en.wikipedia.org/wiki/Lolita_fashion",
+      "title": "ロリータ・ファッション（Wikipedia日本語版）",
+      "url": "https://ja.wikipedia.org/wiki/%E3%83%AD%E3%83%AA%E3%83%BC%E3%82%BF%E3%83%BB%E3%83%95%E3%82%A1%E3%83%83%E3%82%B7%E3%83%A7%E3%83%B3",
       "publisher": "Wikipedia",
-      "accessedAt": "2026-12-06"
+      "accessedAt": "2026-12-07"
     }
   ],
   "createdAt": "2026-12-06",
-  "updatedAt": "2026-12-06",
+  "updatedAt": "2026-12-07",
   "verification": "source-linked",
   "kind": "style",
   "group": "girly",

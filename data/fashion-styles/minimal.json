@@ -38,10 +38,10 @@
   },
   "sources": [
     {
-      "title": "Minimalism（Wikipedia英語版）",
-      "url": "https://en.wikipedia.org/wiki/Minimalism",
+      "title": "ミニマリズム（Wikipedia日本語版）",
+      "url": "https://ja.wikipedia.org/wiki/%E3%83%9F%E3%83%8B%E3%83%9E%E3%83%AA%E3%82%BA%E3%83%A0",
       "publisher": "Wikipedia",
-      "accessedAt": "2026-12-06"
+      "accessedAt": "2026-12-07"
     },
     {
       "title": "Quiet luxury（Wikipedia英語版）",
@@ -51,7 +51,7 @@
     }
   ],
   "createdAt": "2026-12-06",
-  "updatedAt": "2026-12-06",
+  "updatedAt": "2026-12-07",
   "verification": "source-linked",
   "kind": "style",
   "group": "mode",

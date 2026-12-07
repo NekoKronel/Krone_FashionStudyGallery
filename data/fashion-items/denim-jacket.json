@@ -38,14 +38,14 @@
   },
   "sources": [
     {
-      "title": "Jean jacket（Wikipedia英語版）",
-      "url": "https://en.wikipedia.org/wiki/Jean_jacket",
+      "title": "ジージャン（Wikipedia日本語版）",
+      "url": "https://ja.wikipedia.org/wiki/%E3%82%B8%E3%83%BC%E3%82%B8%E3%83%A3%E3%83%B3",
       "publisher": "Wikipedia",
-      "accessedAt": "2026-12-06"
+      "accessedAt": "2026-12-07"
     }
   ],
   "createdAt": "2026-12-06",
-  "updatedAt": "2026-12-06",
+  "updatedAt": "2026-12-07",
   "verification": "source-linked",
   "kind": "item",
   "group": "outer",

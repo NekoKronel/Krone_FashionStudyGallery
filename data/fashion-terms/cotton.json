@@ -38,14 +38,14 @@
   },
   "sources": [
     {
-      "title": "Cotton（Wikipedia英語版）",
-      "url": "https://en.wikipedia.org/wiki/Cotton",
+      "title": "木綿（Wikipedia日本語版）",
+      "url": "https://ja.wikipedia.org/wiki/%E6%9C%A8%E7%B6%BF",
       "publisher": "Wikipedia",
-      "accessedAt": "2026-12-06"
+      "accessedAt": "2026-12-07"
     }
   ],
   "createdAt": "2026-12-06",
-  "updatedAt": "2026-12-06",
+  "updatedAt": "2026-12-07",
   "verification": "source-linked",
   "kind": "term",
   "group": "material",

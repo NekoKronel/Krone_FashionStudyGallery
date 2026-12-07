@@ -39,20 +39,14 @@
   },
   "sources": [
     {
-      "title": "Knitting（Wikipedia英語版）",
-      "url": "https://en.wikipedia.org/wiki/Knitting",
+      "title": "編み物（Wikipedia日本語版）",
+      "url": "https://ja.wikipedia.org/wiki/%E7%B7%A8%E3%81%BF%E7%89%A9",
       "publisher": "Wikipedia",
-      "accessedAt": "2026-12-06"
-    },
-    {
-      "title": "Knitted fabric（Wikipedia英語版）",
-      "url": "https://en.wikipedia.org/wiki/Knitted_fabric",
-      "publisher": "Wikipedia",
-      "accessedAt": "2026-12-06"
+      "accessedAt": "2026-12-07"
     }
   ],
   "createdAt": "2026-12-06",
-  "updatedAt": "2026-12-06",
+  "updatedAt": "2026-12-07",
   "verification": "source-linked",
   "kind": "term",
   "group": "material",

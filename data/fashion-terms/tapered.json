@@ -37,14 +37,14 @@
   },
   "sources": [
     {
-      "title": "Trousers（Wikipedia英語版）",
-      "url": "https://en.wikipedia.org/wiki/Trousers",
+      "title": "ズボン（Wikipedia日本語版）",
+      "url": "https://ja.wikipedia.org/wiki/%E3%82%BA%E3%83%9C%E3%83%B3",
       "publisher": "Wikipedia",
-      "accessedAt": "2026-12-06"
+      "accessedAt": "2026-12-07"
     }
   ],
   "createdAt": "2026-12-06",
-  "updatedAt": "2026-12-06",
+  "updatedAt": "2026-12-07",
   "verification": "source-linked",
   "kind": "term",
   "group": "silhouette",

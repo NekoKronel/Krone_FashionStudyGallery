@@ -40,14 +40,14 @@
   },
   "sources": [
     {
-      "title": "Leather（Wikipedia英語版）",
-      "url": "https://en.wikipedia.org/wiki/Leather",
+      "title": "皮革（Wikipedia日本語版）",
+      "url": "https://ja.wikipedia.org/wiki/%E7%9A%AE%E9%9D%A9",
       "publisher": "Wikipedia",
-      "accessedAt": "2026-12-06"
+      "accessedAt": "2026-12-07"
     }
   ],
   "createdAt": "2026-12-06",
-  "updatedAt": "2026-12-06",
+  "updatedAt": "2026-12-07",
   "verification": "source-linked",
   "kind": "term",
   "group": "material",

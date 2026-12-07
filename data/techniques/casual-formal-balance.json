@@ -42,20 +42,20 @@
   },
   "sources": [
     {
-      "title": "Dress code（Wikipedia英語版）",
-      "url": "https://en.wikipedia.org/wiki/Dress_code",
+      "title": "服装規定（Wikipedia日本語版）",
+      "url": "https://ja.wikipedia.org/wiki/%E6%9C%8D%E8%A3%85%E8%A6%8F%E5%AE%9A",
       "publisher": "Wikipedia",
-      "accessedAt": "2026-12-06"
+      "accessedAt": "2026-12-07"
     },
     {
-      "title": "Smart casual（Wikipedia英語版）",
-      "url": "https://en.wikipedia.org/wiki/Smart_casual",
+      "title": "スマートカジュアル（Wikipedia日本語版）",
+      "url": "https://ja.wikipedia.org/wiki/%E3%82%B9%E3%83%9E%E3%83%BC%E3%83%88%E3%82%AB%E3%82%B8%E3%83%A5%E3%82%A2%E3%83%AB",
       "publisher": "Wikipedia",
-      "accessedAt": "2026-12-06"
+      "accessedAt": "2026-12-07"
     }
   ],
   "createdAt": "2026-12-06",
-  "updatedAt": "2026-12-06",
+  "updatedAt": "2026-12-07",
   "verification": "source-linked",
   "kind": "technique",
   "group": "concept",

@@ -41,20 +41,20 @@
   },
   "sources": [
     {
-      "title": "Collar (clothing)（Wikipedia英語版）",
-      "url": "https://en.wikipedia.org/wiki/Collar_(clothing)",
+      "title": "襟（Wikipedia日本語版）",
+      "url": "https://ja.wikipedia.org/wiki/%E8%A5%9F",
       "publisher": "Wikipedia",
-      "accessedAt": "2026-12-06"
+      "accessedAt": "2026-12-07"
     },
     {
-      "title": "Cuff（Wikipedia英語版）",
-      "url": "https://en.wikipedia.org/wiki/Cuff",
+      "title": "袖口（Wikipedia日本語版）",
+      "url": "https://ja.wikipedia.org/wiki/%E8%A2%96%E5%8F%A3",
       "publisher": "Wikipedia",
-      "accessedAt": "2026-12-06"
+      "accessedAt": "2026-12-07"
     }
   ],
   "createdAt": "2026-12-06",
-  "updatedAt": "2026-12-06",
+  "updatedAt": "2026-12-07",
   "verification": "source-linked",
   "kind": "technique",
   "group": "layered",

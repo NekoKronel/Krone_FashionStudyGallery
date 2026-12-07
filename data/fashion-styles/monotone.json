@@ -40,20 +40,20 @@
   },
   "sources": [
     {
-      "title": "Monochrome（Wikipedia英語版）",
-      "url": "https://en.wikipedia.org/wiki/Monochrome",
+      "title": "モノクローム（Wikipedia日本語版）",
+      "url": "https://ja.wikipedia.org/wiki/%E3%83%A2%E3%83%8E%E3%82%AF%E3%83%AD%E3%83%BC%E3%83%A0",
       "publisher": "Wikipedia",
-      "accessedAt": "2026-12-06"
+      "accessedAt": "2026-12-07"
     },
     {
-      "title": "Little black dress（Wikipedia英語版）",
-      "url": "https://en.wikipedia.org/wiki/Little_black_dress",
+      "title": "リトルブラックドレス（Wikipedia日本語版）",
+      "url": "https://ja.wikipedia.org/wiki/%E3%83%AA%E3%83%88%E3%83%AB%E3%83%96%E3%83%A9%E3%83%83%E3%82%AF%E3%83%89%E3%83%AC%E3%82%B9",
       "publisher": "Wikipedia",
-      "accessedAt": "2026-12-06"
+      "accessedAt": "2026-12-07"
     }
   ],
   "createdAt": "2026-12-06",
-  "updatedAt": "2026-12-06",
+  "updatedAt": "2026-12-07",
   "verification": "source-linked",
   "kind": "style",
   "group": "mode",

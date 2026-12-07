@@ -38,10 +38,10 @@
   },
   "sources": [
     {
-      "title": "Retro style（Wikipedia英語版）",
-      "url": "https://en.wikipedia.org/wiki/Retro_style",
+      "title": "レトロ（Wikipedia日本語版）",
+      "url": "https://ja.wikipedia.org/wiki/%E3%83%AC%E3%83%88%E3%83%AD",
       "publisher": "Wikipedia",
-      "accessedAt": "2026-12-06"
+      "accessedAt": "2026-12-07"
     },
     {
       "title": "1970s in fashion（Wikipedia英語版）",
@@ -51,7 +51,7 @@
     }
   ],
   "createdAt": "2026-12-06",
-  "updatedAt": "2026-12-06",
+  "updatedAt": "2026-12-07",
   "verification": "source-linked",
   "kind": "style",
   "group": "subculture",

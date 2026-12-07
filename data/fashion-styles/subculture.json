@@ -38,20 +38,20 @@
   },
   "sources": [
     {
-      "title": "Subculture（Wikipedia英語版）",
-      "url": "https://en.wikipedia.org/wiki/Subculture",
+      "title": "サブカルチャー（Wikipedia日本語版）",
+      "url": "https://ja.wikipedia.org/wiki/%E3%82%B5%E3%83%96%E3%82%AB%E3%83%AB%E3%83%81%E3%83%A3%E3%83%BC",
       "publisher": "Wikipedia",
-      "accessedAt": "2026-12-06"
+      "accessedAt": "2026-12-07"
     },
     {
-      "title": "Shimokitazawa（Wikipedia英語版）",
-      "url": "https://en.wikipedia.org/wiki/Shimokitazawa",
+      "title": "下北沢（Wikipedia日本語版）",
+      "url": "https://ja.wikipedia.org/wiki/%E4%B8%8B%E5%8C%97%E6%B2%A2",
       "publisher": "Wikipedia",
-      "accessedAt": "2026-12-06"
+      "accessedAt": "2026-12-07"
     }
   ],
   "createdAt": "2026-12-06",
-  "updatedAt": "2026-12-06",
+  "updatedAt": "2026-12-07",
   "verification": "source-linked",
   "kind": "style",
   "group": "subculture",

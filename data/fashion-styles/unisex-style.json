@@ -34,20 +34,20 @@
   },
   "sources": [
     {
-      "title": "Unisex（Wikipedia英語版）",
-      "url": "https://en.wikipedia.org/wiki/Unisex",
+      "title": "ユニセックス（Wikipedia日本語版）",
+      "url": "https://ja.wikipedia.org/wiki/%E3%83%A6%E3%83%8B%E3%82%BB%E3%83%83%E3%82%AF%E3%82%B9",
       "publisher": "Wikipedia",
-      "accessedAt": "2026-12-06"
+      "accessedAt": "2026-12-07"
     },
     {
-      "title": "Gender-neutral clothing（Wikipedia英語版）",
-      "url": "https://en.wikipedia.org/wiki/Gender-neutral_clothing",
+      "title": "ジェンダーレス（Wikipedia日本語版）",
+      "url": "https://ja.wikipedia.org/wiki/%E3%82%B8%E3%82%A7%E3%83%B3%E3%83%80%E3%83%BC%E3%83%AC%E3%82%B9",
       "publisher": "Wikipedia",
-      "accessedAt": "2026-12-06"
+      "accessedAt": "2026-12-07"
     }
   ],
   "createdAt": "2026-12-06",
-  "updatedAt": "2026-12-06",
+  "updatedAt": "2026-12-07",
   "verification": "source-linked",
   "kind": "style",
   "group": "gender",

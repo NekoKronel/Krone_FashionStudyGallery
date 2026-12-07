@@ -38,20 +38,20 @@
   },
   "sources": [
     {
-      "title": "Folk costume（Wikipedia英語版）",
-      "url": "https://en.wikipedia.org/wiki/Folk_costume",
+      "title": "民族服（Wikipedia日本語版）",
+      "url": "https://ja.wikipedia.org/wiki/%E6%B0%91%E6%97%8F%E6%9C%8D",
       "publisher": "Wikipedia",
-      "accessedAt": "2026-12-06"
+      "accessedAt": "2026-12-07"
     },
     {
-      "title": "Cultural appropriation（Wikipedia英語版）",
-      "url": "https://en.wikipedia.org/wiki/Cultural_appropriation",
+      "title": "文化の盗用（Wikipedia日本語版）",
+      "url": "https://ja.wikipedia.org/wiki/%E6%96%87%E5%8C%96%E3%81%AE%E7%9B%97%E7%94%A8",
       "publisher": "Wikipedia",
-      "accessedAt": "2026-12-06"
+      "accessedAt": "2026-12-07"
     }
   ],
   "createdAt": "2026-12-06",
-  "updatedAt": "2026-12-06",
+  "updatedAt": "2026-12-07",
   "verification": "source-linked",
   "kind": "style",
   "group": "fantasy",

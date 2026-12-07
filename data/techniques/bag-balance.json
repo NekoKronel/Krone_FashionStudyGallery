@@ -38,14 +38,14 @@
   },
   "sources": [
     {
-      "title": "Handbag（Wikipedia英語版）",
-      "url": "https://en.wikipedia.org/wiki/Handbag",
+      "title": "鞄（Wikipedia日本語版）",
+      "url": "https://ja.wikipedia.org/wiki/%E9%9E%84",
       "publisher": "Wikipedia",
-      "accessedAt": "2026-12-06"
+      "accessedAt": "2026-12-07"
     }
   ],
   "createdAt": "2026-12-06",
-  "updatedAt": "2026-12-06",
+  "updatedAt": "2026-12-07",
   "verification": "source-linked",
   "kind": "technique",
   "group": "accessory",

@@ -40,14 +40,14 @@
   },
   "sources": [
     {
-      "title": "Complementary colors（Wikipedia英語版）",
-      "url": "https://en.wikipedia.org/wiki/Complementary_colors",
+      "title": "補色（Wikipedia日本語版）",
+      "url": "https://ja.wikipedia.org/wiki/%E8%A3%9C%E8%89%B2",
       "publisher": "Wikipedia",
-      "accessedAt": "2026-12-06"
+      "accessedAt": "2026-12-07"
     }
   ],
   "createdAt": "2026-12-06",
-  "updatedAt": "2026-12-06",
+  "updatedAt": "2026-12-07",
   "verification": "source-linked",
   "diagram": "color-wheel",
   "kind": "technique",

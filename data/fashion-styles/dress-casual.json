@@ -38,20 +38,20 @@
   },
   "sources": [
     {
-      "title": "Smart casual（Wikipedia英語版）",
-      "url": "https://en.wikipedia.org/wiki/Smart_casual",
+      "title": "スマートカジュアル（Wikipedia日本語版）",
+      "url": "https://ja.wikipedia.org/wiki/%E3%82%B9%E3%83%9E%E3%83%BC%E3%83%88%E3%82%AB%E3%82%B8%E3%83%A5%E3%82%A2%E3%83%AB",
       "publisher": "Wikipedia",
-      "accessedAt": "2026-12-06"
+      "accessedAt": "2026-12-07"
     },
     {
-      "title": "Lounge suit（Wikipedia英語版）",
-      "url": "https://en.wikipedia.org/wiki/Lounge_suit",
+      "title": "背広（Wikipedia日本語版）",
+      "url": "https://ja.wikipedia.org/wiki/%E8%83%8C%E5%BA%83",
       "publisher": "Wikipedia",
-      "accessedAt": "2026-12-06"
+      "accessedAt": "2026-12-07"
     }
   ],
   "createdAt": "2026-12-06",
-  "updatedAt": "2026-12-06",
+  "updatedAt": "2026-12-07",
   "verification": "source-linked",
   "kind": "style",
   "group": "mode",

@@ -39,14 +39,14 @@
   },
   "sources": [
     {
-      "title": "Mori girl（Wikipedia英語版）",
-      "url": "https://en.wikipedia.org/wiki/Mori_girl",
+      "title": "森ガール（Wikipedia日本語版）",
+      "url": "https://ja.wikipedia.org/wiki/%E6%A3%AE%E3%82%AC%E3%83%BC%E3%83%AB",
       "publisher": "Wikipedia",
-      "accessedAt": "2026-12-06"
+      "accessedAt": "2026-12-07"
     }
   ],
   "createdAt": "2026-12-06",
-  "updatedAt": "2026-12-06",
+  "updatedAt": "2026-12-07",
   "verification": "source-linked",
   "kind": "style",
   "group": "girly",

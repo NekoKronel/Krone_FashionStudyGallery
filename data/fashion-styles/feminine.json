@@ -41,20 +41,20 @@
   },
   "sources": [
     {
-      "title": "Femininity（Wikipedia英語版）",
-      "url": "https://en.wikipedia.org/wiki/Femininity",
+      "title": "女らしさ（Wikipedia日本語版）",
+      "url": "https://ja.wikipedia.org/wiki/%E5%A5%B3%E3%82%89%E3%81%97%E3%81%95",
       "publisher": "Wikipedia",
-      "accessedAt": "2026-12-06"
+      "accessedAt": "2026-12-07"
     },
     {
-      "title": "New Look (fashion)（Wikipedia英語版）",
-      "url": "https://en.wikipedia.org/wiki/New_Look_(fashion)",
+      "title": "ニュールック（Wikipedia日本語版）",
+      "url": "https://ja.wikipedia.org/wiki/%E3%83%8B%E3%83%A5%E3%83%BC%E3%83%AB%E3%83%83%E3%82%AF",
       "publisher": "Wikipedia",
-      "accessedAt": "2026-12-06"
+      "accessedAt": "2026-12-07"
     }
   ],
   "createdAt": "2026-12-06",
-  "updatedAt": "2026-12-06",
+  "updatedAt": "2026-12-07",
   "verification": "source-linked",
   "kind": "style",
   "group": "girly",
