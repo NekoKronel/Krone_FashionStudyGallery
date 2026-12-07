@@ -48,7 +48,7 @@ const SYSTEM = `あなたはファッション学習サイトの編集者です�
 
 const prompt = `対象年月: ${month}
 作成するトレンド数: 最大${MAX_TRENDS}件（根拠が乏しければ少なくてよい）
-trendType は genre / coordinate / color / material / item / term / vrchat から選ぶ。VRChat・アバター衣装に関する話題があれば vrchat として1件含めてよい。
+trendType は genre / coordinate / color / material / item / term / hair / vrchat から選ぶ（hair は髪型）。VRChat・アバター衣装に関する話題があれば vrchat として1件含めてよい。
 
 ## 収集記事（番号: 媒体 / 日付 / 見出し / 要約）
 ${collected.items.map((it, i) => `[${i}] ${it.publisher} / ${it.publishedAt ?? '日付不明'} / ${it.title} / ${it.snippet}`).join('\n')}
@@ -64,6 +64,9 @@ ${list('item')}
 
 ## 既存のテクニックID
 ${list('technique')}
+
+## 既存の髪型ID
+${list('hairstyle')}
 
 ## これまでのトレンド（重複を避けるため）
 ${recentTrends || 'なし'}`;

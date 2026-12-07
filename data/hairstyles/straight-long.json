@@ -1,0 +1,95 @@
+{
+  "id": "straight-long",
+  "name": "ストレートロング",
+  "reading": "すとれーとろんぐ",
+  "aliases": [
+    "ロングストレート",
+    "黒髪ロング"
+  ],
+  "summary": "胸より下まで伸ばした髪を、巻かずにまっすぐ下ろした髪型です。",
+  "description": "長い髪をまっすぐに下ろし、ツヤとまとまりを大切にする髪型です。清楚で落ち着いた印象になり、きれいめな服からフォーマルな場面まで幅広く合わせられます。",
+  "tags": [
+    "ロング",
+    "清楚",
+    "ストレート"
+  ],
+  "attributes": {
+    "gender": [
+      "ladies"
+    ],
+    "formality": "both",
+    "era": "modern",
+    "level": "beginner",
+    "vrchat": true
+  },
+  "related": {
+    "styles": [
+      "feminine",
+      "classical"
+    ],
+    "terms": [],
+    "items": [
+      "blouse"
+    ],
+    "techniques": [
+      "hair-outfit",
+      "vertical-line"
+    ],
+    "hairstyles": []
+  },
+  "sources": [
+    {
+      "title": "ロングヘア（Wikipedia日本語版）",
+      "url": "https://ja.wikipedia.org/wiki/%E3%83%AD%E3%83%B3%E3%82%B0%E3%83%98%E3%82%A2",
+      "publisher": "Wikipedia",
+      "accessedAt": "2026-12-07"
+    }
+  ],
+  "createdAt": "2026-12-07",
+  "updatedAt": "2026-12-07",
+  "verification": "source-linked",
+  "kind": "hairstyle",
+  "group": "long",
+  "length": "long",
+  "history": "長い黒髪は、日本では古くから美しさの象徴とされてきました。現代でも、清楚さ・上品さを表す定番の髪型として親しまれています。",
+  "features": [
+    "胸より下の長さ",
+    "巻かずにまっすぐ",
+    "ツヤがあり、まとまっている"
+  ],
+  "howToOrder": [
+    "「長さは残して、毛先をそろえる程度」と伝える",
+    "段を入れるかどうか、前髪をつくるかを決める"
+  ],
+  "styling": [
+    "ドライヤーは上から下へ風を当てると、ツヤが出やすい",
+    "毛先の傷みを防ぐため、洗い流さないトリートメントを使う",
+    "定期的に毛先を切りそろえる"
+  ],
+  "suitedFor": [
+    "清楚・上品な印象にしたい人",
+    "いろいろなまとめ髪を楽しみたい人"
+  ],
+  "points": [
+    "ワンピースやブラウスなど、きれいめの服とよく合う",
+    "黒髪ロングは和服とも相性が良い"
+  ],
+  "matchingStyles": [
+    "feminine",
+    "classical",
+    "kireime-casual",
+    "wafuu",
+    "lolita",
+    "dress-casual"
+  ],
+  "similar": [
+    "long-layer",
+    "hime-cut"
+  ],
+  "confusing": [],
+  "colors": [],
+  "vrchatTips": [
+    "ロングヘアは揺れ物が長いため、腕や背中の装飾への貫通に注意する",
+    "まっすぐな髪はアバターのシルエットを縦長に見せる"
+  ]
+}

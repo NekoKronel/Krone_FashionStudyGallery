@@ -1,6 +1,6 @@
 # ファッション総合図鑑（Fashion Study Gallery）
 
-ファッションのジャンル・用語・アイテム・コーディネートテクニック・月ごとのトレンドを、初心者にもわかる言葉でまとめた学習用の図鑑サイトです。VRChat などのアバター衣装を選ぶときのヒントも載せています。
+ファッションのジャンル・用語・アイテム・コーディネートテクニック・髪型・月ごとのトレンドを、初心者にもわかる言葉でまとめた学習用の図鑑サイトです。VRChat などのアバター衣装を選ぶときのヒントも載せています。
 
 - 公開先（GitHub Pages）: `https://nekokronel.github.io/Krone_FashionStudyGallery/`
 - 構成: React 19 + TypeScript + Vite（静的サイト。全ページを事前レンダリング）
@@ -53,6 +53,7 @@ data/
   fashion-terms/    用語図鑑
   fashion-items/    アイテム図鑑
   techniques/       コーディネートテクニック
+  hairstyles/       髪型図鑑（matchingStyles で合うジャンルを指定すると、ジャンル側にも「合う髪型」として表示）
   trends/YYYY/MM/   月ごとのトレンド（基礎知識とは別フォルダで管理）
 config/sources.json 月次収集の情報源（RSS）と許可ドメイン
 src/

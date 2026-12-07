@@ -1,0 +1,98 @@
+{
+  "id": "patsun-bangs",
+  "name": "ぱっつん前髪",
+  "reading": "ぱっつんまえがみ",
+  "aliases": [
+    "ぱっつん",
+    "姫前髪"
+  ],
+  "summary": "前髪を眉のあたりで一直線に切りそろえた前髪です。",
+  "description": "前髪の毛先をまっすぐ横一直線に切りそろえるスタイルです。目元が強調され、幼く見えたり、個性的に見えたりと、はっきりとした印象になります。ロングやボブなど、さまざまな長さと組み合わせられます。",
+  "tags": [
+    "前髪",
+    "ぱっつん",
+    "個性的"
+  ],
+  "attributes": {
+    "gender": [
+      "ladies"
+    ],
+    "formality": "casual",
+    "era": "modern",
+    "level": "beginner",
+    "vrchat": true
+  },
+  "related": {
+    "styles": [
+      "lolita",
+      "gothic"
+    ],
+    "terms": [],
+    "items": [],
+    "techniques": [
+      "hair-outfit"
+    ],
+    "hairstyles": []
+  },
+  "sources": [
+    {
+      "title": "フリンジ (髪型)（Wikipedia日本語版）",
+      "url": "https://ja.wikipedia.org/wiki/%E3%83%95%E3%83%AA%E3%83%B3%E3%82%B8_(%E9%AB%AA%E5%9E%8B)",
+      "publisher": "Wikipedia",
+      "accessedAt": "2026-12-07"
+    }
+  ],
+  "createdAt": "2026-12-07",
+  "updatedAt": "2026-12-07",
+  "verification": "source-linked",
+  "kind": "hairstyle",
+  "group": "bangs",
+  "length": "any",
+  "history": "まっすぐ切りそろえた前髪は、日本の伝統的な髪型や、20世紀の欧米のボブなどにも見られます。日本では「ぱっつん」という言葉で親しまれ、サブカルチャー系のファッションでも人気があります。",
+  "features": [
+    "毛先が一直線",
+    "厚め（重め）にすることが多い",
+    "目元が強調される"
+  ],
+  "howToOrder": [
+    "「眉の上」「眉ちょうど」など、切る位置をはっきり伝える",
+    "厚さ（量）をどのくらいにするかを決める",
+    "切った直後は乾くと短くなるので、少し長めから調整してもらう"
+  ],
+  "styling": [
+    "根元から乾かして、割れないようにする",
+    "ストレートアイロンで軽く整えると、まっすぐになる"
+  ],
+  "suitedFor": [
+    "目元を印象的に見せたい人",
+    "個性的・かわいらしい雰囲気が好きな人"
+  ],
+  "points": [
+    "ロリータやゴシックなど、世界観の強い服と相性が良い",
+    "シンプルな服に合わせると、前髪がアクセントになる"
+  ],
+  "matchingStyles": [
+    "lolita",
+    "gothic",
+    "subculture",
+    "jirai-kei",
+    "mode",
+    "retro"
+  ],
+  "similar": [
+    "see-through-bangs",
+    "okappa",
+    "hime-cut"
+  ],
+  "confusing": [
+    {
+      "id": "see-through-bangs",
+      "difference": "シースルーバングは前髪を薄くして額を透けさせるのに対し、ぱっつん前髪は厚めにして毛先を一直線にそろえます。"
+    }
+  ],
+  "colors": [],
+  "vrchatTips": [
+    "ぱっつん前髪は、目の上にかかると表情が見えにくくなるので、まばたきとの干渉を確認する",
+    "人形のような雰囲気のアバターに合う"
+  ]
+}

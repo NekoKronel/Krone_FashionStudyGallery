@@ -40,6 +40,27 @@ export const TECHNIQUE_GROUPS = {
   vrchat: 'VRChat・アバター改変向け',
 } as const;
 
+export const HAIR_GROUPS = {
+  short: 'ショート',
+  bob: 'ボブ',
+  medium: 'ミディアム',
+  long: 'ロング',
+  arrange: 'アレンジ・まとめ髪',
+  bangs: '前髪',
+  mens: 'メンズヘア',
+  color: 'ヘアカラー',
+  character: 'キャラクター・ファンタジー',
+} as const;
+
+export const HAIR_LENGTH = {
+  'very-short': 'ベリーショート',
+  short: 'ショート（耳〜あご）',
+  bob: 'ボブ（あご〜肩上）',
+  medium: 'ミディアム（肩〜鎖骨）',
+  long: 'ロング（胸より下）',
+  any: '長さを問わない',
+} as const;
+
 export const TREND_TYPES = {
   genre: 'ジャンル',
   coordinate: 'コーディネート',
@@ -48,6 +69,7 @@ export const TREND_TYPES = {
   item: 'アイテム',
   term: '用語',
   vrchat: 'VRChat・バーチャル',
+  hair: '髪型',
 } as const;
 
 export const TREND_STATUS = {
@@ -98,6 +120,7 @@ export const KINDS = {
   term: 'ファッション用語',
   item: 'アイテム',
   technique: 'テクニック',
+  hairstyle: '髪型',
   trend: '最新トレンド',
 } as const;
 
@@ -106,6 +129,7 @@ export const KIND_PATHS = {
   term: '/terms',
   item: '/items',
   technique: '/techniques',
+  hairstyle: '/hairstyles',
   trend: '/trends',
 } as const;
 
@@ -113,6 +137,7 @@ export type StyleGroup = keyof typeof STYLE_GROUPS;
 export type TermGroup = keyof typeof TERM_GROUPS;
 export type ItemGroup = keyof typeof ITEM_GROUPS;
 export type TechniqueGroup = keyof typeof TECHNIQUE_GROUPS;
+export type HairGroup = keyof typeof HAIR_GROUPS;
 export type TrendType = keyof typeof TREND_TYPES;
 export type TrendStatus = keyof typeof TREND_STATUS;
 export type Confidence = keyof typeof CONFIDENCE;

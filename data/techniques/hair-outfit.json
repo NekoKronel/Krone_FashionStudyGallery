@@ -36,6 +36,14 @@
     "techniques": [
       "hat-selection",
       "texture-color-matching"
+    ],
+    "hairstyles": [
+      "twin-tail",
+      "hime-cut",
+      "bob",
+      "ponytail",
+      "updo",
+      "inner-color"
     ]
   },
   "sources": [
@@ -53,7 +61,7 @@
     }
   ],
   "createdAt": "2026-12-06",
-  "updatedAt": "2026-12-06",
+  "updatedAt": "2026-12-07",
   "verification": "source-linked",
   "kind": "technique",
   "group": "vrchat",

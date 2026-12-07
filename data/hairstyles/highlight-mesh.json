@@ -1,0 +1,104 @@
+{
+  "id": "highlight-mesh",
+  "name": "ハイライト・メッシュ",
+  "reading": "はいらいと・めっしゅ",
+  "aliases": [
+    "ハイライト",
+    "メッシュ"
+  ],
+  "summary": "髪の一部を筋状に明るく染めて、立体感やアクセントを出すヘアカラーです。",
+  "description": "細い毛束を選んで、ほかの部分より明るい色に染める方法です。細く多めに入れると全体が明るく立体的に見え（ハイライト）、太くはっきり入れると個性的なアクセントになります（メッシュ）。",
+  "tags": [
+    "ヘアカラー",
+    "立体感",
+    "ブリーチ"
+  ],
+  "attributes": {
+    "gender": [
+      "unisex"
+    ],
+    "formality": "casual",
+    "era": "modern",
+    "level": "intermediate",
+    "vrchat": true
+  },
+  "related": {
+    "styles": [
+      "street",
+      "y2k"
+    ],
+    "terms": [],
+    "items": [],
+    "techniques": [
+      "hair-outfit"
+    ],
+    "hairstyles": []
+  },
+  "sources": [
+    {
+      "title": "染髪（Wikipedia日本語版）",
+      "url": "https://ja.wikipedia.org/wiki/%E6%9F%93%E9%AB%AA",
+      "publisher": "Wikipedia",
+      "accessedAt": "2026-12-07"
+    }
+  ],
+  "createdAt": "2026-12-07",
+  "updatedAt": "2026-12-07",
+  "verification": "source-linked",
+  "kind": "hairstyle",
+  "group": "color",
+  "length": "any",
+  "history": "髪の一部を明るくする技術は欧米で発達し、日本では1990年代に「メッシュ」として流行したと言われます。現在は、白髪をなじませる目的や、立体感を出す目的でも広く使われています。",
+  "features": [
+    "筋状に明るい部分ができる",
+    "細く入れると自然、太く入れると個性的",
+    "髪に立体感が出る"
+  ],
+  "howToOrder": [
+    "「細めのハイライトを全体に」「顔まわりに太めのメッシュを」など、太さと位置を伝える",
+    "明るさ（ブリーチを使うか）を相談する"
+  ],
+  "styling": [
+    "色落ちを防ぐため、カラー用のシャンプーを使う",
+    "巻くとハイライトがより立体的に見える"
+  ],
+  "suitedFor": [
+    "髪に立体感を出したい人",
+    "白髪をなじませたい人"
+  ],
+  "points": [
+    "ハイライトはどんな服にも合わせやすい",
+    "太いメッシュはストリートやパンク系の服と相性が良い"
+  ],
+  "matchingStyles": [
+    "street",
+    "punk",
+    "y2k",
+    "mode-street",
+    "subculture",
+    "grunge"
+  ],
+  "similar": [
+    "inner-color",
+    "gradation-color"
+  ],
+  "confusing": [],
+  "colors": [
+    {
+      "name": "ゴールドベージュ",
+      "hex": "#d8b98a"
+    },
+    {
+      "name": "アッシュ",
+      "hex": "#a3a7ab"
+    },
+    {
+      "name": "ホワイト",
+      "hex": "#f2f2f2"
+    }
+  ],
+  "vrchatTips": [
+    "アバターでは、髪のテクスチャに明るい筋を描き足して再現する",
+    "前髪の一部に入れると、キャラクターの特徴として目立つ"
+  ]
+}

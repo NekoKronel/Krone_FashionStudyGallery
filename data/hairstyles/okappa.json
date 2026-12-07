@@ -1,0 +1,99 @@
+{
+  "id": "okappa",
+  "name": "おかっぱ（ぱっつんボブ）",
+  "reading": "おかっぱ",
+  "aliases": [
+    "ぱっつんボブ",
+    "おかっぱ頭"
+  ],
+  "summary": "前髪と毛先を一直線に切りそろえた、日本で昔から親しまれている髪型です。",
+  "description": "前髪をまっすぐ切りそろえ、後ろもあご〜首のあたりで水平に切った髪型です。昔ながらの子どもの髪型というイメージもありますが、現在では「ぱっつんボブ」として、個性的でおしゃれな髪型としても選ばれています。",
+  "tags": [
+    "ボブ",
+    "和風",
+    "レトロ",
+    "ぱっつん"
+  ],
+  "attributes": {
+    "gender": [
+      "ladies"
+    ],
+    "formality": "casual",
+    "era": "modern",
+    "level": "intermediate",
+    "vrchat": true
+  },
+  "related": {
+    "styles": [
+      "wafuu",
+      "retro"
+    ],
+    "terms": [],
+    "items": [],
+    "techniques": [
+      "hair-outfit",
+      "worldview-costume"
+    ],
+    "hairstyles": []
+  },
+  "sources": [
+    {
+      "title": "おかっぱ（Wikipedia日本語版）",
+      "url": "https://ja.wikipedia.org/wiki/%E3%81%8A%E3%81%8B%E3%81%A3%E3%81%B1",
+      "publisher": "Wikipedia",
+      "accessedAt": "2026-12-07"
+    }
+  ],
+  "createdAt": "2026-12-07",
+  "updatedAt": "2026-12-07",
+  "verification": "source-linked",
+  "kind": "hairstyle",
+  "group": "bob",
+  "length": "bob",
+  "history": "日本では昔から子どもの髪型として親しまれてきました。英語のボブカットとほぼ同じ形を指す言葉で、ファッションの分野ではレトロ・和風・モードなど、さまざまな雰囲気の表現に使われています。",
+  "features": [
+    "前髪も後ろもまっすぐ切りそろえる",
+    "毛先に重さがある",
+    "日本人形のような、レトロで印象的な見た目"
+  ],
+  "howToOrder": [
+    "「前髪ぱっつん、後ろもまっすぐのおかっぱ」と伝える",
+    "前髪の長さ（眉上・眉ちょうど）で印象が大きく変わる"
+  ],
+  "styling": [
+    "ストレートアイロンで前髪と毛先をまっすぐ整える",
+    "前髪が割れないよう、根元から乾かす"
+  ],
+  "suitedFor": [
+    "個性的で印象に残る髪型にしたい人",
+    "レトロ・和風の雰囲気が好きな人"
+  ],
+  "points": [
+    "和服や和風の小物と合わせると、伝統的な雰囲気が出る",
+    "モノトーンの服と合わせると、モードな印象になる"
+  ],
+  "matchingStyles": [
+    "wafuu",
+    "retro",
+    "subculture",
+    "mode",
+    "gothic",
+    "lolita"
+  ],
+  "similar": [
+    "bob",
+    "hime-cut",
+    "patsun-bangs"
+  ],
+  "confusing": [
+    {
+      "id": "bob",
+      "difference": "ボブはあご〜肩上の長さの髪型全体を指し、おかっぱはその中でも前髪と毛先をまっすぐ切りそろえた形を指すことが多い言葉です。"
+    }
+  ],
+  "colors": [],
+  "vrchatTips": [
+    "和風のアバターや、人形のような雰囲気のアバターに合う",
+    "前髪が目の上で一直線になるので、表情（まばたき）と干渉しないか確認する"
+  ]
+}

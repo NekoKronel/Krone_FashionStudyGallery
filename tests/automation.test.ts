@@ -101,7 +101,7 @@ const draft = (over: Partial<Draft> = {}): Draft => ({
   description: '国内外の媒体で、透け感のある素材を重ねるスタイルが紹介されています。下に着る服の色が見えるので、重ね方で印象を変えられます。',
   tags: ['素材'], trendType: 'material', gender: ['unisex'], formality: 'casual', era: 'modern', level: 'beginner', vrchat: true,
   reasons: ['複数の媒体で紹介'], features: ['透け感'], examples: ['シアーシャツ＋白T'], colors: [{ name: '白', hex: '#ffffff' }],
-  relatedStyles: ['mode', 'no-such-style'], relatedTerms: [], relatedItems: [], relatedTechniques: [],
+  relatedStyles: ['mode', 'no-such-style'], relatedTerms: [], relatedItems: [], relatedTechniques: [], relatedHairstyles: [],
   sourceIndexes: [0, 1], confidence: 'high', proposedStatus: 'current', ...over,
 });
 const ctx = { collected, existing, today: '2099-01-01', allowedDomains: [] as string[] };

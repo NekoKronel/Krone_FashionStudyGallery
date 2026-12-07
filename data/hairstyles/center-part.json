@@ -1,0 +1,98 @@
+{
+  "id": "center-part",
+  "name": "センターパート",
+  "reading": "せんたーぱーと",
+  "aliases": [
+    "センター分け",
+    "真ん中分け"
+  ],
+  "summary": "前髪を真ん中で分けて、左右に流した髪型です。男女ともに人気があります。",
+  "description": "前髪を顔の中心で分け、左右に流す髪型です。額が見えることで、すっきりと大人っぽい印象になります。メンズでは前髪を目の下くらいまで伸ばし、ゆるいカーブをつけるスタイルが人気です。",
+  "tags": [
+    "前髪",
+    "メンズ",
+    "ユニセックス",
+    "韓国風"
+  ],
+  "attributes": {
+    "gender": [
+      "unisex"
+    ],
+    "formality": "casual",
+    "era": "modern",
+    "level": "beginner",
+    "vrchat": true
+  },
+  "related": {
+    "styles": [
+      "korean-street",
+      "kireime-casual"
+    ],
+    "terms": [],
+    "items": [],
+    "techniques": [
+      "hair-outfit"
+    ],
+    "hairstyles": []
+  },
+  "sources": [
+    {
+      "title": "Curtained hair（Wikipedia英語版）",
+      "url": "https://en.wikipedia.org/wiki/Curtained_hair",
+      "publisher": "Wikipedia",
+      "accessedAt": "2026-12-07"
+    },
+    {
+      "title": "フリンジ (髪型)（Wikipedia日本語版）",
+      "url": "https://ja.wikipedia.org/wiki/%E3%83%95%E3%83%AA%E3%83%B3%E3%82%B8_(%E9%AB%AA%E5%9E%8B)",
+      "publisher": "Wikipedia",
+      "accessedAt": "2026-12-07"
+    }
+  ],
+  "createdAt": "2026-12-07",
+  "updatedAt": "2026-12-07",
+  "verification": "source-linked",
+  "kind": "hairstyle",
+  "group": "bangs",
+  "length": "any",
+  "history": "真ん中分けの前髪は、20世紀を通じて何度も流行しました。英語ではカーテンのように左右に開くことから「カーテンヘア」とも呼ばれ、2020年代には韓国の男性アイドルの影響で、メンズの定番になりました。",
+  "features": [
+    "前髪を真ん中で分ける",
+    "額が見え、すっきりする",
+    "左右にゆるいカーブをつけることが多い"
+  ],
+  "howToOrder": [
+    "「前髪は目の下くらいでセンターパートにしたい」と伝える",
+    "メンズは、サイドを短くするか（ツーブロックなど）も合わせて決める"
+  ],
+  "styling": [
+    "ドライヤーで根元を左右に立ち上げるように乾かす",
+    "コテやアイロンで前髪にゆるいカーブをつける"
+  ],
+  "suitedFor": [
+    "大人っぽく、すっきりした印象にしたい人",
+    "前髪を伸ばしている途中の人"
+  ],
+  "points": [
+    "シャツやジャケットなどのきれいめな服と合う",
+    "ストリート系の服に合わせても、清潔感が出る"
+  ],
+  "matchingStyles": [
+    "korean-street",
+    "kireime-casual",
+    "minimal",
+    "mode",
+    "normcore",
+    "simple-casual"
+  ],
+  "similar": [
+    "see-through-bangs",
+    "two-block"
+  ],
+  "confusing": [],
+  "colors": [],
+  "vrchatTips": [
+    "センターパートは男性・女性どちらのアバターにも使える",
+    "額が見えるので、アバターの眉の形や位置が目立つ"
+  ]
+}

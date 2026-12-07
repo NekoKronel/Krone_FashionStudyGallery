@@ -27,6 +27,10 @@ describe('全文検索', () => {
     const b = search(allEntries, 'デニム ジャケット').results.length;
     expect(b).toBeLessThanOrEqual(a);
   });
+  it('髪型も検索できる（ひらがな・別名）', () => {
+    expect(search(allEntries, 'ついんてーる').results.some((e) => e.kind === 'hairstyle' && e.id === 'twin-tail')).toBe(true);
+    expect(search(allEntries, 'ツインテ').results.some((e) => e.id === 'twin-tail')).toBe(true);
+  });
   it('該当なしは0件', () => {
     expect(search(allEntries, 'zzzzzzzzqqq').results).toEqual([]);
   });

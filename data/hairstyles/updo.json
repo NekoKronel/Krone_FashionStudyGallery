@@ -1,0 +1,107 @@
+{
+  "id": "updo",
+  "name": "アップスタイル（シニヨン・夜会巻き）",
+  "reading": "あっぷすたいる",
+  "aliases": [
+    "シニヨン",
+    "夜会巻き",
+    "まとめ髪"
+  ],
+  "summary": "髪全体を上げて後頭部などにまとめる、上品でフォーマルな髪型です。",
+  "description": "髪を下ろさずに、全体をまとめ上げて留める髪型の総称です。後頭部で丸くまとめるシニヨンや、髪をねじり上げてまとめる夜会巻きなどがあります。首元がすっきりして、結婚式やパーティーなどのフォーマルな場面によく使われます。",
+  "tags": [
+    "まとめ髪",
+    "フォーマル",
+    "上品"
+  ],
+  "attributes": {
+    "gender": [
+      "ladies"
+    ],
+    "formality": "formal",
+    "era": "classic",
+    "level": "intermediate",
+    "vrchat": true
+  },
+  "related": {
+    "styles": [
+      "classical",
+      "dress-casual"
+    ],
+    "terms": [],
+    "items": [
+      "necklace"
+    ],
+    "techniques": [
+      "hair-outfit",
+      "casual-formal-balance"
+    ],
+    "hairstyles": []
+  },
+  "sources": [
+    {
+      "title": "アップスタイル（Wikipedia日本語版）",
+      "url": "https://ja.wikipedia.org/wiki/%E3%82%A2%E3%83%83%E3%83%97%E3%82%B9%E3%82%BF%E3%82%A4%E3%83%AB",
+      "publisher": "Wikipedia",
+      "accessedAt": "2026-12-07"
+    },
+    {
+      "title": "シニヨン（Wikipedia日本語版）",
+      "url": "https://ja.wikipedia.org/wiki/%E3%82%B7%E3%83%8B%E3%83%A8%E3%83%B3",
+      "publisher": "Wikipedia",
+      "accessedAt": "2026-12-07"
+    },
+    {
+      "title": "夜会巻き（Wikipedia日本語版）",
+      "url": "https://ja.wikipedia.org/wiki/%E5%A4%9C%E4%BC%9A%E5%B7%BB%E3%81%8D",
+      "publisher": "Wikipedia",
+      "accessedAt": "2026-12-07"
+    }
+  ],
+  "createdAt": "2026-12-07",
+  "updatedAt": "2026-12-07",
+  "verification": "source-linked",
+  "kind": "hairstyle",
+  "group": "arrange",
+  "length": "any",
+  "history": "髪をまとめ上げる形は、欧米ではドレスとともに発展し、日本では明治時代の西洋化の中で「夜会巻き」などが生まれたとされます。現在も、フォーマルな場の髪型の基本になっています。",
+  "features": [
+    "髪全体をまとめ上げる",
+    "首元やうなじが見える",
+    "上品でフォーマルな印象"
+  ],
+  "howToOrder": [
+    "結婚式などでは、美容室で「ヘアセット」を予約するのが一般的",
+    "着る服やドレスの写真を見せると、合う形を提案してもらいやすい"
+  ],
+  "styling": [
+    "ピンでしっかり固定し、仕上げにスプレーで整える",
+    "顔まわりに少し後れ毛を残すと、やわらかい印象になる"
+  ],
+  "suitedFor": [
+    "フォーマルな場に出る人",
+    "首元やアクセサリーを見せたい人"
+  ],
+  "points": [
+    "ドレスや着物など、フォーマルな服と合わせる",
+    "ネックレスやイヤリングが映える"
+  ],
+  "matchingStyles": [
+    "classical",
+    "dress-casual",
+    "feminine",
+    "wafuu",
+    "high-fashion",
+    "steampunk"
+  ],
+  "similar": [
+    "odango",
+    "amikomi"
+  ],
+  "confusing": [],
+  "colors": [],
+  "vrchatTips": [
+    "アップスタイルはうなじが見えるため、衣装の背中や首元のデザインが映える",
+    "貴族やお嬢様系の世界観のアバターに合う"
+  ]
+}

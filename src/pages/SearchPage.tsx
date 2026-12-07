@@ -2,7 +2,7 @@ import { useMemo } from 'react';
 import { Link } from 'react-router-dom';
 import { useClientSearchParams } from '../utils/hydration';
 import { allEntries } from '../data';
-import { ERA, FORMALITY, GENDER, ITEM_GROUPS, KINDS, LEVEL, STYLE_GROUPS, TECHNIQUE_GROUPS, TERM_GROUPS, TREND_TYPES } from '../data/labels';
+import { ERA, FORMALITY, GENDER, HAIR_GROUPS, ITEM_GROUPS, KINDS, LEVEL, STYLE_GROUPS, TECHNIQUE_GROUPS, TERM_GROUPS, TREND_TYPES } from '../data/labels';
 import { Breadcrumbs } from '../components/Breadcrumbs';
 import { CardGrid } from '../components/EntryCard';
 import { SearchBox } from '../components/SearchBox';
@@ -11,7 +11,7 @@ import { useHead } from '../utils/seo';
 import { useViews } from '../utils/storage';
 
 const GROUPS_BY_KIND: Record<string, Record<string, string>> = {
-  style: STYLE_GROUPS, term: TERM_GROUPS, item: ITEM_GROUPS, technique: TECHNIQUE_GROUPS, trend: TREND_TYPES,
+  style: STYLE_GROUPS, term: TERM_GROUPS, item: ITEM_GROUPS, technique: TECHNIQUE_GROUPS, hairstyle: HAIR_GROUPS, trend: TREND_TYPES,
 };
 const POPULAR_TAGS = ['初心者', '配色', 'シルエット', 'VRChat', 'ゴシック', 'ストリート', '韓国', '和風', 'ファンタジー', 'レイヤード', '素材', '小物'];
 
@@ -31,7 +31,7 @@ export function SearchPage() {
     tag: sp.get('tag') || undefined,
   };
   const sort = (sp.get('sort') as SortKey) || (q ? 'relevance' : 'reading');
-  useHead({ title: q ? `「${q}」の検索結果` : 'サイト内検索', description: 'ジャンル・用語・アイテム・テクニック・トレンド記事を横断検索できます。', path: '/search', noindex: !!q });
+  useHead({ title: q ? `「${q}」の検索結果` : 'サイト内検索', description: 'ジャンル・用語・アイテム・テクニック・髪型・トレンド記事を横断検索できます。', path: '/search', noindex: !!q });
   const results = useMemo(() => {
     const r = search(allEntries, q, f);
     return sortEntries(r.results, sort, views, r.scores);

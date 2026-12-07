@@ -1,0 +1,86 @@
+{
+  "id": "see-through-bangs",
+  "name": "シースルーバング",
+  "reading": "しーするーばんぐ",
+  "aliases": [
+    "シースルー前髪"
+  ],
+  "summary": "前髪の量を少なくして、額が透けて見えるようにした軽い前髪です。",
+  "description": "前髪をつくるときに毛量を少なめにし、すき間から額が見えるようにした前髪です。重たく見えず、軽やかでやわらかい印象になります。韓国のファッションの影響で、日本でも定番になりました。",
+  "tags": [
+    "前髪",
+    "韓国風",
+    "ナチュラル"
+  ],
+  "attributes": {
+    "gender": [
+      "ladies"
+    ],
+    "formality": "casual",
+    "era": "modern",
+    "level": "beginner",
+    "vrchat": true
+  },
+  "related": {
+    "styles": [
+      "korean-street"
+    ],
+    "terms": [],
+    "items": [],
+    "techniques": [
+      "hair-outfit"
+    ],
+    "hairstyles": []
+  },
+  "sources": [
+    {
+      "title": "フリンジ (髪型)（Wikipedia日本語版）",
+      "url": "https://ja.wikipedia.org/wiki/%E3%83%95%E3%83%AA%E3%83%B3%E3%82%B8_(%E9%AB%AA%E5%9E%8B)",
+      "publisher": "Wikipedia",
+      "accessedAt": "2026-12-07"
+    }
+  ],
+  "createdAt": "2026-12-07",
+  "updatedAt": "2026-12-07",
+  "verification": "source-linked",
+  "kind": "hairstyle",
+  "group": "bangs",
+  "length": "any",
+  "history": "韓国の芸能人の髪型として注目され、2010年代後半から日本でも広く知られるようになりました。英語の「シースルー（透けて見える）」と「バング（前髪）」を組み合わせた呼び方です。",
+  "features": [
+    "前髪の量が少なく、額が透けて見える",
+    "軽くやわらかい印象",
+    "目元にかかる長さにすることが多い"
+  ],
+  "howToOrder": [
+    "「前髪は薄めのシースルーバングで」と伝える",
+    "量をどれくらい取るか、写真で確認する"
+  ],
+  "styling": [
+    "細めのコテやアイロンで軽くカーブをつける",
+    "スタイリング剤はつけすぎると束になりすぎるので少量にする"
+  ],
+  "suitedFor": [
+    "前髪をつくりたいけれど、重く見せたくない人",
+    "ナチュラルでやわらかい印象にしたい人"
+  ],
+  "points": [
+    "韓国風のカジュアルや、フェミニンな服と相性が良い"
+  ],
+  "matchingStyles": [
+    "korean-street",
+    "feminine",
+    "girly",
+    "kireime-casual",
+    "french-girly"
+  ],
+  "similar": [
+    "patsun-bangs",
+    "center-part"
+  ],
+  "confusing": [],
+  "colors": [],
+  "vrchatTips": [
+    "薄い前髪は、アバターの目元を隠しすぎず、表情が見えやすい"
+  ]
+}

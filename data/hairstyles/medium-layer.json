@@ -1,0 +1,102 @@
+{
+  "id": "medium-layer",
+  "name": "ミディアムレイヤー",
+  "reading": "みでぃあむれいやー",
+  "aliases": [
+    "レイヤーカット"
+  ],
+  "summary": "肩〜鎖骨くらいの長さに段（レイヤー）を入れて、軽さと動きを出した髪型です。",
+  "description": "肩から鎖骨くらいの長さの髪に、上の髪を短く・下の髪を長くする段（レイヤー）を入れる髪型です。毛先が軽くなり、巻いたときにふんわりとした動きが出やすくなります。",
+  "tags": [
+    "ミディアム",
+    "レイヤー",
+    "定番"
+  ],
+  "attributes": {
+    "gender": [
+      "ladies"
+    ],
+    "formality": "casual",
+    "era": "modern",
+    "level": "beginner",
+    "vrchat": true
+  },
+  "related": {
+    "styles": [
+      "feminine"
+    ],
+    "terms": [],
+    "items": [],
+    "techniques": [
+      "hair-outfit",
+      "collar-sleeve-hem"
+    ],
+    "hairstyles": []
+  },
+  "sources": [
+    {
+      "title": "Layered hair（Wikipedia英語版）",
+      "url": "https://en.wikipedia.org/wiki/Layered_hair",
+      "publisher": "Wikipedia",
+      "accessedAt": "2026-12-07"
+    },
+    {
+      "title": "ヘアスタイル（Wikipedia日本語版）",
+      "url": "https://ja.wikipedia.org/wiki/%E3%83%98%E3%82%A2%E3%82%B9%E3%82%BF%E3%82%A4%E3%83%AB#%E3%83%98%E3%82%A2%E3%82%B9%E3%82%BF%E3%82%A4%E3%83%AB%E3%81%AE%E5%88%86%E9%A1%9E",
+      "publisher": "Wikipedia",
+      "accessedAt": "2026-12-07"
+    }
+  ],
+  "createdAt": "2026-12-07",
+  "updatedAt": "2026-12-07",
+  "verification": "source-linked",
+  "kind": "hairstyle",
+  "group": "medium",
+  "length": "medium",
+  "history": "髪に段をつけて動きを出す切り方は、20世紀後半に広く使われるようになりました。ミディアムの長さは結ぶ・巻く・下ろすなどアレンジがしやすく、日本でも定番の長さです。",
+  "features": [
+    "肩〜鎖骨くらいの長さ",
+    "段を入れて毛先を軽くする",
+    "顔まわりにも短い段を入れることが多い"
+  ],
+  "howToOrder": [
+    "「鎖骨くらいの長さで、顔まわりから段を入れる」と伝える",
+    "段の入れ方（軽め・多め）を、写真で確認する",
+    "結ぶことが多いなら、短い段を入れすぎないよう伝える"
+  ],
+  "styling": [
+    "毛先を32mm前後のコテで軽く巻くと、段の動きが出る",
+    "スタイリング剤はオイルやミルクで軽く仕上げる"
+  ],
+  "suitedFor": [
+    "ほどよい長さで、いろいろなアレンジを楽しみたい人",
+    "髪の量が多く、重く見えるのが気になる人"
+  ],
+  "points": [
+    "どんな服装にも合わせやすい",
+    "ニットの首元やシャツの襟と重なる長さなので、襟元の形と合わせて選ぶとよい"
+  ],
+  "matchingStyles": [
+    "feminine",
+    "kireime-casual",
+    "casual",
+    "french-girly",
+    "korean-street"
+  ],
+  "similar": [
+    "sotohane",
+    "long-layer",
+    "wolf-cut"
+  ],
+  "confusing": [
+    {
+      "id": "wolf-cut",
+      "difference": "ウルフカットはえり足を長く残してトップを短くする、メリハリの強い段の入れ方です。ミディアムレイヤーは全体を自然につなげます。"
+    }
+  ],
+  "colors": [],
+  "vrchatTips": [
+    "ミディアムの髪は肩に当たる位置で揺れるので、PhysBonesの当たり判定を調整する",
+    "服の襟と髪が重なるため、貫通しないか確認する"
+  ]
+}

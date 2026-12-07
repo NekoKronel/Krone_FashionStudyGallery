@@ -105,17 +105,25 @@ export function validateAll(files: LoadedFile[]): { errors: string[]; warnings: 
     check('related.terms', e.related.terms, hasTI);
     check('related.items', e.related.items, hasTI);
     check('related.techniques', e.related.techniques, (id) => has('technique', id));
+    check('related.hairstyles', e.related.hairstyles, (id) => has('hairstyle', id));
     if (e.kind === 'style') {
       check('compatible', e.compatible, (id) => has('style', id));
       check('similar', e.similar, (id) => has('style', id));
       check('confusing', e.confusing.map((c) => c.id), (id) => has('style', id));
       if (e.compatible.includes(e.id) || e.similar.includes(e.id)) errors.push(`${f.rel}: 自分自身を参照しています`);
     }
+    if (e.kind === 'hairstyle') {
+      check('matchingStyles', e.matchingStyles, (id) => has('style', id));
+      check('similar', e.similar, (id) => has('hairstyle', id));
+      check('confusing', e.confusing.map((c) => c.id), (id) => has('hairstyle', id));
+      if (e.similar.includes(e.id)) errors.push(`${f.rel}: 自分自身を参照しています`);
+      if (e.matchingStyles.length === 0) warnings.push(`${f.rel}: 合うファッションジャンルが登録されていません`);
+    }
     if (e.kind === 'term' || e.kind === 'item') {
       check('similarTerms', e.similarTerms, hasTI);
       check('confusingTerms', e.confusingTerms.map((c) => c.id), hasTI);
     }
-    const total = e.related.styles.length + e.related.terms.length + e.related.items.length + e.related.techniques.length;
+    const total = e.related.styles.length + e.related.terms.length + e.related.items.length + e.related.techniques.length + e.related.hairstyles.length;
     if (total === 0) warnings.push(`${f.rel}: 関連情報が1件もありません`);
   }
   return { errors, warnings };

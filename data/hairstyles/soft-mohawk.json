@@ -1,0 +1,93 @@
+{
+  "id": "soft-mohawk",
+  "name": "ソフトモヒカン",
+  "reading": "そふともひかん",
+  "aliases": [
+    "ソフモヒ"
+  ],
+  "summary": "トップを中心に髪を立ち上げ、サイドは短くした、モヒカンを控えめにした髪型です。",
+  "description": "頭の真ん中（トップ）の髪をやや長めに残して立ち上げ、サイドを短めにする髪型です。モヒカン刈りほど極端ではなく、さわやかで活動的な印象になります。",
+  "tags": [
+    "メンズ",
+    "ショート",
+    "さわやか"
+  ],
+  "attributes": {
+    "gender": [
+      "mens"
+    ],
+    "formality": "casual",
+    "era": "modern",
+    "level": "beginner",
+    "vrchat": true
+  },
+  "related": {
+    "styles": [
+      "sports-mix",
+      "amekaji"
+    ],
+    "terms": [],
+    "items": [],
+    "techniques": [
+      "hair-outfit"
+    ],
+    "hairstyles": []
+  },
+  "sources": [
+    {
+      "title": "ソフトモヒカン（Wikipedia日本語版）",
+      "url": "https://ja.wikipedia.org/wiki/%E3%82%BD%E3%83%95%E3%83%88%E3%83%A2%E3%83%92%E3%82%AB%E3%83%B3",
+      "publisher": "Wikipedia",
+      "accessedAt": "2026-12-07"
+    },
+    {
+      "title": "モヒカン刈り（Wikipedia日本語版）",
+      "url": "https://ja.wikipedia.org/wiki/%E3%83%A2%E3%83%92%E3%82%AB%E3%83%B3%E5%88%88%E3%82%8A",
+      "publisher": "Wikipedia",
+      "accessedAt": "2026-12-07"
+    }
+  ],
+  "createdAt": "2026-12-07",
+  "updatedAt": "2026-12-07",
+  "verification": "source-linked",
+  "kind": "hairstyle",
+  "group": "mens",
+  "length": "short",
+  "history": "頭の中央だけ髪を残すモヒカン刈りは、パンクファッションの象徴として知られます。それを日常向けに控えめにしたのがソフトモヒカンで、日本では2000年代に男性の定番の髪型として広まりました。",
+  "features": [
+    "トップの髪を立ち上げる",
+    "サイドは短め",
+    "さわやかで活発な印象"
+  ],
+  "howToOrder": [
+    "「ソフトモヒカンで、サイドは短め、トップは立ち上がる長さ」と伝える",
+    "トップの長さと、サイドの刈り上げの有無を決める"
+  ],
+  "styling": [
+    "ワックスをトップ中心につけ、中央に集めるように立ち上げる",
+    "前髪は少し上げると、さわやかさが増す"
+  ],
+  "suitedFor": [
+    "さわやか・スポーティーな印象にしたい人",
+    "髪をセットする時間を短くしたい人"
+  ],
+  "points": [
+    "スポーツミックスやカジュアルな服と相性が良い"
+  ],
+  "matchingStyles": [
+    "sports-mix",
+    "casual",
+    "amekaji",
+    "street",
+    "skater"
+  ],
+  "similar": [
+    "two-block",
+    "fade-cut"
+  ],
+  "confusing": [],
+  "colors": [],
+  "vrchatTips": [
+    "トップの立ち上がりは、帽子と干渉しやすいので注意する"
+  ]
+}

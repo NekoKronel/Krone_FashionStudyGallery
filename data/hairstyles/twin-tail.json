@@ -1,0 +1,95 @@
+{
+  "id": "twin-tail",
+  "name": "ツインテール",
+  "reading": "ついんてーる",
+  "aliases": [
+    "ツインテ",
+    "二つ結び"
+  ],
+  "summary": "髪を左右二つに分けて結び、垂らした髪型です。かわいらしく若々しい印象になります。",
+  "description": "髪を真ん中で左右に分け、耳の上や下の位置でそれぞれ結ぶ髪型です。高い位置で結ぶと元気に、低い位置で結ぶと落ち着いた印象になります。アニメやゲームのキャラクターの髪型としてもよく知られています。",
+  "tags": [
+    "まとめ髪",
+    "アレンジ",
+    "かわいい",
+    "キャラクター"
+  ],
+  "attributes": {
+    "gender": [
+      "ladies"
+    ],
+    "formality": "casual",
+    "era": "fantasy",
+    "level": "beginner",
+    "vrchat": true
+  },
+  "related": {
+    "styles": [
+      "jirai-kei",
+      "ryosangata"
+    ],
+    "terms": [],
+    "items": [
+      "choker"
+    ],
+    "techniques": [
+      "hair-outfit",
+      "worldview-costume"
+    ],
+    "hairstyles": []
+  },
+  "sources": [
+    {
+      "title": "ツインテール（Wikipedia日本語版）",
+      "url": "https://ja.wikipedia.org/wiki/%E3%83%84%E3%82%A4%E3%83%B3%E3%83%86%E3%83%BC%E3%83%AB",
+      "publisher": "Wikipedia",
+      "accessedAt": "2026-12-07"
+    }
+  ],
+  "createdAt": "2026-12-07",
+  "updatedAt": "2026-12-07",
+  "verification": "source-linked",
+  "kind": "hairstyle",
+  "group": "arrange",
+  "length": "any",
+  "history": "二つ結びの髪型は昔から世界各地に見られます。「ツインテール」という呼び方は日本で広まった和製英語とされ、アニメ・ゲームなどのキャラクター文化の中で、かわいらしさを表す代表的な髪型になりました。",
+  "features": [
+    "左右二つに結ぶ",
+    "結ぶ高さで印象が変わる",
+    "毛先が左右に揺れる"
+  ],
+  "howToOrder": [
+    "結んだときに毛先がきれいにそろう長さを相談する",
+    "分け目をまっすぐ出したいなら、前髪とのつながりも相談する"
+  ],
+  "styling": [
+    "分け目はくしでまっすぐ取る",
+    "結び目にリボンやシュシュをつけると、かわいさが増す",
+    "毛先を軽く巻くと、ふんわりとした印象になる"
+  ],
+  "suitedFor": [
+    "かわいらしい・元気な印象にしたい人",
+    "キャラクターらしさを出したい人"
+  ],
+  "points": [
+    "地雷系・量産型・ロリータなど、かわいい系の服と相性が良い",
+    "リボンの色を服の色とそろえると、統一感が出る"
+  ],
+  "matchingStyles": [
+    "jirai-kei",
+    "ryosangata",
+    "lolita",
+    "girly",
+    "subculture",
+    "y2k"
+  ],
+  "similar": [
+    "ponytail"
+  ],
+  "confusing": [],
+  "colors": [],
+  "vrchatTips": [
+    "ツインテールはアバターの髪型の定番で、揺れ方の調整で印象が大きく変わる",
+    "リボンなどの髪飾りを衣装の配色に合わせると、統一感が出る"
+  ]
+}

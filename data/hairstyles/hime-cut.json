@@ -1,0 +1,95 @@
+{
+  "id": "hime-cut",
+  "name": "姫カット",
+  "reading": "ひめかっと",
+  "aliases": [
+    "姫カ"
+  ],
+  "summary": "顔の横の髪をほお〜あごの長さで切りそろえ、前髪もぱっつんにした髪型です。",
+  "description": "ロングヘアのうち、顔の両サイドの髪（サイドの毛）だけをほおやあごの長さで一直線に切りそろえる、独特の形の髪型です。前髪もまっすぐ切ることが多く、お姫様のような上品で印象的な雰囲気になります。",
+  "tags": [
+    "ロング",
+    "和風",
+    "地雷系",
+    "個性的"
+  ],
+  "attributes": {
+    "gender": [
+      "ladies"
+    ],
+    "formality": "casual",
+    "era": "classic",
+    "level": "intermediate",
+    "vrchat": true
+  },
+  "related": {
+    "styles": [
+      "jirai-kei",
+      "gothic",
+      "wafuu"
+    ],
+    "terms": [],
+    "items": [],
+    "techniques": [
+      "hair-outfit",
+      "worldview-costume"
+    ],
+    "hairstyles": []
+  },
+  "sources": [
+    {
+      "title": "姫カット（Wikipedia日本語版）",
+      "url": "https://ja.wikipedia.org/wiki/%E5%A7%AB%E3%82%AB%E3%83%83%E3%83%88",
+      "publisher": "Wikipedia",
+      "accessedAt": "2026-12-07"
+    }
+  ],
+  "createdAt": "2026-12-07",
+  "updatedAt": "2026-12-07",
+  "verification": "source-linked",
+  "kind": "hairstyle",
+  "group": "long",
+  "length": "long",
+  "history": "平安時代の貴族女性の髪型で、成人の儀式として顔の横の髪を切りそろえた「鬢削ぎ（びんそぎ）」が由来とされます。現代では、地雷系やゴシック、ロリータなどのファッションでも取り入れられています。",
+  "features": [
+    "顔の横の髪をほお〜あごで切りそろえる",
+    "前髪はぱっつんが多い",
+    "後ろはまっすぐなロング"
+  ],
+  "howToOrder": [
+    "「姫カットで、サイドはあごの長さ」とサイドの長さを伝える",
+    "前髪とサイドの髪のつながり方を写真で確認する",
+    "取り扱いがある美容室か事前に確認すると安心"
+  ],
+  "styling": [
+    "ストレートアイロンでサイドと前髪をまっすぐ整える",
+    "サイドの毛先が外にはねないよう、内側にアイロンを当てる"
+  ],
+  "suitedFor": [
+    "個性的で印象に残る髪型にしたい人",
+    "まっすぐでツヤのある髪の人は形がきれいに出やすい"
+  ],
+  "points": [
+    "ロリータやゴシックなど、装飾の多い服と合わせると世界観がそろう",
+    "和服とも相性が良い"
+  ],
+  "matchingStyles": [
+    "jirai-kei",
+    "gothic",
+    "lolita",
+    "wafuu",
+    "ryosangata",
+    "dark-fantasy"
+  ],
+  "similar": [
+    "okappa",
+    "straight-long",
+    "patsun-bangs"
+  ],
+  "confusing": [],
+  "colors": [],
+  "vrchatTips": [
+    "姫カットはアバター向けの髪型アセットでも人気が高い",
+    "サイドの髪が顔の輪郭を隠すため、アバターの顔の形をカバーしやすい"
+  ]
+}

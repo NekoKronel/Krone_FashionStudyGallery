@@ -1,0 +1,97 @@
+{
+  "id": "fade-cut",
+  "name": "フェードカット",
+  "reading": "ふぇーどかっと",
+  "aliases": [
+    "フェード",
+    "スキンフェード"
+  ],
+  "summary": "サイドとえり足を、下から上に向かってグラデーションのように短く刈り上げた髪型です。",
+  "description": "バリカンを使い、地肌に近い短さから少しずつ長くなるように、サイドとえり足をなめらかにつなげる髪型です。色が薄くなっていく（フェードする）ように見えることから名付けられました。シャープでおしゃれな印象になります。",
+  "tags": [
+    "メンズ",
+    "ショート",
+    "バーバー"
+  ],
+  "attributes": {
+    "gender": [
+      "mens"
+    ],
+    "formality": "casual",
+    "era": "modern",
+    "level": "intermediate",
+    "vrchat": true
+  },
+  "related": {
+    "styles": [
+      "street"
+    ],
+    "terms": [],
+    "items": [
+      "cap"
+    ],
+    "techniques": [
+      "hair-outfit"
+    ],
+    "hairstyles": []
+  },
+  "sources": [
+    {
+      "title": "フェードカット（Wikipedia日本語版）",
+      "url": "https://ja.wikipedia.org/wiki/%E3%83%95%E3%82%A7%E3%83%BC%E3%83%89%E3%82%AB%E3%83%83%E3%83%88",
+      "publisher": "Wikipedia",
+      "accessedAt": "2026-12-07"
+    }
+  ],
+  "createdAt": "2026-12-07",
+  "updatedAt": "2026-12-07",
+  "verification": "source-linked",
+  "kind": "hairstyle",
+  "group": "mens",
+  "length": "very-short",
+  "history": "アメリカの理容店（バーバー）の技術として発達し、ヒップホップなどのストリート文化とともに広まったとされます。日本でも2010年代以降、バーバースタイルの流行とともに人気が高まりました。",
+  "features": [
+    "刈り上げの長さが下から上へなめらかに変わる",
+    "サイドやえり足が地肌に近い短さ",
+    "シャープで立体的な印象"
+  ],
+  "howToOrder": [
+    "「フェードカット、一番短いところは◯mm」と伝える",
+    "フェードの始まる高さ（ロー・ミッド・ハイ）を決める",
+    "バーバー（理容店）のほうが得意な場合が多い"
+  ],
+  "styling": [
+    "上の髪はポマードやジェルでツヤを出してまとめることが多い",
+    "グラデーションをきれいに保つには、2〜3週間ごとの手入れが目安"
+  ],
+  "suitedFor": [
+    "シャープ・クールな印象にしたい人",
+    "短髪でもおしゃれ感を出したい人"
+  ],
+  "points": [
+    "ストリートやスポーツ系の服とよく合う",
+    "スーツに合わせると、クラシックで男らしい雰囲気になる"
+  ],
+  "matchingStyles": [
+    "street",
+    "sports-mix",
+    "mode-street",
+    "trad",
+    "military"
+  ],
+  "similar": [
+    "two-block",
+    "buzz-cut"
+  ],
+  "confusing": [
+    {
+      "id": "two-block",
+      "difference": "ツーブロックは上下の長さをはっきり分けますが、フェードカットは短い部分から長い部分へなめらかにつなげます。"
+    }
+  ],
+  "colors": [],
+  "vrchatTips": [
+    "フェードのグラデーションは、頭部のテクスチャで表現することが多い",
+    "ストリート系の男性アバターで雰囲気を出しやすい"
+  ]
+}

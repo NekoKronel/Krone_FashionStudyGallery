@@ -1,0 +1,100 @@
+{
+  "id": "mash-short",
+  "name": "マッシュショート",
+  "reading": "まっしゅしょーと",
+  "aliases": [
+    "マッシュ",
+    "マッシュルームカット"
+  ],
+  "summary": "きのこのように丸く、前髪を重めにおろしたショートヘアです。男女どちらにも人気があります。",
+  "description": "頭の形に沿って丸いシルエットを作り、前髪からサイドまでをつなげて重めにおろす髪型です。名前は英語のマッシュルーム（きのこ）から来ています。やわらかく、少し幼い印象になります。",
+  "tags": [
+    "ショート",
+    "ユニセックス",
+    "メンズ"
+  ],
+  "attributes": {
+    "gender": [
+      "unisex"
+    ],
+    "formality": "casual",
+    "era": "modern",
+    "level": "beginner",
+    "vrchat": true
+  },
+  "related": {
+    "styles": [
+      "korean-street",
+      "genderless"
+    ],
+    "terms": [],
+    "items": [
+      "hoodie",
+      "sweater"
+    ],
+    "techniques": [
+      "hair-outfit"
+    ],
+    "hairstyles": []
+  },
+  "sources": [
+    {
+      "title": "マッシュルームカット（Wikipedia日本語版）",
+      "url": "https://ja.wikipedia.org/wiki/%E3%83%9E%E3%83%83%E3%82%B7%E3%83%A5%E3%83%AB%E3%83%BC%E3%83%A0%E3%82%AB%E3%83%83%E3%83%88",
+      "publisher": "Wikipedia",
+      "accessedAt": "2026-12-07"
+    }
+  ],
+  "createdAt": "2026-12-07",
+  "updatedAt": "2026-12-07",
+  "verification": "source-linked",
+  "kind": "hairstyle",
+  "group": "short",
+  "length": "short",
+  "history": "丸いきのこ形の髪型はマッシュルームカットと呼ばれ、1960年代に音楽グループの髪型として世界的に知られるようになりました。日本では毛先を軽くした「マッシュ」が、男女ともに定番になっています。",
+  "features": [
+    "丸いシルエット",
+    "前髪は眉くらいの長さで重め",
+    "毛先を内側に入れて自然にまとめる"
+  ],
+  "howToOrder": [
+    "「丸みのあるマッシュショート、前髪は眉下くらい」と伝える",
+    "重すぎないよう、毛先を軽くしてほしいかどうかを伝える",
+    "メンズの場合は、えり足や耳まわりを刈り上げるかを決める"
+  ],
+  "styling": [
+    "ドライヤーで毛先を内側に入れるように乾かす",
+    "ワックスは少量にして、丸みをつぶさないようにする"
+  ],
+  "suitedFor": [
+    "やわらかく、親しみやすい印象にしたい人",
+    "額を出すのが苦手な人"
+  ],
+  "points": [
+    "ニットやパーカーなど、ゆるめのカジュアルな服と合う",
+    "モノトーンでまとめるとモードな雰囲気にもなる"
+  ],
+  "matchingStyles": [
+    "korean-street",
+    "casual",
+    "genderless",
+    "simple-casual",
+    "subculture",
+    "unisex-style"
+  ],
+  "similar": [
+    "handsome-short",
+    "okappa"
+  ],
+  "confusing": [
+    {
+      "id": "okappa",
+      "difference": "おかっぱは毛先を一直線に切りそろえるのに対し、マッシュは毛先を内側に入れて丸みを出します。"
+    }
+  ],
+  "colors": [],
+  "vrchatTips": [
+    "丸いシルエットはアバターの顔を小さく見せやすい",
+    "前髪が目にかかりすぎると表情が見えにくくなるので、長さを調整する"
+  ]
+}

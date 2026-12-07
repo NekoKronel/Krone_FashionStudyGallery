@@ -1,0 +1,92 @@
+{
+  "id": "all-back",
+  "name": "オールバック",
+  "reading": "おーるばっく",
+  "aliases": [
+    "スリックバック"
+  ],
+  "summary": "前髪を含む髪全体を後ろへなでつけた、額を出す髪型です。",
+  "description": "前髪やサイドの髪をすべて後ろに流し、整髪料で固定する髪型です。額がしっかり見えるため、大人っぽく、自信のある印象になります。ツヤを出せばフォーマル、少し崩せばカジュアルな雰囲気にもなります。",
+  "tags": [
+    "メンズ",
+    "フォーマル",
+    "大人っぽい"
+  ],
+  "attributes": {
+    "gender": [
+      "mens"
+    ],
+    "formality": "formal",
+    "era": "classic",
+    "level": "intermediate",
+    "vrchat": true
+  },
+  "related": {
+    "styles": [
+      "trad",
+      "classical"
+    ],
+    "terms": [],
+    "items": [
+      "tailored-jacket"
+    ],
+    "techniques": [
+      "hair-outfit",
+      "casual-formal-balance"
+    ],
+    "hairstyles": []
+  },
+  "sources": [
+    {
+      "title": "オールバック（Wikipedia日本語版）",
+      "url": "https://ja.wikipedia.org/wiki/%E3%82%AA%E3%83%BC%E3%83%AB%E3%83%90%E3%83%83%E3%82%AF",
+      "publisher": "Wikipedia",
+      "accessedAt": "2026-12-07"
+    }
+  ],
+  "createdAt": "2026-12-07",
+  "updatedAt": "2026-12-07",
+  "verification": "source-linked",
+  "kind": "hairstyle",
+  "group": "mens",
+  "length": "any",
+  "history": "髪をなでつけて後ろに流す髪型は、20世紀前半の欧米の紳士の髪型として広まったとされます。整髪料の普及とともに定着し、現在もフォーマルな場面の定番の髪型です。",
+  "features": [
+    "髪全体を後ろへ流す",
+    "額が見える",
+    "ツヤで印象を調整できる"
+  ],
+  "howToOrder": [
+    "オールバックにしたときに、前髪が後ろに届く長さが必要",
+    "サイドを刈り上げるかどうかを相談する"
+  ],
+  "styling": [
+    "ジェルやポマードを全体になじませ、くしで後ろへとかす",
+    "少し崩して束感を出すと、カジュアルな印象になる"
+  ],
+  "suitedFor": [
+    "大人っぽく、堂々とした印象にしたい人",
+    "フォーマルな場に出る人"
+  ],
+  "points": [
+    "スーツやジャケットなど、クラシックな服とよく合う",
+    "レザージャケットと合わせると、ワイルドな雰囲気になる"
+  ],
+  "matchingStyles": [
+    "trad",
+    "classical",
+    "mode",
+    "military",
+    "steampunk",
+    "high-fashion"
+  ],
+  "similar": [
+    "two-block"
+  ],
+  "confusing": [],
+  "colors": [],
+  "vrchatTips": [
+    "額が見えるので、アバターの眉や目元の印象が強く出る",
+    "執事・紳士系のキャラクターの衣装に合う"
+  ]
+}

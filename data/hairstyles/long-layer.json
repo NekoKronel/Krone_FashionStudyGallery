@@ -1,0 +1,94 @@
+{
+  "id": "long-layer",
+  "name": "ロングレイヤー",
+  "reading": "ろんぐれいやー",
+  "aliases": [],
+  "summary": "ロングヘアに段（レイヤー）を入れて、軽さと動きを出した髪型です。",
+  "description": "長い髪に段を入れて、顔まわりや毛先に動きを出す髪型です。重たく見えがちなロングを軽やかに見せられます。巻いたときに立体感が出やすいのも特徴です。",
+  "tags": [
+    "ロング",
+    "レイヤー",
+    "華やか"
+  ],
+  "attributes": {
+    "gender": [
+      "ladies"
+    ],
+    "formality": "casual",
+    "era": "modern",
+    "level": "beginner",
+    "vrchat": true
+  },
+  "related": {
+    "styles": [
+      "feminine"
+    ],
+    "terms": [],
+    "items": [
+      "flare-skirt"
+    ],
+    "techniques": [
+      "hair-outfit"
+    ],
+    "hairstyles": []
+  },
+  "sources": [
+    {
+      "title": "ロングヘア（Wikipedia日本語版）",
+      "url": "https://ja.wikipedia.org/wiki/%E3%83%AD%E3%83%B3%E3%82%B0%E3%83%98%E3%82%A2",
+      "publisher": "Wikipedia",
+      "accessedAt": "2026-12-07"
+    },
+    {
+      "title": "Layered hair（Wikipedia英語版）",
+      "url": "https://en.wikipedia.org/wiki/Layered_hair",
+      "publisher": "Wikipedia",
+      "accessedAt": "2026-12-07"
+    }
+  ],
+  "createdAt": "2026-12-07",
+  "updatedAt": "2026-12-07",
+  "verification": "source-linked",
+  "kind": "hairstyle",
+  "group": "long",
+  "length": "long",
+  "history": "長い髪に段をつける切り方は、1970年代にアメリカの俳優の髪型として大流行したと言われ、その後も形を変えながら定番として続いています。",
+  "features": [
+    "長さを残しつつ段を入れる",
+    "顔まわりにも段を入れることが多い",
+    "巻くと立体的な動きが出る"
+  ],
+  "howToOrder": [
+    "「長さは残して、顔まわりと毛先に段を入れる」と伝える",
+    "段の始まる位置（あご・肩）を決める"
+  ],
+  "styling": [
+    "コテで毛先と顔まわりを巻くと、段が活きる",
+    "ドライヤーの温風のあとに冷風を当てると、形が長持ちする"
+  ],
+  "suitedFor": [
+    "ロングを保ちつつ、重さを減らしたい人",
+    "華やかな印象にしたい人"
+  ],
+  "points": [
+    "ワンピースやフレアスカートなど、動きのある服と合う",
+    "シンプルな服に合わせると、髪の動きで華やかさが出る"
+  ],
+  "matchingStyles": [
+    "feminine",
+    "girly",
+    "french-girly",
+    "dress-casual",
+    "korean-street"
+  ],
+  "similar": [
+    "straight-long",
+    "medium-layer",
+    "wavy-curl"
+  ],
+  "confusing": [],
+  "colors": [],
+  "vrchatTips": [
+    "段のあるロングは、PhysBonesで毛先ごとに揺れ方を変えると自然に見える"
+  ]
+}

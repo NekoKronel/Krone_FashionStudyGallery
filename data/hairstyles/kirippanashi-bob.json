@@ -1,0 +1,99 @@
+{
+  "id": "kirippanashi-bob",
+  "name": "切りっぱなしボブ",
+  "reading": "きりっぱなしぼぶ",
+  "aliases": [
+    "切りっぱなし"
+  ],
+  "summary": "毛先を内側に入れず、まっすぐ切ったままの外ハネ気味のボブです。",
+  "description": "毛先をすかずに切りそろえ、内巻きにせずにそのまま下ろすボブです。肩に当たって毛先が自然に外へはねることもあり、こなれた「抜け感」のある雰囲気になります。",
+  "tags": [
+    "ボブ",
+    "抜け感",
+    "ナチュラル"
+  ],
+  "attributes": {
+    "gender": [
+      "ladies"
+    ],
+    "formality": "casual",
+    "era": "modern",
+    "level": "beginner",
+    "vrchat": true
+  },
+  "related": {
+    "styles": [
+      "simple-casual"
+    ],
+    "terms": [
+      "nukekan"
+    ],
+    "items": [
+      "sweater",
+      "denim-pants"
+    ],
+    "techniques": [
+      "hair-outfit"
+    ],
+    "hairstyles": []
+  },
+  "sources": [
+    {
+      "title": "おかっぱ（Wikipedia日本語版）",
+      "url": "https://ja.wikipedia.org/wiki/%E3%81%8A%E3%81%8B%E3%81%A3%E3%81%B1",
+      "publisher": "Wikipedia",
+      "accessedAt": "2026-12-07"
+    },
+    {
+      "title": "ヘアスタイル（Wikipedia日本語版）",
+      "url": "https://ja.wikipedia.org/wiki/%E3%83%98%E3%82%A2%E3%82%B9%E3%82%BF%E3%82%A4%E3%83%AB#%E3%83%98%E3%82%A2%E3%82%B9%E3%82%BF%E3%82%A4%E3%83%AB%E3%81%AE%E5%88%86%E9%A1%9E",
+      "publisher": "Wikipedia",
+      "accessedAt": "2026-12-07"
+    }
+  ],
+  "createdAt": "2026-12-07",
+  "updatedAt": "2026-12-07",
+  "verification": "source-linked",
+  "kind": "hairstyle",
+  "group": "bob",
+  "length": "bob",
+  "history": "2010年代後半に、日本や韓国で、作りこみすぎないナチュラルな髪型として人気が広がりました。毛先の切り口をそのまま見せる点が名前の由来です。",
+  "features": [
+    "毛先がまっすぐな切り口",
+    "内巻きにせず自然に下ろす",
+    "肩につく長さだと外にはねやすい"
+  ],
+  "howToOrder": [
+    "「切りっぱなしのボブ、毛先はすきすぎない」と伝える",
+    "肩につくかつかないかで印象が変わるので、長さをはっきり決める"
+  ],
+  "styling": [
+    "ストレートアイロンで全体をまっすぐ伸ばす",
+    "バームやオイルで毛先に束感とツヤを出す"
+  ],
+  "suitedFor": [
+    "ナチュラルで、こなれた印象にしたい人",
+    "セットに時間をかけたくない人"
+  ],
+  "points": [
+    "ニットやデニムなど、シンプルなカジュアルとよく合う",
+    "ゆったりした服と合わせると、抜け感が出る"
+  ],
+  "matchingStyles": [
+    "simple-casual",
+    "casual",
+    "korean-street",
+    "french-casual",
+    "normcore"
+  ],
+  "similar": [
+    "bob",
+    "sotohane"
+  ],
+  "confusing": [],
+  "colors": [],
+  "vrchatTips": [
+    "毛先がまっすぐなボブのアセットを選ぶか、毛先のカーブを調整する",
+    "ナチュラル系の私服アバターに合わせやすい"
+  ]
+}

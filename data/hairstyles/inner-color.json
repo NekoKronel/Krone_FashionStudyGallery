@@ -1,0 +1,111 @@
+{
+  "id": "inner-color",
+  "name": "インナーカラー",
+  "reading": "いんなーからー",
+  "aliases": [
+    "イヤリングカラー"
+  ],
+  "summary": "髪の内側だけを別の色に染め、髪を動かしたときにちらっと見えるようにするヘアカラーです。",
+  "description": "表面の髪はそのままにして、内側の髪だけを明るい色や鮮やかな色に染める方法です。下ろしているときは目立たず、耳にかけたり結んだりすると色が見えます。仕事などで目立たせたくない人でも、個性を取り入れやすいのが特徴です。",
+  "tags": [
+    "ヘアカラー",
+    "個性的",
+    "ブリーチ"
+  ],
+  "attributes": {
+    "gender": [
+      "unisex"
+    ],
+    "formality": "casual",
+    "era": "modern",
+    "level": "beginner",
+    "vrchat": true
+  },
+  "related": {
+    "styles": [
+      "jirai-kei",
+      "subculture"
+    ],
+    "terms": [
+      "sashiiro"
+    ],
+    "items": [],
+    "techniques": [
+      "hair-outfit",
+      "accent-color-usage"
+    ],
+    "hairstyles": []
+  },
+  "sources": [
+    {
+      "title": "染髪（Wikipedia日本語版）",
+      "url": "https://ja.wikipedia.org/wiki/%E6%9F%93%E9%AB%AA",
+      "publisher": "Wikipedia",
+      "accessedAt": "2026-12-07"
+    }
+  ],
+  "createdAt": "2026-12-07",
+  "updatedAt": "2026-12-07",
+  "verification": "source-linked",
+  "kind": "hairstyle",
+  "group": "color",
+  "length": "any",
+  "history": "2010年代後半から、若い世代を中心に日本で人気が広がりました。全体を染めるよりも気軽に色を楽しめる方法として、定番のヘアカラーの一つになっています。",
+  "features": [
+    "髪の内側だけを染める",
+    "耳にかけたり結んだりすると色が見える",
+    "表面の色との組み合わせを楽しめる"
+  ],
+  "howToOrder": [
+    "「耳の後ろの内側にインナーカラーを入れたい」と、入れる位置と幅を伝える",
+    "鮮やかな色にする場合は、先にブリーチが必要なことが多い",
+    "色落ちしたあとの色についても相談する"
+  ],
+  "styling": [
+    "色落ちを防ぐため、カラー用のシャンプーを使う",
+    "色が見えるように、耳にかけたりハーフアップにしたりする"
+  ],
+  "suitedFor": [
+    "さりげなく個性を出したい人",
+    "全体を明るくするのは避けたい人"
+  ],
+  "points": [
+    "インナーカラーの色を、服の差し色と合わせると統一感が出る",
+    "モノトーンの服に合わせると、髪の色が引き立つ"
+  ],
+  "matchingStyles": [
+    "jirai-kei",
+    "subculture",
+    "korean-street",
+    "mode-street",
+    "cyberpunk",
+    "street"
+  ],
+  "similar": [
+    "highlight-mesh",
+    "gradation-color"
+  ],
+  "confusing": [],
+  "colors": [
+    {
+      "name": "ピンク",
+      "hex": "#e88fb4"
+    },
+    {
+      "name": "ブルー",
+      "hex": "#4f86c6"
+    },
+    {
+      "name": "パープル",
+      "hex": "#8c6bb1"
+    },
+    {
+      "name": "シルバー",
+      "hex": "#c0c4c8"
+    }
+  ],
+  "vrchatTips": [
+    "アバターでは、髪の内側のテクスチャの色を変えることで再現できる",
+    "衣装のアクセントカラーと合わせると、全体がまとまる"
+  ]
+}

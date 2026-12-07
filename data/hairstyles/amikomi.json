@@ -1,0 +1,97 @@
+{
+  "id": "amikomi",
+  "name": "編み込み",
+  "reading": "あみこみ",
+  "aliases": [
+    "フレンチブレイド",
+    "編み込みヘア"
+  ],
+  "summary": "編みながら周りの髪を少しずつ足して、頭に沿うように編んでいく髪型です。",
+  "description": "三つ編みをしながら、編む束に周りの髪を少しずつ加えていく編み方です。頭の形に沿って編み目が並ぶため、華やかで手の込んだ印象になります。結婚式などのヘアアレンジや、前髪を留めるアレンジにも使われます。",
+  "tags": [
+    "アレンジ",
+    "まとめ髪",
+    "華やか",
+    "ファンタジー"
+  ],
+  "attributes": {
+    "gender": [
+      "ladies"
+    ],
+    "formality": "both",
+    "era": "classic",
+    "level": "intermediate",
+    "vrchat": true
+  },
+  "related": {
+    "styles": [
+      "classical",
+      "fantasy"
+    ],
+    "terms": [],
+    "items": [],
+    "techniques": [
+      "hair-outfit"
+    ],
+    "hairstyles": []
+  },
+  "sources": [
+    {
+      "title": "三つ編み（Wikipedia日本語版）",
+      "url": "https://ja.wikipedia.org/wiki/%E4%B8%89%E3%81%A4%E7%B7%A8%E3%81%BF",
+      "publisher": "Wikipedia",
+      "accessedAt": "2026-12-07"
+    },
+    {
+      "title": "French braid（Wikipedia英語版）",
+      "url": "https://en.wikipedia.org/wiki/French_braid",
+      "publisher": "Wikipedia",
+      "accessedAt": "2026-12-07"
+    }
+  ],
+  "createdAt": "2026-12-07",
+  "updatedAt": "2026-12-07",
+  "verification": "source-linked",
+  "kind": "hairstyle",
+  "group": "arrange",
+  "length": "any",
+  "history": "周りの髪を足しながら編む方法は、英語では「フレンチブレイド」と呼ばれ、欧米でも古くから使われてきました。日本では「編み込み」として、日常からパーティーまで広く使われています。",
+  "features": [
+    "頭に沿って編み目が並ぶ",
+    "華やかで手の込んだ印象",
+    "前髪やサイドだけに使うこともできる"
+  ],
+  "howToOrder": [
+    "特別な注文は不要。自分でするのが難しい場合は、美容室でヘアセットを頼むこともできる"
+  ],
+  "styling": [
+    "少量ずつ髪を足すと、細かくきれいな編み目になる",
+    "ワックスを少しつけてから編むと、短い毛が飛び出しにくい"
+  ],
+  "suitedFor": [
+    "華やかなアレンジをしたい人",
+    "まとめ髪に変化をつけたい人"
+  ],
+  "points": [
+    "ドレスやワンピースなど、特別な日の服に合う",
+    "クラシカルな服と合わせると、上品な雰囲気になる"
+  ],
+  "matchingStyles": [
+    "classical",
+    "medieval-european",
+    "fantasy",
+    "feminine",
+    "dress-casual",
+    "ethnic"
+  ],
+  "similar": [
+    "braid",
+    "updo"
+  ],
+  "confusing": [],
+  "colors": [],
+  "vrchatTips": [
+    "編み込みは、エルフや姫系などファンタジーのアバターの髪型によく使われる",
+    "細かい編み目は、近くで見たときの見栄えに影響する"
+  ]
+}

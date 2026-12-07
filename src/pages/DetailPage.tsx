@@ -1,8 +1,8 @@
 import { useEffect, type ReactNode } from 'react';
 import { Link, useParams } from 'react-router-dom';
-import { backlinks, entryPath, findTermOrItem, getEntry, resolveIds, trendsRelatedTo } from '../data';
-import type { Entry, Item, Style, Technique, Term } from '../data/schema';
-import { KIND_PATHS, KINDS, VERIFICATION } from '../data/labels';
+import { backlinks, entryPath, findTermOrItem, getEntry, hairstylesForStyle, resolveIds, trendsRelatedTo } from '../data';
+import type { Entry, Hairstyle, Item, Style, Technique, Term } from '../data/schema';
+import { HAIR_LENGTH, KIND_PATHS, KINDS, VERIFICATION } from '../data/labels';
 import { Badges, groupLabel } from '../components/Badges';
 import { Breadcrumbs } from '../components/Breadcrumbs';
 import { Diagram } from '../components/Diagram';
@@ -13,9 +13,9 @@ import { recordView } from '../utils/storage';
 import { useHead } from '../utils/seo';
 import { NotFoundPage } from './NotFoundPage';
 
-const LIST_TITLE = { style: 'ジャンル図鑑', term: '用語図鑑', item: 'アイテム図鑑', technique: 'テクニック', trend: '最新トレンド' } as const;
+const LIST_TITLE = { style: 'ジャンル図鑑', term: '用語図鑑', item: 'アイテム図鑑', technique: 'テクニック', hairstyle: '髪型図鑑', trend: '最新トレンド' } as const;
 
-export function DetailPage({ kind }: { kind: 'style' | 'term' | 'item' | 'technique' }) {
+export function DetailPage({ kind }: { kind: 'style' | 'term' | 'item' | 'technique' | 'hairstyle' }) {
   const { id = '' } = useParams();
   const e = getEntry(kind, id);
   if (!e) return <NotFoundPage />;
@@ -78,6 +78,7 @@ export function EntryDetail({ e }: { e: Entry }) {
       {e.kind === 'style' && <StyleBody e={e} />}
       {(e.kind === 'term' || e.kind === 'item') && <TermBody e={e} />}
       {e.kind === 'technique' && <TechniqueBody e={e} />}
+      {e.kind === 'hairstyle' && <HairstyleBody e={e} />}
       {e.kind === 'trend' && <TrendBody e={e} />}
 
       <RelatedBlock e={e} />
@@ -92,6 +93,7 @@ function tocOf(e: Entry): [string, string][] {
   if (e.kind === 'style') t.push(['history', '歴史・由来'], ['features', '特徴とシルエット'], ['colors', 'よく使われる色'], ['items', '代表的なアイテム'], ['points', 'コーディネートのポイント'], ['compare', '相性・似ているジャンル'], ['vrchat', 'VRChatで再現するポイント']);
   if (e.kind === 'term' || e.kind === 'item') t.push(['usage', '使用例'], ['compare', '似た用語・間違えやすい用語'], ['vrchat', 'VRChatでの活用例']);
   if (e.kind === 'technique') t.push(['whatis', 'どんな技術か'], ['howto', '具体的な使い方'], ['why', 'なぜ効果的か'], ['examples', '良い例・悪い例'], ['combos', '組み合わせの例'], ['vrchat', 'VRChatでの応用']);
+  if (e.kind === 'hairstyle') t.push(['history', '由来・広まった経緯'], ['features', '特徴'], ['order', '美容室での頼み方'], ['styling', 'セット・お手入れ'], ['suited', '似合いやすい人・選び方'], ['points', '服装と合わせるポイント'], ['compare', '合うジャンル・似ている髪型'], ['vrchat', 'VRChatでの取り入れ方']);
   if (e.kind === 'trend') t.push(['reasons', '注目されている理由'], ['features', '特徴'], ['examples', 'コーディネート例']);
   t.push(['related', '関連情報'], ['sources', '出典・情報の状態']);
   return t;
@@ -138,6 +140,7 @@ function StyleBody({ e }: { e: Style }) {
       <Section id="compare" title="相性の良いジャンル・似ているジャンル">
         <LinkRow label="相性の良いジャンル" entries={resolveIds('style', e.compatible)} />
         <LinkRow label="似ているジャンル" entries={resolveIds('style', e.similar)} />
+        <LinkRow label="このジャンルに合う髪型" entries={hairstylesForStyle(e.id)} />
         {confusing.length > 0 && (
           <>
             <h3>違いが分かりにくいジャンル</h3>
@@ -153,6 +156,45 @@ function StyleBody({ e }: { e: Style }) {
         )}
       </Section>
       <Section id="vrchat" title="VRChatで再現する際のポイント"><BulletList items={e.vrchatTips} selfId={e.id} /></Section>
+    </>
+  );
+}
+
+function HairstyleBody({ e }: { e: Hairstyle }) {
+  const confusing = e.confusing.map((c) => ({ c, h: getEntry('hairstyle', c.id) })).filter((x) => x.h);
+  return (
+    <>
+      <Section id="history" title="由来・広まった経緯"><Paragraphs text={e.history} selfId={e.id} /></Section>
+      <Section id="features" title="特徴">
+        <p><span className="pill">長さの目安：{HAIR_LENGTH[e.length]}</span></p>
+        <BulletList items={e.features} selfId={e.id} />
+        {e.colors.length > 0 && <><h3>代表的な色</h3><Swatches colors={e.colors} /></>}
+      </Section>
+      <Section id="order" title="美容室での頼み方・伝え方"><BulletList items={e.howToOrder} selfId={e.id} /></Section>
+      <Section id="styling" title="セット・スタイリング・お手入れ"><BulletList items={e.styling} selfId={e.id} /></Section>
+      <Section id="suited" title="似合いやすい人・選び方の目安">
+        <BulletList items={e.suitedFor} selfId={e.id} />
+        <p className="muted small">あくまで目安です。髪質・顔立ち・好みによって印象は変わるので、美容師に相談しながら調整してください。</p>
+      </Section>
+      <Section id="points" title="服装と合わせるときのポイント"><BulletList items={e.points} selfId={e.id} /></Section>
+      <Section id="compare" title="合うファッションジャンル・似ている髪型">
+        <LinkRow label="合うファッションジャンル" entries={resolveIds('style', e.matchingStyles)} />
+        <LinkRow label="似ている髪型" entries={resolveIds('hairstyle', e.similar)} />
+        {confusing.length > 0 && (
+          <>
+            <h3>違いが分かりにくい髪型</h3>
+            <dl className="compare-list">
+              {confusing.map(({ c, h }) => (
+                <div key={c.id}>
+                  <dt><Link to={entryPath(h!)}>{h!.name}</Link>との違い</dt>
+                  <dd><LinkedText text={c.difference} selfId={e.id} /></dd>
+                </div>
+              ))}
+            </dl>
+          </>
+        )}
+      </Section>
+      <Section id="vrchat" title="VRChatでの取り入れ方"><BulletList items={e.vrchatTips} selfId={e.id} /></Section>
     </>
   );
 }
@@ -242,9 +284,10 @@ function RelatedBlock({ e }: { e: Entry }) {
   const rs = resolveIds('style', e.related.styles);
   const rt = resolveIds('termOrItem', [...e.related.terms, ...e.related.items]);
   const rq = resolveIds('technique', e.related.techniques);
+  const rh = resolveIds('hairstyle', e.related.hairstyles);
   const rtr = trendsRelatedTo(e);
-  const back = backlinks(e).filter((b) => ![...rs, ...rt, ...rq].includes(b)).slice(0, 12);
-  const has = rs.length + rt.length + rq.length + rtr.length + back.length > 0;
+  const back = backlinks(e).filter((b) => ![...rs, ...rt, ...rq, ...rh].includes(b)).slice(0, 12);
+  const has = rs.length + rt.length + rq.length + rh.length + rtr.length + back.length > 0;
   return (
     <section id="related" aria-labelledby="h-related" className="detail-section related">
       <h2 id="h-related">関連情報</h2>
@@ -252,6 +295,7 @@ function RelatedBlock({ e }: { e: Entry }) {
       <LinkRow label={e.kind === 'trend' ? '関連する基礎知識：ジャンル' : '関連ジャンル'} entries={rs} />
       <LinkRow label={e.kind === 'trend' ? '関連する基礎知識：用語・アイテム' : '関連する用語・アイテム'} entries={rt} />
       <LinkRow label={e.kind === 'trend' ? '関連する基礎知識：テクニック' : '関連テクニック'} entries={rq} />
+      <LinkRow label={e.kind === 'trend' ? '関連する基礎知識：髪型' : '関連する髪型'} entries={rh} />
       {rtr.length > 0 && <LinkRow label="関連する最新トレンド記事" entries={rtr} />}
       <LinkRow label="この項目に言及している記事" entries={back} />
       <div className="tags">

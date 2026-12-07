@@ -1,0 +1,92 @@
+{
+  "id": "sotohane",
+  "name": "外ハネ",
+  "reading": "そとはね",
+  "aliases": [
+    "外ハネボブ",
+    "外ハネミディアム"
+  ],
+  "summary": "肩のあたりで毛先を外側にはねさせた、元気でこなれた印象の髪型です。",
+  "description": "ボブ〜ミディアムの長さで、毛先を外側に向けてはねさせるスタイルです。肩に当たって自然にはねる髪を、あえて活かします。カジュアルで軽やかな印象になり、レトロな雰囲気も出せます。",
+  "tags": [
+    "ミディアム",
+    "ボブ",
+    "カジュアル"
+  ],
+  "attributes": {
+    "gender": [
+      "ladies"
+    ],
+    "formality": "casual",
+    "era": "modern",
+    "level": "beginner",
+    "vrchat": true
+  },
+  "related": {
+    "styles": [
+      "casual",
+      "retro"
+    ],
+    "terms": [],
+    "items": [
+      "t-shirt"
+    ],
+    "techniques": [
+      "hair-outfit"
+    ],
+    "hairstyles": []
+  },
+  "sources": [
+    {
+      "title": "ヘアスタイル（Wikipedia日本語版）",
+      "url": "https://ja.wikipedia.org/wiki/%E3%83%98%E3%82%A2%E3%82%B9%E3%82%BF%E3%82%A4%E3%83%AB#%E3%83%98%E3%82%A2%E3%82%B9%E3%82%BF%E3%82%A4%E3%83%AB%E3%81%AE%E5%88%86%E9%A1%9E",
+      "publisher": "Wikipedia",
+      "accessedAt": "2026-12-07"
+    }
+  ],
+  "createdAt": "2026-12-07",
+  "updatedAt": "2026-12-07",
+  "verification": "source-linked",
+  "kind": "hairstyle",
+  "group": "medium",
+  "length": "medium",
+  "history": "毛先を外に向けるスタイルは、1960年代の欧米でも流行した形として知られます。日本では2010年代後半から、肩につく長さのミディアムやボブで再び人気が高まりました。",
+  "features": [
+    "毛先が外側にはねる",
+    "肩前後の長さで作ることが多い",
+    "軽やかでカジュアルな印象"
+  ],
+  "howToOrder": [
+    "「肩につく長さで、外ハネしやすいように切ってほしい」と伝える",
+    "毎日コテで作るか、自然にはねる形にするかを相談する"
+  ],
+  "styling": [
+    "コテやストレートアイロンで毛先を外側にワンカールさせる",
+    "バームを毛先になじませて、はねた形を保つ"
+  ],
+  "suitedFor": [
+    "明るく、親しみやすい印象にしたい人",
+    "肩につく長さで、毛先がはねやすい人"
+  ],
+  "points": [
+    "Tシャツやスウェットなどのカジュアルな服に合う",
+    "レトロな柄のワンピースと合わせると、懐かしい雰囲気になる"
+  ],
+  "matchingStyles": [
+    "casual",
+    "retro",
+    "y2k",
+    "simple-casual",
+    "korean-street"
+  ],
+  "similar": [
+    "kirippanashi-bob",
+    "medium-layer"
+  ],
+  "confusing": [],
+  "colors": [],
+  "vrchatTips": [
+    "毛先が外に向いた髪型アセットを選ぶと、元気なキャラクター性が出る",
+    "肩の装飾と毛先が重なりやすいので、衣装の肩まわりを確認する"
+  ]
+}

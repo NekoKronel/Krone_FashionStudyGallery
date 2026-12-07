@@ -1,0 +1,93 @@
+{
+  "id": "pixie-cut",
+  "name": "ピクシーカット",
+  "reading": "ぴくしーかっと",
+  "aliases": [
+    "ピクシー"
+  ],
+  "summary": "毛先を細かく軽くした、妖精のように軽やかな印象のベリーショートです。",
+  "description": "「ピクシー（妖精）」の名前のとおり、毛先に段や軽さをつけて、ふんわりと軽い動きを出す短い髪型です。前髪を短めにしたり、斜めに流したりと、いろいろな形があります。",
+  "tags": [
+    "ショート",
+    "軽やか"
+  ],
+  "attributes": {
+    "gender": [
+      "ladies"
+    ],
+    "formality": "casual",
+    "era": "modern",
+    "level": "intermediate",
+    "vrchat": true
+  },
+  "related": {
+    "styles": [
+      "french-casual",
+      "boyish"
+    ],
+    "terms": [],
+    "items": [],
+    "techniques": [
+      "hair-outfit"
+    ],
+    "hairstyles": []
+  },
+  "sources": [
+    {
+      "title": "ピクシー・カット（Wikipedia日本語版）",
+      "url": "https://ja.wikipedia.org/wiki/%E3%83%94%E3%82%AF%E3%82%B7%E3%83%BC%E3%83%BB%E3%82%AB%E3%83%83%E3%83%88",
+      "publisher": "Wikipedia",
+      "accessedAt": "2026-12-07"
+    }
+  ],
+  "createdAt": "2026-12-07",
+  "updatedAt": "2026-12-07",
+  "verification": "source-linked",
+  "kind": "hairstyle",
+  "group": "short",
+  "length": "very-short",
+  "history": "欧米では1950〜60年代に、映画俳優やモデルが取り入れたことで広く知られるようになったとされます。現在でも、ショートヘアの代表的なスタイルとして名前が使われています。",
+  "features": [
+    "全体的に短く、毛先を細かくすいて軽くする",
+    "耳や首すじが見える",
+    "ふんわりとした丸いシルエット"
+  ],
+  "howToOrder": [
+    "「毛先を軽くしたピクシーカット」と伝え、写真を見せる",
+    "前髪の長さと向き（短く・斜め）を決める",
+    "量が多い人は、すき方を相談する"
+  ],
+  "styling": [
+    "ワックスを指先につけ、毛先をつまむようにして動きを出す",
+    "寝ぐせがつきやすいので、朝は水で濡らしてから整える"
+  ],
+  "suitedFor": [
+    "顔まわりを明るく見せたい人",
+    "軽やかで少年っぽい雰囲気が好きな人"
+  ],
+  "points": [
+    "ボーダーシャツやカーディガンなど、軽やかな服と相性が良い",
+    "大きめのイヤリングで女性らしさを足せる"
+  ],
+  "matchingStyles": [
+    "french-casual",
+    "boyish",
+    "retro",
+    "mode",
+    "genderless"
+  ],
+  "similar": [
+    "very-short"
+  ],
+  "confusing": [
+    {
+      "id": "very-short",
+      "difference": "ベリーショートは長さの呼び名で、ピクシーカットはその中でも毛先を軽くした形を指すことが多い言葉です。"
+    }
+  ],
+  "colors": [],
+  "vrchatTips": [
+    "毛先の束が細かく分かれたショートヘアを選ぶと雰囲気が出る",
+    "妖精やエルフ系のアバターにも合わせやすい"
+  ]
+}

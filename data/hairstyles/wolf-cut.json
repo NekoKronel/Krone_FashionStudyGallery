@@ -1,0 +1,100 @@
+{
+  "id": "wolf-cut",
+  "name": "ウルフカット",
+  "reading": "うるふかっと",
+  "aliases": [
+    "ウルフ",
+    "ウルフヘア"
+  ],
+  "summary": "トップを短く、えり足を長く残した、オオカミの毛並みのような髪型です。",
+  "description": "頭の上の髪を短くして段をたくさん入れ、えり足（首の後ろ）は長く残す髪型です。メリハリのあるシルエットで、ワイルドさと個性を出せます。男女ともに人気があります。",
+  "tags": [
+    "ミディアム",
+    "ショート",
+    "個性的",
+    "ユニセックス"
+  ],
+  "attributes": {
+    "gender": [
+      "unisex"
+    ],
+    "formality": "casual",
+    "era": "modern",
+    "level": "intermediate",
+    "vrchat": true
+  },
+  "related": {
+    "styles": [
+      "punk",
+      "grunge"
+    ],
+    "terms": [],
+    "items": [
+      "harness"
+    ],
+    "techniques": [
+      "hair-outfit"
+    ],
+    "hairstyles": []
+  },
+  "sources": [
+    {
+      "title": "シャギー (髪型)（Wikipedia日本語版）",
+      "url": "https://ja.wikipedia.org/wiki/%E3%82%B7%E3%83%A3%E3%82%AE%E3%83%BC_(%E9%AB%AA%E5%9E%8B)",
+      "publisher": "Wikipedia",
+      "accessedAt": "2026-12-07"
+    }
+  ],
+  "createdAt": "2026-12-07",
+  "updatedAt": "2026-12-07",
+  "verification": "source-linked",
+  "kind": "hairstyle",
+  "group": "medium",
+  "length": "medium",
+  "history": "段をたくさん入れて毛先をギザギザにする「シャギー」というカットが元になっていると言われます。1970〜80年代にロックミュージシャンなどの間で広まり、2020年代には若い世代を中心に再び流行しました。",
+  "features": [
+    "トップは短く、えり足は長い",
+    "段がたくさん入り、毛先が軽い",
+    "首まわりに長い髪が残る"
+  ],
+  "howToOrder": [
+    "「えり足長めのウルフカット」と伝え、段の量やえり足の長さを写真で確認する",
+    "マイルド（ゆるめ）にするか、はっきりさせるかを決める"
+  ],
+  "styling": [
+    "トップにワックスをつけて立ち上げ、毛先に束感を出す",
+    "えり足は外にはねさせると、ウルフらしさが出る"
+  ],
+  "suitedFor": [
+    "個性的な髪型にしたい人",
+    "髪にボリュームを出したい人"
+  ],
+  "points": [
+    "ロックTシャツやレザーなど、ストリート・パンク系の服と相性が良い",
+    "シンプルな服に合わせても、髪型だけで個性が出る"
+  ],
+  "matchingStyles": [
+    "punk",
+    "grunge",
+    "mode-street",
+    "subculture",
+    "street",
+    "korean-street",
+    "jirai-kei"
+  ],
+  "similar": [
+    "medium-layer",
+    "asymmetry"
+  ],
+  "confusing": [
+    {
+      "id": "medium-layer",
+      "difference": "ミディアムレイヤーは段を自然につなげるのに対し、ウルフカットはトップとえり足の長さの差を大きくして、はっきりしたシルエットを作ります。"
+    }
+  ],
+  "colors": [],
+  "vrchatTips": [
+    "えり足が長いので、首の後ろの揺れ物の設定でかっこよさが変わる",
+    "ストリート系やバンド系のアバターによく合う"
+  ]
+}

@@ -1,5 +1,5 @@
 import type { Entry } from '../data/schema';
-import { CONFIDENCE, ERA, FORMALITY, GENDER, ITEM_GROUPS, KINDS, LEVEL, STYLE_GROUPS, TECHNIQUE_GROUPS, TERM_GROUPS, TREND_STATUS, TREND_TYPES } from '../data/labels';
+import { CONFIDENCE, ERA, FORMALITY, GENDER, HAIR_GROUPS, ITEM_GROUPS, KINDS, LEVEL, STYLE_GROUPS, TECHNIQUE_GROUPS, TERM_GROUPS, TREND_STATUS, TREND_TYPES } from '../data/labels';
 import { formatMonth, isCurrentTrend } from '../data';
 
 export function groupLabel(e: Entry): string {
@@ -8,6 +8,7 @@ export function groupLabel(e: Entry): string {
     case 'term': return TERM_GROUPS[e.group];
     case 'item': return ITEM_GROUPS[e.group];
     case 'technique': return TECHNIQUE_GROUPS[e.group];
+    case 'hairstyle': return HAIR_GROUPS[e.group];
     case 'trend': return TREND_TYPES[e.trendType];
   }
 }

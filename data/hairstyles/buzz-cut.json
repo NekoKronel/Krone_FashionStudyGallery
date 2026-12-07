@@ -1,0 +1,92 @@
+{
+  "id": "buzz-cut",
+  "name": "坊主・バズカット",
+  "reading": "ぼうず・ばずかっと",
+  "aliases": [
+    "坊主",
+    "丸刈り",
+    "バズカット"
+  ],
+  "summary": "バリカンで全体を短く刈りそろえた、とても短い髪型です。",
+  "description": "バリカンを使って、頭全体を数ミリ〜十数ミリの長さに短く刈りそろえる髪型です。手入れがとても簡単で、頭の形や顔立ちがはっきり見えます。最近では、ファッションとして選ぶ人も増えています。",
+  "tags": [
+    "メンズ",
+    "ユニセックス",
+    "ショート"
+  ],
+  "attributes": {
+    "gender": [
+      "unisex"
+    ],
+    "formality": "casual",
+    "era": "modern",
+    "level": "beginner",
+    "vrchat": true
+  },
+  "related": {
+    "styles": [
+      "minimal",
+      "military"
+    ],
+    "terms": [],
+    "items": [],
+    "techniques": [
+      "hair-outfit"
+    ],
+    "hairstyles": []
+  },
+  "sources": [
+    {
+      "title": "丸刈り（Wikipedia日本語版）",
+      "url": "https://ja.wikipedia.org/wiki/%E4%B8%B8%E5%88%88%E3%82%8A",
+      "publisher": "Wikipedia",
+      "accessedAt": "2026-12-07"
+    }
+  ],
+  "createdAt": "2026-12-07",
+  "updatedAt": "2026-12-07",
+  "verification": "source-linked",
+  "kind": "hairstyle",
+  "group": "mens",
+  "length": "very-short",
+  "history": "短く刈った髪型は、軍隊やスポーツの場で実用的な理由から広まりました。日本では「坊主」「丸刈り」と呼ばれます。英語では「バズカット」と呼ばれ、ファッションとして取り入れる人もいます。",
+  "features": [
+    "全体が数ミリ〜十数ミリの短さ",
+    "頭の形がはっきり見える",
+    "手入れがとても簡単"
+  ],
+  "howToOrder": [
+    "「全体を◯mmで」と、長さを数字で伝える",
+    "えり足やもみあげの形をどうするかを決める"
+  ],
+  "styling": [
+    "基本的にスタイリング剤は不要",
+    "伸びるのが早く見えるので、2〜3週間ごとに整えるときれいに保てる"
+  ],
+  "suitedFor": [
+    "手入れを楽にしたい人",
+    "顔立ちをはっきり見せたい人"
+  ],
+  "points": [
+    "シンプルな服と合わせると、モードな雰囲気になる",
+    "ピアスやアクセサリーが目立つ"
+  ],
+  "matchingStyles": [
+    "minimal",
+    "mode",
+    "street",
+    "military",
+    "normcore",
+    "techwear"
+  ],
+  "similar": [
+    "fade-cut",
+    "very-short"
+  ],
+  "confusing": [],
+  "colors": [],
+  "vrchatTips": [
+    "坊主頭は髪型アセットを外し、頭部のテクスチャで表現することが多い",
+    "SFや軍服系のアバターに合う"
+  ]
+}

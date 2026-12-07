@@ -1,0 +1,90 @@
+{
+  "id": "half-up",
+  "name": "ハーフアップ",
+  "reading": "はーふあっぷ",
+  "aliases": [
+    "ハーフアップヘア"
+  ],
+  "summary": "上半分の髪だけをまとめ、下の髪は下ろした髪型です。",
+  "description": "耳より上の髪をまとめて結び、残りの髪は下ろすアレンジです。顔まわりがすっきりしつつ、下ろした髪で女性らしさも残せます。デートや結婚式など、きちんとしたい場面でも使いやすい髪型です。",
+  "tags": [
+    "まとめ髪",
+    "アレンジ",
+    "上品"
+  ],
+  "attributes": {
+    "gender": [
+      "ladies"
+    ],
+    "formality": "both",
+    "era": "modern",
+    "level": "beginner",
+    "vrchat": true
+  },
+  "related": {
+    "styles": [
+      "feminine"
+    ],
+    "terms": [],
+    "items": [
+      "blouse"
+    ],
+    "techniques": [
+      "hair-outfit"
+    ],
+    "hairstyles": []
+  },
+  "sources": [
+    {
+      "title": "ロングヘア（Wikipedia日本語版）",
+      "url": "https://ja.wikipedia.org/wiki/%E3%83%AD%E3%83%B3%E3%82%B0%E3%83%98%E3%82%A2#%E7%B5%90%E3%81%B6%E3%80%81%E7%95%99%E3%82%81%E3%82%8B%E5%A0%B4%E5%90%88",
+      "publisher": "Wikipedia",
+      "accessedAt": "2026-12-07"
+    }
+  ],
+  "createdAt": "2026-12-07",
+  "updatedAt": "2026-12-07",
+  "verification": "source-linked",
+  "kind": "hairstyle",
+  "group": "arrange",
+  "length": "any",
+  "history": "髪の一部だけをまとめるアレンジは古くから見られます。「ハーフアップ」は日本で使われる呼び方で、ボブからロングまで幅広い長さで取り入れられています。",
+  "features": [
+    "上半分をまとめ、下半分は下ろす",
+    "顔まわりがすっきりする",
+    "下ろした髪で柔らかさを残せる"
+  ],
+  "howToOrder": [
+    "特別な注文は不要。顔まわりに後れ毛を残したいなら、短めの段を入れてもらうとよい"
+  ],
+  "styling": [
+    "まとめる部分をくるりんぱ（結び目の上に毛先を通す）にすると、簡単に華やかになる",
+    "バレッタやリボンで留めると、アクセントになる"
+  ],
+  "suitedFor": [
+    "上品で女性らしい印象にしたい人",
+    "髪を下ろしたいけれど、顔まわりをすっきりさせたい人"
+  ],
+  "points": [
+    "ブラウスやワンピースなど、きれいめでやわらかい服に合う",
+    "髪飾りの色を服とそろえると、まとまりが出る"
+  ],
+  "matchingStyles": [
+    "feminine",
+    "french-girly",
+    "girly",
+    "classical",
+    "dress-casual",
+    "ryosangata"
+  ],
+  "similar": [
+    "ponytail",
+    "braid"
+  ],
+  "confusing": [],
+  "colors": [],
+  "vrchatTips": [
+    "ハーフアップのアセットは、リボンなどの髪飾りとセットになっていることが多い",
+    "後ろ姿が映えるので、撮影では後ろからのカットも入れるとよい"
+  ]
+}

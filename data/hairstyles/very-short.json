@@ -1,0 +1,110 @@
+{
+  "id": "very-short",
+  "name": "ベリーショート",
+  "reading": "べりーしょーと",
+  "aliases": [
+    "ベリショ"
+  ],
+  "summary": "耳が出るくらいまで短くした、女性向けのとても短いショートヘアです。",
+  "description": "首まわりや耳を大きく見せる、すっきりとした髪型です。顔まわりの印象がはっきり出るため、アクセサリーやメイクが映えます。短い分、乾かす時間が短く、手入れが楽なのも特徴です。",
+  "tags": [
+    "ショート",
+    "ボーイッシュ",
+    "クール"
+  ],
+  "attributes": {
+    "gender": [
+      "ladies"
+    ],
+    "formality": "casual",
+    "era": "modern",
+    "level": "intermediate",
+    "vrchat": true
+  },
+  "related": {
+    "styles": [
+      "mannish",
+      "genderless"
+    ],
+    "terms": [],
+    "items": [
+      "necklace"
+    ],
+    "techniques": [
+      "hair-outfit",
+      "accessory-placement"
+    ],
+    "hairstyles": []
+  },
+  "sources": [
+    {
+      "title": "ヘアスタイル（Wikipedia日本語版）",
+      "url": "https://ja.wikipedia.org/wiki/%E3%83%98%E3%82%A2%E3%82%B9%E3%82%BF%E3%82%A4%E3%83%AB#%E3%83%98%E3%82%A2%E3%82%B9%E3%82%BF%E3%82%A4%E3%83%AB%E3%81%AE%E5%88%86%E9%A1%9E",
+      "publisher": "Wikipedia",
+      "accessedAt": "2026-12-07"
+    },
+    {
+      "title": "ピクシー・カット（Wikipedia日本語版）",
+      "url": "https://ja.wikipedia.org/wiki/%E3%83%94%E3%82%AF%E3%82%B7%E3%83%BC%E3%83%BB%E3%82%AB%E3%83%83%E3%83%88",
+      "publisher": "Wikipedia",
+      "accessedAt": "2026-12-07"
+    }
+  ],
+  "createdAt": "2026-12-07",
+  "updatedAt": "2026-12-07",
+  "verification": "source-linked",
+  "kind": "hairstyle",
+  "group": "short",
+  "length": "very-short",
+  "history": "女性の短髪は20世紀に入ってから広まりました。1920年代の断髪ブームや、1960年代に注目されたピクシーカットなどを経て、現在のベリーショートの形に定着したと言われます。",
+  "features": [
+    "耳や首すじが見えるほど短い",
+    "トップに少し長さを残して丸みを出すことが多い",
+    "顔立ちやアクセサリーが目立つ",
+    "セットの手間が少ない"
+  ],
+  "howToOrder": [
+    "「耳が全部出るくらいのベリーショート」と、出したい部分をはっきり伝える",
+    "襟足（首の後ろ）をどこまで刈り上げるかを相談する",
+    "前髪の長さ（眉上・眉下・流す）を決めておく"
+  ],
+  "styling": [
+    "ワックスやバームを少量なじませ、毛先に動きをつける",
+    "伸びると形が崩れやすいので、1〜2か月ごとのカットが目安",
+    "ドライヤーは根元から乾かすとトップがつぶれにくい"
+  ],
+  "suitedFor": [
+    "首が長めの人や、顔まわりをすっきり見せたい人に似合いやすいと言われる",
+    "くせ毛でも短くすると扱いやすくなることがある",
+    "中性的・クールな雰囲気にしたい人に向く"
+  ],
+  "points": [
+    "首元が空くので、タートルネックやハイネックとも相性が良い",
+    "大ぶりのピアス・イヤリングでアクセントをつけやすい",
+    "甘い服と合わせると「甘辛ミックス」になり、バランスが取りやすい"
+  ],
+  "matchingStyles": [
+    "mannish",
+    "genderless",
+    "mode",
+    "minimal",
+    "boyish",
+    "french-casual"
+  ],
+  "similar": [
+    "pixie-cut",
+    "handsome-short"
+  ],
+  "confusing": [
+    {
+      "id": "pixie-cut",
+      "difference": "ピクシーカットは、毛先を細かく軽くして妖精のような軽さを出すのが特徴です。ベリーショートは「長さ」を表す言葉で、形はいろいろあります。"
+    }
+  ],
+  "colors": [],
+  "vrchatTips": [
+    "首から耳にかけての輪郭が出るので、アバターの首の長さ・耳の形が目立つ",
+    "ベリーショートの髪型アセットは少なめなので、ショートヘアの毛先を短く調整して作ることも多い",
+    "帽子やヘッドアクセサリーを重ねても干渉しにくい"
+  ]
+}

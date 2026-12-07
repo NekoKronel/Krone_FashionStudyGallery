@@ -1,0 +1,113 @@
+{
+  "id": "high-tone",
+  "name": "ハイトーンカラー",
+  "reading": "はいとーんからー",
+  "aliases": [
+    "ブリーチカラー",
+    "金髪",
+    "銀髪"
+  ],
+  "summary": "ブリーチで髪の色を抜いて、金髪や銀髪、パステルカラーなどの明るい色にしたヘアカラーです。",
+  "description": "ブリーチという薬剤で髪の色素を抜き、とても明るい色にする方法です。そのままの金髪のほか、銀色（シルバー）や白、パステルカラーなど、黒髪からは出せない色を楽しめます。髪への負担が大きいため、ケアが大切です。",
+  "tags": [
+    "ヘアカラー",
+    "ブリーチ",
+    "個性的"
+  ],
+  "attributes": {
+    "gender": [
+      "unisex"
+    ],
+    "formality": "casual",
+    "era": "modern",
+    "level": "advanced",
+    "vrchat": true
+  },
+  "related": {
+    "styles": [],
+    "terms": [],
+    "items": [],
+    "techniques": [
+      "hair-outfit",
+      "value-saturation"
+    ],
+    "hairstyles": []
+  },
+  "sources": [
+    {
+      "title": "染髪（Wikipedia日本語版）",
+      "url": "https://ja.wikipedia.org/wiki/%E6%9F%93%E9%AB%AA",
+      "publisher": "Wikipedia",
+      "accessedAt": "2026-12-07"
+    }
+  ],
+  "createdAt": "2026-12-07",
+  "updatedAt": "2026-12-07",
+  "verification": "source-linked",
+  "kind": "hairstyle",
+  "group": "color",
+  "length": "any",
+  "history": "金髪や明るい髪色は、20世紀後半から音楽や若者文化の中で広まりました。日本では、髪の色をはっきり変える表現として、ストリートやサブカルチャー系のファッションと結びついています。",
+  "features": [
+    "とても明るい髪色",
+    "金・銀・白・パステルなど、黒髪では出せない色",
+    "髪の傷みに注意が必要"
+  ],
+  "howToOrder": [
+    "なりたい色の写真を見せ、何回ブリーチが必要かを相談する",
+    "髪の傷みや、色落ちしたときの色についても確認する"
+  ],
+  "styling": [
+    "色落ちを防ぐカラーシャンプー（紫シャンプーなど）を使う",
+    "傷みを補うトリートメントを毎回使う",
+    "根元が伸びたら、定期的に染め直す"
+  ],
+  "suitedFor": [
+    "印象を大きく変えたい人",
+    "個性的な髪色を楽しみたい人"
+  ],
+  "points": [
+    "髪色が目立つので、服はシンプルにまとめるとバランスが良い",
+    "髪色と服の色を同系色でそろえると、世界観が出る"
+  ],
+  "matchingStyles": [
+    "street",
+    "y2k",
+    "punk",
+    "subculture",
+    "cyberpunk",
+    "fantasy",
+    "korean-street"
+  ],
+  "similar": [
+    "gradation-color",
+    "inner-color"
+  ],
+  "confusing": [],
+  "colors": [
+    {
+      "name": "ブロンド",
+      "hex": "#e8d39a"
+    },
+    {
+      "name": "シルバー",
+      "hex": "#c7c9cc"
+    },
+    {
+      "name": "ホワイト",
+      "hex": "#f4f4f2"
+    },
+    {
+      "name": "パステルピンク",
+      "hex": "#f4c2d7"
+    },
+    {
+      "name": "パステルブルー",
+      "hex": "#b9d7ee"
+    }
+  ],
+  "vrchatTips": [
+    "アバターでは髪の色を自由に変えられるので、現実では難しい色も試せる",
+    "髪色と衣装の配色の関係を考えると、全体の印象がまとまる"
+  ]
+}

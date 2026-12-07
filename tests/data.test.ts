@@ -1,7 +1,7 @@
 import { describe, expect, it } from 'vitest';
 import { loadAll, validateAll, trendPublishProblems } from '../scripts/lib/data-io';
 import { findDuplicates } from '../scripts/lib/duplicates';
-import { STYLE_GROUPS } from '../src/data/labels';
+import { HAIR_GROUPS, STYLE_GROUPS } from '../src/data/labels';
 
 const files = loadAll();
 const entries = files.flatMap((f) => (f.data ? [f.data] : []));
@@ -20,8 +20,15 @@ describe('データ全体の検証', () => {
     const groups = new Set(styles.map((s) => (s.kind === 'style' ? s.group : '')));
     for (const g of Object.keys(STYLE_GROUPS)) expect(groups.has(g as never)).toBe(true);
   });
+  it('髪型図鑑は全分類に項目があり、合うジャンルが登録されている', () => {
+    const hs = entries.filter((e) => e.kind === 'hairstyle');
+    expect(hs.length).toBeGreaterThanOrEqual(30);
+    const groups = new Set(hs.map((h) => (h.kind === 'hairstyle' ? h.group : '')));
+    for (const g of Object.keys(HAIR_GROUPS)) expect(groups.has(g as never)).toBe(true);
+    for (const h of hs) if (h.kind === 'hairstyle') expect(h.matchingStyles.length).toBeGreaterThan(0);
+  });
   it('用語・アイテム・テクニック・トレンドがそれぞれ存在する', () => {
-    for (const k of ['term', 'item', 'technique', 'trend'] as const)
+    for (const k of ['term', 'item', 'technique', 'hairstyle', 'trend'] as const)
       expect(entries.filter((e) => e.kind === k).length).toBeGreaterThan(5);
   });
   it('すべての項目に出典があり、https で始まる', () => {

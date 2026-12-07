@@ -1,0 +1,96 @@
+{
+  "id": "mae-sagari-bob",
+  "name": "前下がりボブ",
+  "reading": "まえさがりぼぶ",
+  "aliases": [],
+  "summary": "後ろを短く、顔まわりを長くした、斜めのラインが特徴のボブです。",
+  "description": "横から見ると、えり足から顔の前に向かって髪が長くなる斜めのラインを持つボブです。顔まわりの髪がほおにかかり、シャープで大人っぽい印象になります。",
+  "tags": [
+    "ボブ",
+    "クール",
+    "モード"
+  ],
+  "attributes": {
+    "gender": [
+      "ladies"
+    ],
+    "formality": "casual",
+    "era": "modern",
+    "level": "intermediate",
+    "vrchat": true
+  },
+  "related": {
+    "styles": [
+      "mode",
+      "cyberpunk"
+    ],
+    "terms": [],
+    "items": [
+      "mock-neck"
+    ],
+    "techniques": [
+      "hair-outfit"
+    ],
+    "hairstyles": []
+  },
+  "sources": [
+    {
+      "title": "おかっぱ（Wikipedia日本語版）",
+      "url": "https://ja.wikipedia.org/wiki/%E3%81%8A%E3%81%8B%E3%81%A3%E3%81%B1",
+      "publisher": "Wikipedia",
+      "accessedAt": "2026-12-07"
+    },
+    {
+      "title": "ヘアスタイル（Wikipedia日本語版）",
+      "url": "https://ja.wikipedia.org/wiki/%E3%83%98%E3%82%A2%E3%82%B9%E3%82%BF%E3%82%A4%E3%83%AB#%E3%83%98%E3%82%A2%E3%82%B9%E3%82%BF%E3%82%A4%E3%83%AB%E3%81%AE%E5%88%86%E9%A1%9E",
+      "publisher": "Wikipedia",
+      "accessedAt": "2026-12-07"
+    }
+  ],
+  "createdAt": "2026-12-07",
+  "updatedAt": "2026-12-07",
+  "verification": "source-linked",
+  "kind": "hairstyle",
+  "group": "bob",
+  "length": "bob",
+  "history": "ボブにさまざまなラインを加える切り方の一つとして広まりました。顔まわりを長く残すことで、ボブのすっきり感と小顔に見える効果を両立できる形として定着しています。",
+  "features": [
+    "後ろが短く、前が長い斜めのライン",
+    "えり足はすっきり",
+    "顔まわりの髪がほおにかかる"
+  ],
+  "howToOrder": [
+    "「前下がりのボブ、前はあごくらい・後ろはえり足が見えるくらい」と前後の長さを伝える",
+    "前下がりの角度（ゆるやか・急）を写真で確認する"
+  ],
+  "styling": [
+    "ドライヤーで毛先を内側に入れて、斜めのラインを整える",
+    "耳にかけるとアクセントになる"
+  ],
+  "suitedFor": [
+    "シャープ・クールな印象にしたい人",
+    "顔まわりの髪で輪郭をカバーしたい人"
+  ],
+  "points": [
+    "モード系やモノトーンの服と相性が良い",
+    "ハイネックで首元を詰めると、斜めのラインが引き立つ"
+  ],
+  "matchingStyles": [
+    "mode",
+    "mode-street",
+    "monotone",
+    "cyberpunk",
+    "minimal"
+  ],
+  "similar": [
+    "bob",
+    "one-length-bob",
+    "asymmetry"
+  ],
+  "confusing": [],
+  "colors": [],
+  "vrchatTips": [
+    "斜めのラインはSF・サイバー系のアバターにもよく合う",
+    "横顔のシルエットがはっきりするので、撮影の角度を工夫すると映える"
+  ]
+}

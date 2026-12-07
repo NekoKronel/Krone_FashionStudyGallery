@@ -1,0 +1,93 @@
+{
+  "id": "ponytail",
+  "name": "ポニーテール",
+  "reading": "ぽにーてーる",
+  "aliases": [
+    "ポニテ"
+  ],
+  "summary": "後頭部で髪を一つに結んで垂らした、活発ですっきりとした髪型です。",
+  "description": "髪を後頭部の高い位置や低い位置で一つにまとめ、毛先を垂らす髪型です。結ぶ高さによって、高い位置なら元気に、低い位置なら落ち着いた印象になります。スポーツの場面から仕事まで幅広く使えます。",
+  "tags": [
+    "まとめ髪",
+    "アレンジ",
+    "定番"
+  ],
+  "attributes": {
+    "gender": [
+      "ladies"
+    ],
+    "formality": "both",
+    "era": "modern",
+    "level": "beginner",
+    "vrchat": true
+  },
+  "related": {
+    "styles": [
+      "sports-mix"
+    ],
+    "terms": [],
+    "items": [
+      "cap"
+    ],
+    "techniques": [
+      "hair-outfit",
+      "hat-selection"
+    ],
+    "hairstyles": []
+  },
+  "sources": [
+    {
+      "title": "ポニーテール（Wikipedia日本語版）",
+      "url": "https://ja.wikipedia.org/wiki/%E3%83%9D%E3%83%8B%E3%83%BC%E3%83%86%E3%83%BC%E3%83%AB",
+      "publisher": "Wikipedia",
+      "accessedAt": "2026-12-07"
+    }
+  ],
+  "createdAt": "2026-12-07",
+  "updatedAt": "2026-12-07",
+  "verification": "source-linked",
+  "kind": "hairstyle",
+  "group": "arrange",
+  "length": "any",
+  "history": "馬（ポニー）のしっぽに似ていることから名付けられました。1950年代のアメリカで若い女性の髪型として大流行し、世界中に広まったとされます。",
+  "features": [
+    "髪を一つに結んで毛先を垂らす",
+    "結ぶ高さで印象が変わる",
+    "首まわりがすっきりする"
+  ],
+  "howToOrder": [
+    "ポニーテールにしたときに、えり足の短い毛が落ちにくい長さを相談する",
+    "結んだときの毛先の長さを確認する（肩につく長さ以上が結びやすい）"
+  ],
+  "styling": [
+    "結ぶ前に顔まわりの毛を少し残すと、こなれた印象になる",
+    "トップの髪を少し引き出すと、ふんわりとした形になる",
+    "ゴムを髪で巻いて隠すと、きれいに見える"
+  ],
+  "suitedFor": [
+    "活発・すっきりした印象にしたい人",
+    "仕事や運動のとき、髪を邪魔にしたくない人"
+  ],
+  "points": [
+    "スポーツミックスやカジュアルな服と相性が良い",
+    "低い位置で結ぶと、きれいめ・フォーマルな服にも合う"
+  ],
+  "matchingStyles": [
+    "sports-mix",
+    "casual",
+    "kireime-casual",
+    "preppy",
+    "simple-casual",
+    "y2k"
+  ],
+  "similar": [
+    "twin-tail",
+    "half-up"
+  ],
+  "confusing": [],
+  "colors": [],
+  "vrchatTips": [
+    "ポニーテールは揺れ物の動きが大きく、歩いたり振り向いたりしたときに映える",
+    "結び目の位置が高いと、帽子と干渉しやすいので確認する"
+  ]
+}

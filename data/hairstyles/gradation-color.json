@@ -1,0 +1,106 @@
+{
+  "id": "gradation-color",
+  "name": "グラデーションカラー",
+  "reading": "ぐらでーしょんからー",
+  "aliases": [
+    "裾カラー",
+    "オンブレ"
+  ],
+  "summary": "根元から毛先に向かって、少しずつ色が変わるように染めたヘアカラーです。",
+  "description": "根元は暗め、毛先に向かって明るく（または別の色に）なるように、色をなめらかに変化させる染め方です。毛先だけに色を入れる「裾カラー」も含まれます。伸びてきても根元の境目が目立ちにくいのも特徴です。",
+  "tags": [
+    "ヘアカラー",
+    "グラデーション",
+    "華やか"
+  ],
+  "attributes": {
+    "gender": [
+      "unisex"
+    ],
+    "formality": "casual",
+    "era": "modern",
+    "level": "intermediate",
+    "vrchat": true
+  },
+  "related": {
+    "styles": [],
+    "terms": [],
+    "items": [],
+    "techniques": [
+      "hair-outfit",
+      "color-layering"
+    ],
+    "hairstyles": []
+  },
+  "sources": [
+    {
+      "title": "染髪（Wikipedia日本語版）",
+      "url": "https://ja.wikipedia.org/wiki/%E6%9F%93%E9%AB%AA",
+      "publisher": "Wikipedia",
+      "accessedAt": "2026-12-07"
+    }
+  ],
+  "createdAt": "2026-12-07",
+  "updatedAt": "2026-12-07",
+  "verification": "source-linked",
+  "kind": "hairstyle",
+  "group": "color",
+  "length": "any",
+  "history": "欧米では、日焼けして毛先が明るくなったような髪を表す「オンブレ（フランス語でぼかし）」として2010年代に流行しました。日本でもグラデーションカラーや裾カラーとして広まりました。",
+  "features": [
+    "根元から毛先へ色がなめらかに変わる",
+    "毛先が明るい・鮮やかなことが多い",
+    "伸びても境目が目立ちにくい"
+  ],
+  "howToOrder": [
+    "「毛先に向かって明るくなるグラデーション」と伝え、色の変わり始める位置を決める",
+    "毛先を鮮やかな色にする場合は、ブリーチが必要なことが多い"
+  ],
+  "styling": [
+    "巻くと、色の変化がきれいに見える",
+    "毛先は傷みやすいので、トリートメントを丁寧にする"
+  ],
+  "suitedFor": [
+    "華やかなヘアカラーを楽しみたい人",
+    "根元が伸びても目立たないようにしたい人"
+  ],
+  "points": [
+    "毛先の色を服の色とそろえると、全体の配色がまとまる",
+    "シンプルな服に合わせると、髪の色が主役になる"
+  ],
+  "matchingStyles": [
+    "y2k",
+    "subculture",
+    "jirai-kei",
+    "cyberpunk",
+    "fantasy",
+    "korean-street"
+  ],
+  "similar": [
+    "inner-color",
+    "highlight-mesh"
+  ],
+  "confusing": [],
+  "colors": [
+    {
+      "name": "ダークブラウン",
+      "hex": "#4a3428"
+    },
+    {
+      "name": "ピンクベージュ",
+      "hex": "#d9a5a0"
+    },
+    {
+      "name": "ラベンダー",
+      "hex": "#b9a3d6"
+    },
+    {
+      "name": "ミントグリーン",
+      "hex": "#9ed9c4"
+    }
+  ],
+  "vrchatTips": [
+    "アバターの髪では、テクスチャのグラデーションで簡単に表現できる",
+    "ファンタジー系のアバターでは、非現実的な色の組み合わせも映える"
+  ]
+}

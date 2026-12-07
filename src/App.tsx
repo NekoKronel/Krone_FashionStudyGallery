@@ -24,6 +24,8 @@ export function App() {
         <Route path="items/:id" element={<DetailPage kind="item" />} />
         <Route path="techniques" element={<ListPage kind="technique" />} />
         <Route path="techniques/:id" element={<DetailPage kind="technique" />} />
+        <Route path="hairstyles" element={<ListPage kind="hairstyle" />} />
+        <Route path="hairstyles/:id" element={<DetailPage kind="hairstyle" />} />
         <Route path="trends" element={<TrendsPage />} />
         <Route path="trends/archive" element={<TrendArchivePage />} />
         <Route path="trends/:month" element={<TrendMonthPage />} />

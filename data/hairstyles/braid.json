@@ -1,0 +1,97 @@
+{
+  "id": "braid",
+  "name": "三つ編み",
+  "reading": "みつあみ",
+  "aliases": [
+    "みつあみ",
+    "おさげ"
+  ],
+  "summary": "髪を三つの束に分けて交互に編んだ、昔から親しまれている髪型です。",
+  "description": "髪を三つの束に分け、左右の束を交互に真ん中へ重ねて編んでいく髪型です。一本にまとめたり、左右二本にしたり、編んだ髪をほぐしてふんわりさせたりと、アレンジの幅が広いのが特徴です。",
+  "tags": [
+    "アレンジ",
+    "まとめ髪",
+    "ナチュラル",
+    "ファンタジー"
+  ],
+  "attributes": {
+    "gender": [
+      "unisex"
+    ],
+    "formality": "casual",
+    "era": "classic",
+    "level": "beginner",
+    "vrchat": true
+  },
+  "related": {
+    "styles": [
+      "mori-girl",
+      "ethnic"
+    ],
+    "terms": [],
+    "items": [],
+    "techniques": [
+      "hair-outfit",
+      "worldview-costume"
+    ],
+    "hairstyles": []
+  },
+  "sources": [
+    {
+      "title": "三つ編み（Wikipedia日本語版）",
+      "url": "https://ja.wikipedia.org/wiki/%E4%B8%89%E3%81%A4%E7%B7%A8%E3%81%BF",
+      "publisher": "Wikipedia",
+      "accessedAt": "2026-12-07"
+    }
+  ],
+  "createdAt": "2026-12-07",
+  "updatedAt": "2026-12-07",
+  "verification": "source-linked",
+  "kind": "hairstyle",
+  "group": "arrange",
+  "length": "any",
+  "history": "髪を編む習慣は世界中に古くからあり、民族衣装や伝統的な髪型にも多く見られます。日本では学生の髪型としても長く親しまれてきました。",
+  "features": [
+    "三つの束を交互に編む",
+    "一本・二本などアレンジが多い",
+    "ほぐすとやわらかい印象になる"
+  ],
+  "howToOrder": [
+    "特別な注文は不要。編んだときに毛先が飛び出しにくいよう、段を入れすぎないとよい"
+  ],
+  "styling": [
+    "きつめに編むとすっきり、編んだあとに少し引き出すとふんわりする",
+    "編み終わりをゴムで留め、リボンを結んでもかわいい"
+  ],
+  "suitedFor": [
+    "素朴でかわいらしい印象にしたい人",
+    "まとめ髪のアレンジを増やしたい人"
+  ],
+  "points": [
+    "森ガールや民族衣装風など、ナチュラルな服とよく合う",
+    "クラシカルなワンピースと合わせると、レトロな雰囲気になる"
+  ],
+  "matchingStyles": [
+    "mori-girl",
+    "ethnic",
+    "classical",
+    "retro",
+    "medieval-european",
+    "adventurer"
+  ],
+  "similar": [
+    "amikomi",
+    "half-up"
+  ],
+  "confusing": [
+    {
+      "id": "amikomi",
+      "difference": "三つ編みは毛束を三つに分けて最後まで編むものです。編み込みは、編みながら周りの髪を少しずつ足していき、頭に沿って編むものです。"
+    }
+  ],
+  "colors": [],
+  "vrchatTips": [
+    "三つ編みは中世ヨーロッパ風やファンタジー系のアバターと相性が良い",
+    "編み目の立体感があるアセットを選ぶと、近くで見たときにきれい"
+  ]
+}

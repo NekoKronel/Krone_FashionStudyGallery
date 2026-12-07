@@ -67,6 +67,7 @@ npm run monthly:prepare
       "relatedTerms": ["既存の用語ID"],
       "relatedItems": ["既存のアイテムID"],
       "relatedTechniques": ["既存のテクニックID"],
+      "relatedHairstyles": ["既存の髪型ID"],
       "sourceIndexes": [3, 41],
       "confidence": "medium",
       "proposedStatus": "current"
@@ -77,11 +78,11 @@ npm run monthly:prepare
 
 選び方・書き方:
 
-- ファッションの着こなし・色・素材・アイテム・ジャンル・VRChat／アバター衣装に関するものを選びます。企業の業績、人事、占い、広告タイアップだけの記事は使いません。
+- ファッションの着こなし・色・素材・アイテム・ジャンル・髪型・VRChat／アバター衣装に関するものを選びます。企業の業績、人事、占い、広告タイアップだけの記事は使いません。
 - `proposedStatus: "current"` にできるのは、**2つ以上の異なる媒体**で確認できたものだけです。1媒体だけなら `"watch"` にし、`confidence` は `low` か `medium` にします。
-- `trendType` は `genre` / `coordinate` / `color` / `material` / `item` / `term` / `vrchat` のいずれかです。
+- `trendType` は `genre` / `coordinate` / `color` / `material` / `item` / `term` / `hair`（髪型） / `vrchat` のいずれかです。
 - `gender` は `mens` / `ladies` / `unisex`、`formality` は `casual` / `formal` / `both`、`era` と `level` は `src/data/labels.ts` の定義から選びます。
-- 関連IDは既存データから選びます（`ls data/fashion-styles data/fashion-terms data/fashion-items data/techniques`）。存在しないIDは自動で除去されます。
+- 関連IDは既存データから選びます（`ls data/fashion-styles data/fashion-terms data/fashion-items data/techniques data/hairstyles`）。存在しないIDは自動で除去されます。
 - 前月までのトレンド（`data/trends/`）と同じテーマが続いている場合は、今月の変化がわかるように書き、IDは別にします。
 - 色の `hex` は `#RRGGBB` 形式にします。
 

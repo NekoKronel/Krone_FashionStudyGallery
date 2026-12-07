@@ -1,0 +1,99 @@
+{
+  "id": "drill-curl",
+  "name": "縦ロール",
+  "reading": "たてろーる",
+  "aliases": [
+    "ドリルヘア",
+    "縦巻き"
+  ],
+  "summary": "髪をらせん状にきつく巻いて、ドリルのような筒状のカールを作った髪型です。",
+  "description": "長い髪を細い束に分け、らせん状に巻いて、縦にのびる筒の形にした髪型です。お嬢様や貴族のキャラクターの髪型として知られ、華やかで印象的な雰囲気になります。",
+  "tags": [
+    "ロング",
+    "キャラクター",
+    "お嬢様",
+    "ロリータ"
+  ],
+  "attributes": {
+    "gender": [
+      "ladies"
+    ],
+    "formality": "formal",
+    "era": "fantasy",
+    "level": "advanced",
+    "vrchat": true
+  },
+  "related": {
+    "styles": [
+      "lolita",
+      "classical"
+    ],
+    "terms": [],
+    "items": [],
+    "techniques": [
+      "hair-outfit",
+      "worldview-costume"
+    ],
+    "hairstyles": []
+  },
+  "sources": [
+    {
+      "title": "縦ロール（Wikipedia日本語版）",
+      "url": "https://ja.wikipedia.org/wiki/%E7%B8%A6%E3%83%AD%E3%83%BC%E3%83%AB",
+      "publisher": "Wikipedia",
+      "accessedAt": "2026-12-07"
+    }
+  ],
+  "createdAt": "2026-12-07",
+  "updatedAt": "2026-12-07",
+  "verification": "source-linked",
+  "kind": "hairstyle",
+  "group": "character",
+  "length": "long",
+  "history": "17〜19世紀のヨーロッパの貴族女性の間で、縦長のカールが流行したと言われます。日本では、漫画やアニメで「お嬢様」を表す髪型として定着し、ロリータファッションでも取り入れられています。",
+  "features": [
+    "らせん状のきついカール",
+    "縦にのびる筒の形",
+    "お嬢様・貴族のような華やかさ"
+  ],
+  "howToOrder": [
+    "日常的には、コテで作るかウィッグを使うことが多い",
+    "美容室でヘアセットとして頼む場合は、写真を見せて相談する"
+  ],
+  "styling": [
+    "細めのコテで、毛束を縦に巻く",
+    "スプレーでしっかり固定する",
+    "ツインテールと組み合わせることも多い"
+  ],
+  "suitedFor": [
+    "華やかで目立つ髪型にしたい人",
+    "ロリータやクラシカルな服が好きな人"
+  ],
+  "points": [
+    "ロリータやクラシカルなドレスとよく合う",
+    "リボンやヘッドドレスを合わせると、世界観がそろう"
+  ],
+  "matchingStyles": [
+    "lolita",
+    "classical",
+    "gothic",
+    "medieval-european",
+    "fantasy",
+    "steampunk"
+  ],
+  "similar": [
+    "wavy-curl",
+    "twin-tail"
+  ],
+  "confusing": [
+    {
+      "id": "wavy-curl",
+      "difference": "巻き髪はゆるやかなウェーブ全般を指し、縦ロールは毛束をらせん状にきつく巻いた筒状のカールを指します。"
+    }
+  ],
+  "colors": [],
+  "vrchatTips": [
+    "縦ロールはお嬢様系キャラクターの定番で、アバター向けの髪型アセットもある",
+    "揺れ方を弾むように設定すると、らしさが出る"
+  ]
+}

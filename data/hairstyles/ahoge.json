@@ -1,0 +1,85 @@
+{
+  "id": "ahoge",
+  "name": "アホ毛",
+  "reading": "あほげ",
+  "aliases": [
+    "触覚（俗称）"
+  ],
+  "summary": "頭のてっぺんからぴょんと飛び出した、一房の髪の毛です。キャラクターの特徴として描かれます。",
+  "description": "頭の上から、ほかの髪とは違う方向に飛び出した毛束のことです。現実では寝ぐせや短い毛が立ってしまったものを指しますが、漫画やアニメでは、キャラクターの元気さや天然さを表すデザインとして使われています。",
+  "tags": [
+    "キャラクター",
+    "アニメ",
+    "VRChat"
+  ],
+  "attributes": {
+    "gender": [
+      "unisex"
+    ],
+    "formality": "casual",
+    "era": "fantasy",
+    "level": "beginner",
+    "vrchat": true
+  },
+  "related": {
+    "styles": [
+      "subculture"
+    ],
+    "terms": [],
+    "items": [],
+    "techniques": [
+      "hair-outfit",
+      "hat-selection"
+    ],
+    "hairstyles": []
+  },
+  "sources": [
+    {
+      "title": "アホ毛（Wikipedia日本語版）",
+      "url": "https://ja.wikipedia.org/wiki/%E3%82%A2%E3%83%9B%E6%AF%9B",
+      "publisher": "Wikipedia",
+      "accessedAt": "2026-12-07"
+    }
+  ],
+  "createdAt": "2026-12-07",
+  "updatedAt": "2026-12-07",
+  "verification": "source-linked",
+  "kind": "hairstyle",
+  "group": "character",
+  "length": "any",
+  "history": "日本の漫画・アニメで、キャラクターの特徴としてよく描かれるようになりました。現実の髪型ではあまり意図して作るものではありませんが、キャラクター文化の中で独自の名前が定着しています。",
+  "features": [
+    "頭のてっぺんから一房だけ飛び出す",
+    "キャラクターの元気さ・天然さを表す",
+    "現実では寝ぐせとして扱われることが多い"
+  ],
+  "howToOrder": [
+    "現実では、立ちやすい短い毛を残すかどうかを相談する程度"
+  ],
+  "styling": [
+    "現実で目立たせたくない場合は、まとめ髪用のスティックやスプレーで落ち着かせる",
+    "コスプレでは、ワイヤー入りの毛束やウィッグで作る"
+  ],
+  "suitedFor": [
+    "キャラクターらしさを出したい人",
+    "コスプレやアバターで元気な雰囲気を出したい人"
+  ],
+  "points": [
+    "アホ毛そのものより、キャラクター全体の雰囲気に合わせて取り入れる"
+  ],
+  "matchingStyles": [
+    "subculture",
+    "fantasy",
+    "casual",
+    "y2k"
+  ],
+  "similar": [
+    "twin-tail"
+  ],
+  "confusing": [],
+  "colors": [],
+  "vrchatTips": [
+    "アホ毛はアバターの髪型アセットに含まれていることが多く、揺れ物で動きをつけるとかわいい",
+    "帽子をかぶると貫通しやすいので、帽子の着用時は非表示にできるようにする"
+  ]
+}

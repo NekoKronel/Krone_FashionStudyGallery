@@ -1,0 +1,101 @@
+{
+  "id": "odango",
+  "name": "お団子ヘア",
+  "reading": "おだんごへあ",
+  "aliases": [
+    "お団子",
+    "バン"
+  ],
+  "summary": "髪をねじって頭の上や後ろで丸くまとめた、すっきりとかわいい髪型です。",
+  "description": "髪をまとめてねじり、丸い「お団子」の形にして留める髪型です。頭の高い位置ならカジュアルで元気に、低い位置なら落ち着いた上品な印象になります。左右に二つ作るアレンジもあります。",
+  "tags": [
+    "まとめ髪",
+    "アレンジ"
+  ],
+  "attributes": {
+    "gender": [
+      "ladies"
+    ],
+    "formality": "casual",
+    "era": "modern",
+    "level": "beginner",
+    "vrchat": true
+  },
+  "related": {
+    "styles": [
+      "korean-street"
+    ],
+    "terms": [],
+    "items": [],
+    "techniques": [
+      "hair-outfit",
+      "oversize-styling"
+    ],
+    "hairstyles": []
+  },
+  "sources": [
+    {
+      "title": "シニヨン（Wikipedia日本語版）",
+      "url": "https://ja.wikipedia.org/wiki/%E3%82%B7%E3%83%8B%E3%83%A8%E3%83%B3",
+      "publisher": "Wikipedia",
+      "accessedAt": "2026-12-07"
+    },
+    {
+      "title": "Bun (hairstyle)（Wikipedia英語版）",
+      "url": "https://en.wikipedia.org/wiki/Bun_(hairstyle)",
+      "publisher": "Wikipedia",
+      "accessedAt": "2026-12-07"
+    }
+  ],
+  "createdAt": "2026-12-07",
+  "updatedAt": "2026-12-07",
+  "verification": "source-linked",
+  "kind": "hairstyle",
+  "group": "arrange",
+  "length": "any",
+  "history": "髪を丸くまとめる形は、世界各地で古くから見られます。英語ではバン（bun）、まとめ髪全般はシニヨンとも呼ばれます。日本では「お団子」と呼ばれ、日常のアレンジとして親しまれています。",
+  "features": [
+    "髪をねじって丸くまとめる",
+    "首まわりがすっきりする",
+    "高さや数で印象を変えられる"
+  ],
+  "howToOrder": [
+    "肩より長い長さがあると作りやすい",
+    "えり足の短い毛が落ちやすい場合は、カットで調整を相談する"
+  ],
+  "styling": [
+    "一つに結んでから毛先をねじり、根元に巻きつけてピンで留める",
+    "お団子の表面を少し引き出すと、ふんわりこなれた形になる"
+  ],
+  "suitedFor": [
+    "首まわりをすっきり見せたい人",
+    "カジュアルにもきれいめにも使えるアレンジを知りたい人"
+  ],
+  "points": [
+    "オーバーサイズの服と合わせると、首元がすっきりしてバランスが取れる",
+    "低い位置のお団子は、きれいめな服やパーティーにも合う"
+  ],
+  "matchingStyles": [
+    "casual",
+    "korean-street",
+    "sports-mix",
+    "wafuu",
+    "kireime-casual",
+    "girly"
+  ],
+  "similar": [
+    "updo",
+    "ponytail"
+  ],
+  "confusing": [
+    {
+      "id": "updo",
+      "difference": "アップスタイルは髪全体を上げてまとめる髪型の総称で、お団子はその中で丸い形にまとめるものを指します。"
+    }
+  ],
+  "colors": [],
+  "vrchatTips": [
+    "お団子は揺れ物が少なく、衣装と干渉しにくい",
+    "中華風・和風のアバターではお団子を二つにするアレンジも定番"
+  ]
+}

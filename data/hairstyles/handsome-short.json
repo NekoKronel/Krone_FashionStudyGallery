@@ -1,0 +1,93 @@
+{
+  "id": "handsome-short",
+  "name": "ハンサムショート",
+  "reading": "はんさむしょーと",
+  "aliases": [],
+  "summary": "前髪を長めにして横に流す、かっこよさと女性らしさを両立したショートヘアです。",
+  "description": "耳まわりやえり足はすっきりと短くし、前髪やトップに長さを残して横に流す髪型です。メンズの髪型の要素を取り入れつつ、やわらかさも残せるため、大人っぽいショートとして人気があります。",
+  "tags": [
+    "ショート",
+    "大人っぽい",
+    "きれいめ"
+  ],
+  "attributes": {
+    "gender": [
+      "ladies"
+    ],
+    "formality": "casual",
+    "era": "modern",
+    "level": "beginner",
+    "vrchat": true
+  },
+  "related": {
+    "styles": [
+      "mannish",
+      "kireime-casual"
+    ],
+    "terms": [],
+    "items": [
+      "shirt",
+      "tailored-jacket"
+    ],
+    "techniques": [
+      "hair-outfit"
+    ],
+    "hairstyles": []
+  },
+  "sources": [
+    {
+      "title": "ヘアスタイル（Wikipedia日本語版）",
+      "url": "https://ja.wikipedia.org/wiki/%E3%83%98%E3%82%A2%E3%82%B9%E3%82%BF%E3%82%A4%E3%83%AB#%E3%83%98%E3%82%A2%E3%82%B9%E3%82%BF%E3%82%A4%E3%83%AB%E3%81%AE%E5%88%86%E9%A1%9E",
+      "publisher": "Wikipedia",
+      "accessedAt": "2026-12-07"
+    }
+  ],
+  "createdAt": "2026-12-07",
+  "updatedAt": "2026-12-07",
+  "verification": "source-linked",
+  "kind": "hairstyle",
+  "group": "short",
+  "length": "short",
+  "history": "「ハンサム」は日本の美容業界で、クールでかっこいい女性の髪型を表す言葉として使われるようになりました。2010年代以降、ショートヘアの定番の一つとして定着しています。",
+  "features": [
+    "前髪は長めで、横に流すか分け目をつける",
+    "サイドとえり足は短めでタイト",
+    "トップに丸みを残すと女性らしさが出る"
+  ],
+  "howToOrder": [
+    "「前髪は流せる長さ、サイドは耳にかけられるくらいのハンサムショート」と伝える",
+    "耳を出すか隠すかを決める",
+    "仕事などで結べない長さになるので、雰囲気写真を見せるとイメージがずれにくい"
+  ],
+  "styling": [
+    "前髪の根元をドライヤーで流したい方向に乾かす",
+    "ツヤの出るオイルやバームで束感をつける",
+    "サイドは手ぐしで後ろへなでつける"
+  ],
+  "suitedFor": [
+    "大人っぽく、きりっとした印象にしたい人",
+    "ショートヘアに初めて挑戦する人にも取り入れやすい長さ"
+  ],
+  "points": [
+    "シャツやジャケットなどきれいめの服と合わせると、知的な印象になる",
+    "スカートなど甘めの服と合わせても、髪型でかっこよさが加わる"
+  ],
+  "matchingStyles": [
+    "mannish",
+    "kireime-casual",
+    "mode",
+    "minimal",
+    "trad",
+    "genderless"
+  ],
+  "similar": [
+    "very-short",
+    "mash-short"
+  ],
+  "confusing": [],
+  "colors": [],
+  "vrchatTips": [
+    "前髪を流したショートヘアのアセットを選ぶと再現しやすい",
+    "目元が少し隠れるくらいの前髪にすると、アバターの表情が大人っぽく見える"
+  ]
+}

@@ -35,7 +35,7 @@ function build(entries: Entry[]): Indexed[] {
       aliases: normalize(e.aliases.join(' ')),
       tags: normalize(e.tags.join(' ')),
       body: normalize(
-        [e.summary, e.description, 'group' in e ? e.group : '', 'history' in e ? e.history : '', 'whatIs' in e ? e.whatIs : ''].join(' '),
+        [e.summary, e.description, 'group' in e ? e.group : '', 'history' in e ? e.history : '', 'whatIs' in e ? e.whatIs : '', 'features' in e ? e.features.join(' ') : ''].join(' '),
       ),
     }));
     cache.set(entries, idx);
@@ -74,7 +74,7 @@ export function matchesFilters(e: Entry, f: SearchFilters): boolean {
 }
 
 const ja = new Intl.Collator('ja');
-const KIND_ORDER = ['style', 'term', 'item', 'technique', 'trend'];
+const KIND_ORDER = ['style', 'term', 'item', 'technique', 'hairstyle', 'trend'];
 
 export function sortEntries(list: Entry[], key: SortKey, views: Record<string, number> = {}, scores?: Map<Entry, number>): Entry[] {
   const arr = [...list];

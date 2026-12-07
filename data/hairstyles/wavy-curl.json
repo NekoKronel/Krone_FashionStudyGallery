@@ -1,0 +1,105 @@
+{
+  "id": "wavy-curl",
+  "name": "巻き髪",
+  "reading": "まきがみ",
+  "aliases": [
+    "ゆる巻き",
+    "ウェーブヘア"
+  ],
+  "summary": "コテなどで髪を巻いて、ゆるやかなウェーブを作った髪型です。",
+  "description": "ミディアム〜ロングの髪を、コテ（ヘアアイロン）やホットカーラーで巻き、ふんわりとしたウェーブをつける髪型です。巻き方によって、ゆるくナチュラルにも、華やかなパーティー向けにもできます。",
+  "tags": [
+    "ロング",
+    "巻き髪",
+    "華やか"
+  ],
+  "attributes": {
+    "gender": [
+      "ladies"
+    ],
+    "formality": "both",
+    "era": "modern",
+    "level": "beginner",
+    "vrchat": true
+  },
+  "related": {
+    "styles": [
+      "girly",
+      "feminine"
+    ],
+    "terms": [],
+    "items": [
+      "shirt-dress"
+    ],
+    "techniques": [
+      "hair-outfit"
+    ],
+    "hairstyles": []
+  },
+  "sources": [
+    {
+      "title": "ロングヘア（Wikipedia日本語版）",
+      "url": "https://ja.wikipedia.org/wiki/%E3%83%AD%E3%83%B3%E3%82%B0%E3%83%98%E3%82%A2",
+      "publisher": "Wikipedia",
+      "accessedAt": "2026-12-07"
+    },
+    {
+      "title": "パーマネントウエーブ（Wikipedia日本語版）",
+      "url": "https://ja.wikipedia.org/wiki/%E3%83%91%E3%83%BC%E3%83%9E%E3%83%8D%E3%83%B3%E3%83%88%E3%82%A6%E3%82%A8%E3%83%BC%E3%83%96",
+      "publisher": "Wikipedia",
+      "accessedAt": "2026-12-07"
+    }
+  ],
+  "createdAt": "2026-12-07",
+  "updatedAt": "2026-12-07",
+  "verification": "source-linked",
+  "kind": "hairstyle",
+  "group": "long",
+  "length": "long",
+  "history": "髪を巻いてウェーブをつける習慣は古くからありますが、電気のヘアアイロンの普及によって、家庭でも手軽にできるようになりました。日本では2000年代に「巻き髪」がファッション誌で大流行しました。",
+  "features": [
+    "ゆるやかなウェーブ",
+    "ふんわりとしたボリューム",
+    "巻き方で印象を変えられる"
+  ],
+  "howToOrder": [
+    "カットでは「巻いたときにまとまるように、毛先に軽さを出してほしい」と伝える",
+    "毎日巻くのが大変ならパーマも選択肢になる"
+  ],
+  "styling": [
+    "32mm前後のコテで、毛束を少しずつ取って巻く",
+    "巻いたあとは手ぐしでほぐし、スプレーで形を保つ",
+    "熱から髪を守るスタイリング剤を先につける"
+  ],
+  "suitedFor": [
+    "華やか・女性らしい印象にしたい人",
+    "まっすぐな髪で、ボリュームを出したい人"
+  ],
+  "points": [
+    "ワンピースやドレスなど、華やかな服とよく合う",
+    "カジュアルな服に合わせると、ほどよく女性らしさが加わる"
+  ],
+  "matchingStyles": [
+    "girly",
+    "feminine",
+    "french-girly",
+    "dress-casual",
+    "ryosangata",
+    "classical"
+  ],
+  "similar": [
+    "long-layer",
+    "drill-curl"
+  ],
+  "confusing": [
+    {
+      "id": "drill-curl",
+      "difference": "縦ロールは毛束をらせん状にきつく巻いて、ドリルのような形を作るものです。巻き髪はゆるやかなウェーブ全般を指します。"
+    }
+  ],
+  "colors": [],
+  "vrchatTips": [
+    "ウェーブのある髪型アセットは、ゆるやかな揺れ方にすると上品に見える",
+    "ドレス系の衣装と合わせると、パーティーらしさが出る"
+  ]
+}

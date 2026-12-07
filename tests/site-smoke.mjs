@@ -28,7 +28,7 @@ const pages = [];
   }
 })(dist);
 
-const required = ['', 'styles/', 'terms/', 'items/', 'techniques/', 'trends/', 'trends/archive/', 'search/', 'mypage/', 'random/', 'beginners/', 'about/', 'styles/gothic/', 'techniques/color-count-balance/'];
+const required = ['', 'styles/', 'terms/', 'items/', 'techniques/', 'trends/', 'trends/archive/', 'search/', 'mypage/', 'random/', 'beginners/', 'about/', 'styles/gothic/', 'techniques/color-count-balance/', 'hairstyles/', 'hairstyles/twin-tail/'];
 for (const r of required) if (!fs.existsSync(path.join(dist, r, 'index.html'))) fail(`必須ページがありません: /${r}`);
 
 const exists = (urlPath) => {

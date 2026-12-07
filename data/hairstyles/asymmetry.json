@@ -1,0 +1,93 @@
+{
+  "id": "asymmetry",
+  "name": "アシンメトリー",
+  "reading": "あしんめとりー",
+  "aliases": [
+    "アシメ",
+    "アシンメトリーヘア"
+  ],
+  "summary": "左右で長さや形を変えた、非対称の髪型です。",
+  "description": "右と左で髪の長さや分け方、刈り上げの有無などを大きく変える髪型です。片側だけ長い前髪や、片側だけ刈り上げたスタイルなどがあります。個性的で、モードな印象になります。",
+  "tags": [
+    "キャラクター",
+    "個性的",
+    "モード"
+  ],
+  "attributes": {
+    "gender": [
+      "unisex"
+    ],
+    "formality": "casual",
+    "era": "fantasy",
+    "level": "advanced",
+    "vrchat": true
+  },
+  "related": {
+    "styles": [
+      "mode",
+      "cyberpunk"
+    ],
+    "terms": [],
+    "items": [],
+    "techniques": [
+      "hair-outfit",
+      "theme-unity"
+    ],
+    "hairstyles": []
+  },
+  "sources": [
+    {
+      "title": "非対称刈り（Wikipedia日本語版）",
+      "url": "https://ja.wikipedia.org/wiki/%E9%9D%9E%E5%AF%BE%E7%A7%B0%E5%88%88%E3%82%8A",
+      "publisher": "Wikipedia",
+      "accessedAt": "2026-12-07"
+    }
+  ],
+  "createdAt": "2026-12-07",
+  "updatedAt": "2026-12-07",
+  "verification": "source-linked",
+  "kind": "hairstyle",
+  "group": "character",
+  "length": "any",
+  "history": "左右非対称の髪型は、1980年代のニューウェーブやパンクなどの音楽・ファッションの中で注目されたとされます。現在もモード系やビジュアル系のファッションで使われています。",
+  "features": [
+    "左右で長さや形が違う",
+    "片側だけ長い前髪などが代表的",
+    "個性的・モードな印象"
+  ],
+  "howToOrder": [
+    "どちら側をどれくらい長く（短く）するかを、写真ではっきり伝える",
+    "日常のセットのしやすさも相談する"
+  ],
+  "styling": [
+    "長い側の毛先にワックスで束感を出す",
+    "分け目の位置を固定すると、非対称が際立つ"
+  ],
+  "suitedFor": [
+    "個性的な髪型にしたい人",
+    "モード・ビジュアル系の雰囲気が好きな人"
+  ],
+  "points": [
+    "モードな服や、アシンメトリーデザインの服とよく合う",
+    "シンプルな服に合わせても、髪型だけで個性が出る"
+  ],
+  "matchingStyles": [
+    "mode",
+    "cyberpunk",
+    "punk",
+    "mode-street",
+    "sf-futuristic",
+    "gothic",
+    "dark-fantasy"
+  ],
+  "similar": [
+    "mae-sagari-bob",
+    "wolf-cut"
+  ],
+  "confusing": [],
+  "colors": [],
+  "vrchatTips": [
+    "左右非対称の髪型は、キャラクターの個性を表しやすい",
+    "ミラー（鏡）で見たときと実際の左右が逆になる点に注意する"
+  ]
+}

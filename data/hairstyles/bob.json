@@ -1,0 +1,109 @@
+{
+  "id": "bob",
+  "name": "ボブ",
+  "reading": "ぼぶ",
+  "aliases": [
+    "ボブカット",
+    "ボブヘア"
+  ],
+  "summary": "あごから肩の上あたりで切りそろえた、丸みのある髪型です。",
+  "description": "髪の長さをあごから肩の上くらいでそろえ、毛先を内側に入れて丸みを出す髪型です。顔まわりがまとまって見え、清潔感があります。長さや前髪の有無によって、かわいい印象にも大人っぽい印象にもできます。",
+  "tags": [
+    "ボブ",
+    "定番",
+    "きれいめ"
+  ],
+  "attributes": {
+    "gender": [
+      "ladies"
+    ],
+    "formality": "casual",
+    "era": "modern",
+    "level": "beginner",
+    "vrchat": true
+  },
+  "related": {
+    "styles": [
+      "french-casual",
+      "feminine"
+    ],
+    "terms": [],
+    "items": [
+      "beret",
+      "blouse"
+    ],
+    "techniques": [
+      "hair-outfit",
+      "hat-selection"
+    ],
+    "hairstyles": []
+  },
+  "sources": [
+    {
+      "title": "おかっぱ（Wikipedia日本語版）",
+      "url": "https://ja.wikipedia.org/wiki/%E3%81%8A%E3%81%8B%E3%81%A3%E3%81%B1",
+      "publisher": "Wikipedia",
+      "accessedAt": "2026-12-07"
+    },
+    {
+      "title": "ヘアスタイル（Wikipedia日本語版）",
+      "url": "https://ja.wikipedia.org/wiki/%E3%83%98%E3%82%A2%E3%82%B9%E3%82%BF%E3%82%A4%E3%83%AB#%E3%83%98%E3%82%A2%E3%82%B9%E3%82%BF%E3%82%A4%E3%83%AB%E3%81%AE%E5%88%86%E9%A1%9E",
+      "publisher": "Wikipedia",
+      "accessedAt": "2026-12-07"
+    }
+  ],
+  "createdAt": "2026-12-07",
+  "updatedAt": "2026-12-07",
+  "verification": "source-linked",
+  "kind": "hairstyle",
+  "group": "bob",
+  "length": "bob",
+  "history": "女性が髪を短く切るボブは、1910〜20年代の欧米で、活動的な新しい女性のスタイルとして広まったとされます。日本では「おかっぱ」とも呼ばれ、現在まで定番の髪型として親しまれています。",
+  "features": [
+    "あご〜肩上の長さ",
+    "毛先を内側に入れた丸いシルエット",
+    "前髪あり・なしのどちらも合う"
+  ],
+  "howToOrder": [
+    "「あごラインのボブ」「肩につかないくらいのボブ」など、長さを位置で伝える",
+    "前髪をつくるか、かき上げるかを決める",
+    "毛先を重めにするか、軽くするかを伝える"
+  ],
+  "styling": [
+    "毛先を内側に巻くようにドライヤーを当てる",
+    "ストレートアイロンで毛先を軽く内巻きにするとまとまる"
+  ],
+  "suitedFor": [
+    "顔まわりをすっきり見せたい人",
+    "清潔感・きちんと感を出したい人"
+  ],
+  "points": [
+    "シャツやブラウスなど、きれいめの服と相性が良い",
+    "ベレー帽を合わせるとフレンチな雰囲気になる"
+  ],
+  "matchingStyles": [
+    "french-casual",
+    "french-girly",
+    "kireime-casual",
+    "feminine",
+    "retro",
+    "girly",
+    "classical"
+  ],
+  "similar": [
+    "one-length-bob",
+    "mae-sagari-bob",
+    "okappa"
+  ],
+  "confusing": [
+    {
+      "id": "okappa",
+      "difference": "おかっぱは前髪も含めて毛先を一直線に切りそろえた形を指すことが多く、ボブはより広く、あご〜肩上の長さの髪型全体を指します。"
+    }
+  ],
+  "colors": [],
+  "vrchatTips": [
+    "ボブはアバター向けの髪型アセットでも種類が多く、選びやすい",
+    "毛先の揺れ（PhysBones）を弱めにすると、まとまった印象になる"
+  ]
+}

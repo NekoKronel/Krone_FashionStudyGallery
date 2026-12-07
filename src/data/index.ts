@@ -1,27 +1,31 @@
 // data/ 配下の JSON をビルド時に取り込み、サイト全体で使う索引を作る。
 // 新しい JSON ファイルを置くだけで自動的に一覧・検索・関連表示に反映される。
-import type { Entry, Item, Style, Technique, Term, Trend } from './schema';
+import type { Entry, Hairstyle, Item, Style, Technique, Term, Trend } from './schema';
 import { KIND_PATHS, type Kind } from './labels';
 
 type Mod = { default: unknown } | unknown;
+const EMPTY_RELATED = { styles: [], terms: [], items: [], techniques: [], hairstyles: [] };
 const unwrap = <T,>(mods: Record<string, Mod>): T[] =>
   Object.keys(mods)
     .sort()
     .map((k) => {
       const m = mods[k] as { default?: unknown };
-      return (m && typeof m === 'object' && 'default' in m ? m.default : m) as T;
+      const raw = (m && typeof m === 'object' && 'default' in m ? m.default : m) as { related?: object };
+      // スキーマの既定値（後から追加した related.hairstyles など）を、古いJSONにも補う
+      return { ...raw, related: { ...EMPTY_RELATED, ...raw.related } } as T;
     });
 
 export const styles = unwrap<Style>(import.meta.glob('../../data/fashion-styles/*.json', { eager: true }));
 export const terms = unwrap<Term>(import.meta.glob('../../data/fashion-terms/*.json', { eager: true }));
 export const items = unwrap<Item>(import.meta.glob('../../data/fashion-items/*.json', { eager: true }));
 export const techniques = unwrap<Technique>(import.meta.glob('../../data/techniques/*.json', { eager: true }));
+export const hairstyles = unwrap<Hairstyle>(import.meta.glob('../../data/hairstyles/*.json', { eager: true }));
 export const trends = unwrap<Trend>(import.meta.glob('../../data/trends/*/*/*.json', { eager: true }));
 
 const ja = new Intl.Collator('ja');
 export const byReading = (a: Entry, b: Entry) => ja.compare(a.reading, b.reading);
 
-export const allEntries: Entry[] = [...styles, ...terms, ...items, ...techniques, ...trends];
+export const allEntries: Entry[] = [...styles, ...terms, ...items, ...techniques, ...hairstyles, ...trends];
 
 const keyOf = (kind: Kind, id: string) => `${kind}:${id}`;
 const index = new Map<string, Entry>();
@@ -55,26 +59,31 @@ export function resolveIds(kind: Kind | 'termOrItem', ids: readonly string[] | u
   return out;
 }
 
+/** o の related のうち、e の種類に対応する参照ID */
+function refsTo(e: Entry, o: Entry): string[] {
+  switch (e.kind) {
+    case 'style': return o.related.styles;
+    case 'technique': return o.related.techniques;
+    case 'hairstyle': return o.related.hairstyles;
+    default: return [...o.related.terms, ...o.related.items];
+  }
+}
+
+/** ジャンル → そのジャンルに合う髪型（髪型側の matchingStyles から逆引き） */
+export function hairstylesForStyle(styleId: string): Hairstyle[] {
+  return hairstyles.filter((h) => h.matchingStyles.includes(styleId));
+}
+
 /** 基礎知識 → 関連トレンド（トレンド側の related から逆引き） */
 export function trendsRelatedTo(e: Entry): Trend[] {
   if (e.kind === 'trend') return [];
-  const refs = (t: Trend): string[] =>
-    e.kind === 'style'
-      ? t.related.styles
-      : e.kind === 'technique'
-        ? t.related.techniques
-        : [...t.related.terms, ...t.related.items];
+  const refs = (t: Trend): string[] => refsTo(e, t);
   return trends.filter((t) => refs(t).includes(e.id)).sort((a, b) => b.targetMonth.localeCompare(a.targetMonth));
 }
 
 /** 基礎知識同士の逆引き（他の記事から参照されているもの） */
 export function backlinks(e: Entry): Entry[] {
-  const refs = (o: Entry): string[] =>
-    e.kind === 'style'
-      ? o.related.styles
-      : e.kind === 'technique'
-        ? o.related.techniques
-        : [...o.related.terms, ...o.related.items];
+  const refs = (o: Entry): string[] => refsTo(e, o);
   return allEntries.filter((o) => o.kind !== 'trend' && o !== e && refs(o).includes(e.id));
 }
 

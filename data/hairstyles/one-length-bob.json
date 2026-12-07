@@ -1,0 +1,104 @@
+{
+  "id": "one-length-bob",
+  "name": "ワンレングスボブ",
+  "reading": "わんれんぐすぼぶ",
+  "aliases": [
+    "ワンレンボブ",
+    "ワンレン"
+  ],
+  "summary": "段をつけず、毛先の長さを一直線にそろえたボブです。",
+  "description": "髪全体を同じ長さで切りそろえ、毛先に重さを残すボブです。「ワンレン」とも呼ばれます。毛先がまっすぐそろうため、ツヤが出て、すっきりとした大人っぽい印象になります。",
+  "tags": [
+    "ボブ",
+    "ワンレン",
+    "大人っぽい"
+  ],
+  "attributes": {
+    "gender": [
+      "ladies"
+    ],
+    "formality": "casual",
+    "era": "modern",
+    "level": "intermediate",
+    "vrchat": true
+  },
+  "related": {
+    "styles": [
+      "mode",
+      "minimal"
+    ],
+    "terms": [],
+    "items": [
+      "tailored-jacket"
+    ],
+    "techniques": [
+      "hair-outfit"
+    ],
+    "hairstyles": []
+  },
+  "sources": [
+    {
+      "title": "おかっぱ（Wikipedia日本語版）",
+      "url": "https://ja.wikipedia.org/wiki/%E3%81%8A%E3%81%8B%E3%81%A3%E3%81%B1",
+      "publisher": "Wikipedia",
+      "accessedAt": "2026-12-07"
+    },
+    {
+      "title": "ヘアスタイル（Wikipedia日本語版）",
+      "url": "https://ja.wikipedia.org/wiki/%E3%83%98%E3%82%A2%E3%82%B9%E3%82%BF%E3%82%A4%E3%83%AB#%E3%83%98%E3%82%A2%E3%82%B9%E3%82%BF%E3%82%A4%E3%83%AB%E3%81%AE%E5%88%86%E9%A1%9E",
+      "publisher": "Wikipedia",
+      "accessedAt": "2026-12-07"
+    }
+  ],
+  "createdAt": "2026-12-07",
+  "updatedAt": "2026-12-07",
+  "verification": "source-linked",
+  "kind": "hairstyle",
+  "group": "bob",
+  "length": "bob",
+  "history": "「ワンレングス（一つの長さ）」は美容の用語で、段をつけずに切る切り方を指します。日本では1980〜90年代にワンレングスのロングが流行し、その後ボブの長さでも定番になりました。",
+  "features": [
+    "段（レイヤー）を入れない",
+    "毛先が一直線にそろう",
+    "重さとツヤがあり、まとまりやすい"
+  ],
+  "howToOrder": [
+    "「段を入れないワンレングスのボブ」と伝える",
+    "前髪なし（かき上げ・センター分け）にすることが多い",
+    "長さは「あごライン」「肩上」など位置で伝える"
+  ],
+  "styling": [
+    "ストレートアイロンで全体をまっすぐ整える",
+    "ツヤを出すオイルを毛先に少量つける"
+  ],
+  "suitedFor": [
+    "大人っぽく、知的な印象にしたい人",
+    "髪の量が多すぎない、まっすぐな髪の人はまとまりやすい"
+  ],
+  "points": [
+    "モノトーンやシンプルな服と合わせると、モードな雰囲気になる",
+    "ジャケットなどきちんとした服とも相性が良い"
+  ],
+  "matchingStyles": [
+    "mode",
+    "minimal",
+    "kireime-casual",
+    "monotone",
+    "high-fashion"
+  ],
+  "similar": [
+    "bob",
+    "mae-sagari-bob"
+  ],
+  "confusing": [
+    {
+      "id": "mae-sagari-bob",
+      "difference": "前下がりボブは前が長く後ろが短い斜めのラインですが、ワンレングスボブは毛先の長さが水平にそろっています。"
+    }
+  ],
+  "colors": [],
+  "vrchatTips": [
+    "毛先が一直線のボブは、正面から見たときのシルエットがはっきりして写真映えする",
+    "揺れ物（PhysBones）を弱めにすると、髪の重さが表現できる"
+  ]
+}

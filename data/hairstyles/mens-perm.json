@@ -1,0 +1,91 @@
+{
+  "id": "mens-perm",
+  "name": "メンズパーマ",
+  "reading": "めんずぱーま",
+  "aliases": [
+    "パーマ",
+    "ツイストパーマ",
+    "スパイラルパーマ"
+  ],
+  "summary": "パーマで髪に動きやウェーブをつけた、男性向けの髪型です。",
+  "description": "薬剤を使って髪にカールやウェーブをつけ、セットしなくても動きが出るようにする髪型です。ゆるいウェーブで柔らかい印象にしたり、細かいカール（スパイラル・ツイストなど）で個性的にしたりできます。",
+  "tags": [
+    "メンズ",
+    "パーマ",
+    "動き"
+  ],
+  "attributes": {
+    "gender": [
+      "mens"
+    ],
+    "formality": "casual",
+    "era": "modern",
+    "level": "intermediate",
+    "vrchat": true
+  },
+  "related": {
+    "styles": [
+      "casual",
+      "street"
+    ],
+    "terms": [],
+    "items": [],
+    "techniques": [
+      "hair-outfit"
+    ],
+    "hairstyles": []
+  },
+  "sources": [
+    {
+      "title": "パーマネントウエーブ（Wikipedia日本語版）",
+      "url": "https://ja.wikipedia.org/wiki/%E3%83%91%E3%83%BC%E3%83%9E%E3%83%8D%E3%83%B3%E3%83%88%E3%82%A6%E3%82%A8%E3%83%BC%E3%83%96",
+      "publisher": "Wikipedia",
+      "accessedAt": "2026-12-07"
+    }
+  ],
+  "createdAt": "2026-12-07",
+  "updatedAt": "2026-12-07",
+  "verification": "source-linked",
+  "kind": "hairstyle",
+  "group": "mens",
+  "length": "any",
+  "history": "パーマネントウエーブ（パーマ）の技術は20世紀初めに生まれたとされます。日本の男性の間でも何度も流行し、2010年代以降は、ゆるいパーマやツイストパーマなど多様な形が定番になっています。",
+  "features": [
+    "髪にカールやウェーブがつく",
+    "セットしなくても動きが出る",
+    "かけ方で印象が大きく変わる"
+  ],
+  "howToOrder": [
+    "「ゆるめのパーマ」「ツイストパーマ」など、かけたい形を写真で見せる",
+    "髪の傷みが気になる場合は、薬剤について相談する"
+  ],
+  "styling": [
+    "濡らしてからムースやバームをつけ、手でもみこむとカールが出る",
+    "ドライヤーは手でカールを包むように当てる"
+  ],
+  "suitedFor": [
+    "毎朝のセットを楽にしたい人",
+    "髪がまっすぐで、動きを出しにくい人"
+  ],
+  "points": [
+    "ゆるいパーマはカジュアルにもきれいめにも合う",
+    "細かいカールはストリート系の服と相性が良い"
+  ],
+  "matchingStyles": [
+    "casual",
+    "street",
+    "korean-street",
+    "vintage",
+    "grunge",
+    "french-casual"
+  ],
+  "similar": [
+    "wavy-curl",
+    "mash-short"
+  ],
+  "confusing": [],
+  "colors": [],
+  "vrchatTips": [
+    "ウェーブのある男性向け髪型アセットを選ぶと、柔らかい雰囲気が出る"
+  ]
+}

@@ -1,0 +1,99 @@
+{
+  "id": "two-block",
+  "name": "ツーブロック",
+  "reading": "つーぶろっく",
+  "aliases": [
+    "アンダーカット"
+  ],
+  "summary": "耳まわりやえり足を短く刈り上げ、上の髪を長めに残した髪型です。",
+  "description": "サイドとえり足の下の部分を短く刈り上げ、上の髪をかぶせるように長めに残す髪型です。上下で長さが分かれるため「ツーブロック」と呼ばれます。すっきりと清潔感があり、上の髪のアレンジでさまざまな雰囲気にできます。",
+  "tags": [
+    "メンズ",
+    "ショート",
+    "清潔感"
+  ],
+  "attributes": {
+    "gender": [
+      "mens"
+    ],
+    "formality": "casual",
+    "era": "modern",
+    "level": "beginner",
+    "vrchat": true
+  },
+  "related": {
+    "styles": [
+      "street",
+      "kireime-casual"
+    ],
+    "terms": [],
+    "items": [
+      "cap"
+    ],
+    "techniques": [
+      "hair-outfit"
+    ],
+    "hairstyles": []
+  },
+  "sources": [
+    {
+      "title": "ツーブロック（Wikipedia日本語版）",
+      "url": "https://ja.wikipedia.org/wiki/%E3%83%84%E3%83%BC%E3%83%96%E3%83%AD%E3%83%83%E3%82%AF",
+      "publisher": "Wikipedia",
+      "accessedAt": "2026-12-07"
+    }
+  ],
+  "createdAt": "2026-12-07",
+  "updatedAt": "2026-12-07",
+  "verification": "source-linked",
+  "kind": "hairstyle",
+  "group": "mens",
+  "length": "short",
+  "history": "下の部分を刈り上げて上の髪を残す髪型は、英語では「アンダーカット」と呼ばれます。日本では2010年代に男性の定番の髪型として広く定着しました。",
+  "features": [
+    "サイド・えり足を短く刈り上げる",
+    "上の髪は長めに残す",
+    "すっきりとした清潔感"
+  ],
+  "howToOrder": [
+    "「ツーブロックで、刈り上げは◯mm」と、刈り上げの長さを数字で伝える",
+    "刈り上げる高さ（耳の上まで・こめかみまで）を決める",
+    "上の髪をどんなスタイルにするか（流す・センターパートなど）も伝える"
+  ],
+  "styling": [
+    "上の髪にワックスをなじませ、流したい方向へ整える",
+    "刈り上げ部分は伸びると目立つので、1か月前後でのカットが目安"
+  ],
+  "suitedFor": [
+    "清潔感を出したい人",
+    "髪の量が多く、サイドが膨らみやすい人"
+  ],
+  "points": [
+    "どんな服装にも合わせやすい",
+    "スーツやジャケットにも、ストリート系の服にも合う"
+  ],
+  "matchingStyles": [
+    "kireime-casual",
+    "street",
+    "korean-street",
+    "simple-casual",
+    "mode-street",
+    "normcore"
+  ],
+  "similar": [
+    "fade-cut",
+    "soft-mohawk",
+    "center-part"
+  ],
+  "confusing": [
+    {
+      "id": "fade-cut",
+      "difference": "フェードカットは刈り上げ部分の長さを下から上へなめらかに変化させます。ツーブロックは上と下の長さをはっきり分けます。"
+    }
+  ],
+  "colors": [],
+  "vrchatTips": [
+    "刈り上げ部分は、髪型アセットではなく頭部のテクスチャで表現されることもある",
+    "帽子をかぶっても、サイドの刈り上げで清潔感が残る"
+  ]
+}
