@@ -1,0 +1,103 @@
+{
+  "id": "color-control",
+  "name": "コントロールカラー",
+  "reading": "こんとろーるからー",
+  "aliases": [
+    "カラーベース"
+  ],
+  "summary": "色の効果を使って、赤み・くすみ・クマなどの色ムラを目立たなくする下地です。",
+  "description": "コントロールカラーは、補色（反対の色）を重ねると色が打ち消し合うという考え方を利用した下地です。赤みにはグリーン、くすみにはラベンダーやピンク、青っぽいクマにはオレンジ系などが使われます。必要な部分だけに薄く使うのが基本です。",
+  "tags": [
+    "ベースメイク",
+    "色彩"
+  ],
+  "attributes": {
+    "gender": [
+      "unisex"
+    ],
+    "formality": "both",
+    "era": "modern",
+    "level": "intermediate",
+    "vrchat": false
+  },
+  "related": {
+    "styles": [],
+    "terms": [],
+    "items": [],
+    "techniques": [
+      "complementary-colors",
+      "hue-basics"
+    ],
+    "hairstyles": [],
+    "makeup": []
+  },
+  "sources": [
+    {
+      "title": "化粧下地（Wikipedia日本語版）",
+      "url": "https://ja.wikipedia.org/wiki/%E5%8C%96%E7%B2%A7%E4%B8%8B%E5%9C%B0",
+      "publisher": "Wikipedia",
+      "accessedAt": "2026-12-07"
+    }
+  ],
+  "createdAt": "2026-12-07",
+  "updatedAt": "2026-12-07",
+  "verification": "source-linked",
+  "kind": "makeup",
+  "group": "base",
+  "history": "色で色を補整する考え方は、舞台・映像のメイクや色彩理論から一般のメイクに取り入れられました。",
+  "features": [
+    "補色の関係で色ムラを打ち消す",
+    "部分的に薄く使う",
+    "グリーン・ラベンダー・オレンジなど色の種類で役割が違う"
+  ],
+  "steps": [
+    "気になる色ムラを確認する",
+    "その色の補色にあたるコントロールカラーを選ぶ",
+    "気になる部分に少量をのせ、薄く伸ばす",
+    "上からファンデーションを重ねる"
+  ],
+  "tools": [
+    "コントロールカラー",
+    "スポンジ"
+  ],
+  "tips": [
+    "顔全体に塗ると肌の色が不自然になることがあるので、部分使いが基本",
+    "色相環で反対側にある色を選ぶと覚えやすい"
+  ],
+  "points": [
+    "配色の基本（補色）を知っていると、服の色合わせにも応用できる"
+  ],
+  "matchingStyles": [
+    "simple-casual",
+    "kireime-casual"
+  ],
+  "similar": [
+    "primer",
+    "concealer"
+  ],
+  "confusing": [],
+  "colors": [
+    {
+      "name": "グリーン",
+      "hex": "#B8D8B0"
+    },
+    {
+      "name": "ラベンダー",
+      "hex": "#CFC2E3"
+    },
+    {
+      "name": "イエロー",
+      "hex": "#F1E3A6"
+    },
+    {
+      "name": "オレンジ",
+      "hex": "#F0C29A"
+    }
+  ],
+  "cautions": [
+    "初めて使う化粧品は、腕の内側などで目立たない範囲から試すと安心"
+  ],
+  "vrchatTips": [
+    "アバターの肌テクスチャでも、赤みを抑えたい部分に補色を薄く重ねると色ムラを整えられる"
+  ]
+}

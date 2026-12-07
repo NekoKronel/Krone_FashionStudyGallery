@@ -1,0 +1,91 @@
+{
+  "id": "brow-shapes",
+  "name": "眉の形の種類",
+  "reading": "まゆのかたちのしゅるい",
+  "aliases": [
+    "平行眉",
+    "アーチ眉",
+    "太眉"
+  ],
+  "summary": "平行眉・アーチ眉・角度眉など、眉の形による印象の違いをまとめたものです。",
+  "description": "眉の形には、まっすぐな平行眉、ゆるやかなカーブのアーチ眉、眉山に角度のある角度眉、短めの太眉などがあります。同じ顔でも眉の形を変えるだけで、やさしい・元気・大人っぽい・クールなどの印象が変わります。",
+  "tags": [
+    "眉",
+    "印象"
+  ],
+  "attributes": {
+    "gender": [
+      "unisex"
+    ],
+    "formality": "both",
+    "era": "modern",
+    "level": "intermediate",
+    "vrchat": true
+  },
+  "related": {
+    "styles": [],
+    "terms": [],
+    "items": [],
+    "techniques": [
+      "hair-outfit"
+    ],
+    "hairstyles": [],
+    "makeup": []
+  },
+  "sources": [
+    {
+      "title": "眉墨（Wikipedia日本語版）",
+      "url": "https://ja.wikipedia.org/wiki/%E7%9C%89%E5%A2%A8",
+      "publisher": "Wikipedia",
+      "accessedAt": "2026-12-07"
+    }
+  ],
+  "createdAt": "2026-12-07",
+  "updatedAt": "2026-12-07",
+  "verification": "source-linked",
+  "kind": "makeup",
+  "group": "brow",
+  "history": "眉の流行は時代によって大きく変わり、細眉が流行した時期もあれば、太くまっすぐな眉が流行した時期もあります。",
+  "features": [
+    "平行眉：やさしい・若々しい印象",
+    "アーチ眉：女性らしい・上品な印象",
+    "角度眉：きりっとした・大人っぽい印象",
+    "太眉：元気・ナチュラルな印象"
+  ],
+  "steps": [
+    "なりたい印象を決める",
+    "自分の眉の生え方に近い形を選ぶ（無理に変えすぎない）",
+    "眉山の位置と高さを調整して形をつくる",
+    "鏡から少し離れて全体のバランスを見る"
+  ],
+  "tools": [
+    "アイブロウペンシル",
+    "アイブロウパウダー",
+    "眉用ハサミ"
+  ],
+  "tips": [
+    "自眉の形から大きく離れると描くのが大変なので、まずは近い形から試す",
+    "前髪の形（ぱっつん・流し前髪）と眉の形を一緒に考える"
+  ],
+  "points": [
+    "平行眉は韓国風・ナチュラル、アーチ眉はフェミニン・クラシック、角度眉はモード・マニッシュと合わせやすい"
+  ],
+  "matchingStyles": [
+    "korean-street",
+    "feminine",
+    "classical",
+    "mode",
+    "mannish"
+  ],
+  "similar": [
+    "eyebrow"
+  ],
+  "confusing": [],
+  "colors": [],
+  "cautions": [
+    "眉の毛を抜きすぎると生えにくくなることがあるので、整えすぎに注意"
+  ],
+  "vrchatTips": [
+    "アバターでは眉の角度を変えると表情（怒り・困り顔など）に見えることがあるので、通常時の形は控えめにする"
+  ]
+}

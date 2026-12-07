@@ -31,6 +31,10 @@ describe('全文検索', () => {
     expect(search(allEntries, 'ついんてーる').results.some((e) => e.kind === 'hairstyle' && e.id === 'twin-tail')).toBe(true);
     expect(search(allEntries, 'ツインテ').results.some((e) => e.id === 'twin-tail')).toBe(true);
   });
+  it('メイクも検索できる（別名）', () => {
+    expect(search(allEntries, 'ビューラー').results.some((e) => e.kind === 'makeup' && e.id === 'eyelash-curler')).toBe(true);
+    expect(search(allEntries, '地雷メイク').results.some((e) => e.id === 'jirai-makeup')).toBe(true);
+  });
   it('該当なしは0件', () => {
     expect(search(allEntries, 'zzzzzzzzqqq').results).toEqual([]);
   });

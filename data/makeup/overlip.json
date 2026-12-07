@@ -1,0 +1,85 @@
+{
+  "id": "overlip",
+  "name": "オーバーリップ",
+  "reading": "おーばーりっぷ",
+  "aliases": [],
+  "summary": "唇の輪郭より少し外側まで色をのせて、ふっくらした唇に見せるテクニックです。",
+  "description": "オーバーリップは、本来の唇のラインより少しだけ外側にリップライナーや口紅で輪郭を描き、唇を大きく・ふっくら見せる方法です。上唇の山や下唇の中央をわずかに広げるだけでも、立体感が出て印象が変わります。",
+  "tags": [
+    "リップ",
+    "テクニック"
+  ],
+  "attributes": {
+    "gender": [
+      "ladies"
+    ],
+    "formality": "casual",
+    "era": "modern",
+    "level": "intermediate",
+    "vrchat": true
+  },
+  "related": {
+    "styles": [],
+    "terms": [],
+    "items": [],
+    "techniques": [
+      "hair-outfit"
+    ],
+    "hairstyles": [],
+    "makeup": []
+  },
+  "sources": [
+    {
+      "title": "口紅（Wikipedia日本語版）",
+      "url": "https://ja.wikipedia.org/wiki/%E5%8F%A3%E7%B4%85",
+      "publisher": "Wikipedia",
+      "accessedAt": "2026-12-07"
+    }
+  ],
+  "createdAt": "2026-12-07",
+  "updatedAt": "2026-12-07",
+  "verification": "source-linked",
+  "kind": "makeup",
+  "group": "lip",
+  "history": "唇をふっくら見せるメイクは昔からありますが、2010年代以降、SNSや海外セレブのメイクの影響で広く知られるようになりました。",
+  "features": [
+    "唇をふっくら・大きく見せる",
+    "少しはみ出す程度にとどめるのが自然に見せるコツ",
+    "リップライナーを使うと形を整えやすい"
+  ],
+  "steps": [
+    "唇の輪郭を確認する",
+    "リップライナーで輪郭の外側1mm程度に線を描く",
+    "口角は無理に外へ出さず、自然につなげる",
+    "内側を口紅で塗りつぶし、境目をなじませる"
+  ],
+  "tools": [
+    "リップライナー",
+    "口紅",
+    "コンシーラー（輪郭の調整用）"
+  ],
+  "tips": [
+    "はみ出し量は「わずか」にとどめると自然",
+    "唇の中央にグロスや明るい色をのせると、さらにふっくら見える"
+  ],
+  "points": [
+    "フェミニンな服装や、華やかなパーティースタイルと合わせやすい"
+  ],
+  "matchingStyles": [
+    "feminine",
+    "girly",
+    "korean-street"
+  ],
+  "similar": [
+    "lipstick",
+    "gradation-lip"
+  ],
+  "confusing": [],
+  "colors": [],
+  "cautions": [
+    "初めて使う化粧品は、腕の内側などで目立たない範囲から試すと安心"
+  ],
+  "vrchatTips": [
+    "アバターでは唇のテクスチャ範囲を少し広げるか、シェイプキーで唇の厚みを調整する"
+  ]
+}

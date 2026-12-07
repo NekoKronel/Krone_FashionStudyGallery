@@ -1,0 +1,89 @@
+{
+  "id": "gradation-lip",
+  "name": "グラデーションリップ",
+  "reading": "ぐらでーしょんりっぷ",
+  "aliases": [
+    "グラデリップ"
+  ],
+  "summary": "唇の内側を濃く、外側に向かって薄くする、韓国メイクで定番の塗り方です。",
+  "description": "グラデーションリップは、唇の中央に濃い色をのせ、外側に向かってぼかしていく塗り方です。内側から自然に色づいたような、やわらかく若々しい印象になります。ティントとの相性が特によく、韓国風メイクや量産型メイクで広く使われています。",
+  "tags": [
+    "リップ",
+    "韓国メイク",
+    "テクニック"
+  ],
+  "attributes": {
+    "gender": [
+      "ladies"
+    ],
+    "formality": "casual",
+    "era": "modern",
+    "level": "beginner",
+    "vrchat": true
+  },
+  "related": {
+    "styles": [],
+    "terms": [],
+    "items": [],
+    "techniques": [
+      "hair-outfit"
+    ],
+    "hairstyles": [],
+    "makeup": []
+  },
+  "sources": [
+    {
+      "title": "リップティント（Wikipedia日本語版）",
+      "url": "https://ja.wikipedia.org/wiki/%E3%83%AA%E3%83%83%E3%83%97%E3%83%86%E3%82%A3%E3%83%B3%E3%83%88",
+      "publisher": "Wikipedia",
+      "accessedAt": "2026-12-07"
+    }
+  ],
+  "createdAt": "2026-12-07",
+  "updatedAt": "2026-12-07",
+  "verification": "source-linked",
+  "kind": "makeup",
+  "group": "lip",
+  "history": "韓国のメイクで定番になり、2010年代にSNSなどを通して日本でも広く知られるようになりました。",
+  "features": [
+    "中央が濃く、外側が薄い",
+    "やわらかく若々しい印象",
+    "ティントを使うと作りやすい"
+  ],
+  "steps": [
+    "唇全体にコンシーラーやベージュのリップを薄く塗って色を整える（省略可）",
+    "唇の内側に濃い色をのせる",
+    "指や綿棒で外側に向かってぼかす",
+    "中央にグロスを重ねてツヤを足す"
+  ],
+  "tools": [
+    "リップティント",
+    "リップグロス",
+    "綿棒"
+  ],
+  "tips": [
+    "輪郭をはっきりさせないことで、ふんわりした印象になる",
+    "濃い色をのせる範囲を狭くするとナチュラル、広くすると華やかになる"
+  ],
+  "points": [
+    "韓国風・量産型・ガーリーなど、やわらかい雰囲気の服装と合わせやすい"
+  ],
+  "matchingStyles": [
+    "korean-street",
+    "ryosangata",
+    "girly",
+    "feminine"
+  ],
+  "similar": [
+    "lip-tint",
+    "korean-makeup"
+  ],
+  "confusing": [],
+  "colors": [],
+  "cautions": [
+    "初めて使う化粧品は、腕の内側などで目立たない範囲から試すと安心"
+  ],
+  "vrchatTips": [
+    "アバターの唇テクスチャをグラデーションにすると、韓国風のかわいらしさが出る"
+  ]
+}

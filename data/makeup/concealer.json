@@ -1,0 +1,85 @@
+{
+  "id": "concealer",
+  "name": "コンシーラー",
+  "reading": "こんしーらー",
+  "aliases": [],
+  "summary": "クマ・シミ・ニキビ跡など、気になる部分だけを隠すためのアイテムです。",
+  "description": "コンシーラーは、ファンデーションより色が濃く密着しやすい部分用のベースメイク品です。スティック・リキッド・パレットなどがあり、青っぽいクマにはオレンジ系、赤みには黄色やグリーン系など、隠したいものに合わせて色を選ぶ方法が知られています。",
+  "tags": [
+    "ベースメイク",
+    "部分補整"
+  ],
+  "attributes": {
+    "gender": [
+      "unisex"
+    ],
+    "formality": "both",
+    "era": "modern",
+    "level": "intermediate",
+    "vrchat": false
+  },
+  "related": {
+    "styles": [],
+    "terms": [],
+    "items": [],
+    "techniques": [
+      "hair-outfit"
+    ],
+    "hairstyles": [],
+    "makeup": []
+  },
+  "sources": [
+    {
+      "title": "コンシーラー（Wikipedia日本語版）",
+      "url": "https://ja.wikipedia.org/wiki/%E3%82%B3%E3%83%B3%E3%82%B7%E3%83%BC%E3%83%A9%E3%83%BC",
+      "publisher": "Wikipedia",
+      "accessedAt": "2026-12-07"
+    }
+  ],
+  "createdAt": "2026-12-07",
+  "updatedAt": "2026-12-07",
+  "verification": "source-linked",
+  "kind": "makeup",
+  "group": "base",
+  "history": "舞台や映像用のメイクで傷やあざを隠す技術が発展し、一般向けにも部分用の化粧品として広まりました。",
+  "features": [
+    "部分的にしっかり隠せる",
+    "隠したいものの色に合わせて色を選ぶ",
+    "少量で効果が出る"
+  ],
+  "steps": [
+    "隠したい部分に少量をのせる",
+    "境目だけを指やブラシで軽くたたいてぼかす",
+    "上からパウダーを軽くのせて固定する"
+  ],
+  "tools": [
+    "コンシーラー",
+    "細めのブラシ・指"
+  ],
+  "tips": [
+    "中心は触らず、まわりだけぼかすとカバー力が残る",
+    "目の下など動きの多い部分は、薄く伸びるタイプを選ぶとよれにくい",
+    "ファンデーションの前に使うか後に使うかは製品の説明に合わせる"
+  ],
+  "points": [
+    "クマが隠れるだけで疲れた印象が減り、どんな服装でも清潔感が出る"
+  ],
+  "matchingStyles": [
+    "simple-casual",
+    "kireime-casual",
+    "mode"
+  ],
+  "similar": [
+    "foundation",
+    "color-control"
+  ],
+  "confusing": [],
+  "colors": [],
+  "cautions": [
+    "初めて使う化粧品は、腕の内側などで目立たない範囲から試すと安心",
+    "ニキビや傷の上に使う場合は、肌の状態を悪化させないよう注意し、気になる場合は医師に相談する"
+  ],
+  "vrchatTips": [
+    "アバターの顔テクスチャでは、目の下の影（クマ）を描くか消すかで印象がかなり変わる"
+  ]
+}

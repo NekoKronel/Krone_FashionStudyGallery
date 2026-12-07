@@ -1,5 +1,5 @@
 import { Link } from 'react-router-dom';
-import { allEntries, formatMonth, hairstyles, isCurrentTrend, styles, techniques, terms, items, trendMonths, trends } from '../data';
+import { allEntries, formatMonth, hairstyles, isCurrentTrend, makeup, styles, techniques, terms, items, trendMonths, trends } from '../data';
 import { CardGrid } from '../components/EntryCard';
 import { SearchBox } from '../components/SearchBox';
 import { useHead, SITE_NAME } from '../utils/seo';
@@ -11,6 +11,7 @@ const SECTIONS = [
   { to: '/items', title: 'アイテム図鑑', desc: 'トップス・アウター・靴・帽子など、服や小物の名称と特徴。', count: () => items.length },
   { to: '/techniques', title: 'コーディネートテクニック', desc: '配色・シルエット・レイヤード・小物使い。「なぜ効果的か」まで解説。', count: () => techniques.length },
   { to: '/hairstyles', title: '髪型図鑑', desc: 'ボブ・ウルフ・ツインテール・ツーブロック・インナーカラーなど。頼み方・セット方法・合う服装まで。', count: () => hairstyles.length },
+  { to: '/makeup', title: 'メイク図鑑', desc: 'ベースメイク・アイメイク・リップから、地雷系・韓国風などの系統、メンズメイク、コスプレメイクまで。手順とコツ・合う服装を紹介。', count: () => makeup.length },
   { to: '/trends', title: '最新ファッショントレンド', desc: '毎月更新。出典・取得日・信頼度つきで、基礎知識とリンクしています。', count: () => trends.length },
 ];
 
@@ -21,7 +22,7 @@ const VRC = allEntries.filter((e) => e.kind === 'technique' && e.group === 'vrch
 export function HomePage() {
   useHead({
     title: SITE_NAME,
-    description: 'ファッションジャンル・用語・アイテム・コーディネートテクニック・髪型・最新トレンドを図鑑形式で学べるサイト。初心者からVRChatのアバター改変・衣装デザインまで対応。',
+    description: 'ファッションジャンル・用語・アイテム・コーディネートテクニック・髪型・メイク・最新トレンドを図鑑形式で学べるサイト。初心者からVRChatのアバター改変・衣装デザインまで対応。',
     path: '/',
   });
   const latestMonth = trendMonths[0];
@@ -32,7 +33,7 @@ export function HomePage() {
     <>
       <section className="hero">
         <h1>見て、調べて、理解して、<br className="sp-only" />自分のコーディネートに活かせるファッション図鑑</h1>
-        <p className="lead">ジャンル・用語・アイテム・テクニック・髪型を体系的に。現実のファッションから、アニメ・ゲーム・ファンタジー、VRChatのアバター改変まで扱います。</p>
+        <p className="lead">ジャンル・用語・アイテム・テクニック・髪型・メイクを体系的に。現実のファッションから、アニメ・ゲーム・ファンタジー、VRChatのアバター改変まで扱います。</p>
         <SearchBox large />
         <p className="hero-links">
           <Link to="/beginners" className="btn btn-primary">はじめての方へ（初心者ガイド）</Link>

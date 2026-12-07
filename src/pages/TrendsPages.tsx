@@ -16,6 +16,7 @@ const SECTION_TITLES: Record<keyof typeof TREND_TYPES, string> = {
   material: '注目されている素材',
   term: '最近登場したファッション用語',
   hair: '注目されている髪型',
+  makeup: '注目されているメイク',
   vrchat: 'VRChat・バーチャルファッションの注目情報',
 };
 

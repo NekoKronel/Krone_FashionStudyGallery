@@ -1,0 +1,114 @@
+{
+  "id": "mens-makeup",
+  "name": "メンズメイク",
+  "reading": "めんずめいく",
+  "aliases": [
+    "男性メイク",
+    "メンズコスメ"
+  ],
+  "summary": "肌を整え、眉やくすみを整える、男性向けの身だしなみとしてのメイクです。",
+  "description": "メンズメイクは、肌の色ムラやクマ、ひげの青みなどを目立たなくし、眉を整えることで、清潔感のある印象をつくるメイクです。「メイクをしている」とわからないくらい自然に仕上げることが多く、BBクリームやコンシーラー、眉ペンシルなどが中心です。ビジネスやデートなど、日常の身だしなみとして取り入れる人が増えています。",
+  "tags": [
+    "メンズ",
+    "身だしなみ",
+    "基本"
+  ],
+  "attributes": {
+    "gender": [
+      "mens"
+    ],
+    "formality": "both",
+    "era": "modern",
+    "level": "beginner",
+    "vrchat": true
+  },
+  "related": {
+    "styles": [
+      "kireime-casual",
+      "genderless"
+    ],
+    "terms": [],
+    "items": [],
+    "techniques": [
+      "hair-outfit"
+    ],
+    "hairstyles": [
+      "two-block",
+      "mash-short",
+      "center-part",
+      "mens-perm"
+    ],
+    "makeup": []
+  },
+  "sources": [
+    {
+      "title": "化粧（Wikipedia日本語版）",
+      "url": "https://ja.wikipedia.org/wiki/%E5%8C%96%E7%B2%A7",
+      "publisher": "Wikipedia",
+      "accessedAt": "2026-12-07"
+    },
+    {
+      "title": "化粧品（Wikipedia日本語版）",
+      "url": "https://ja.wikipedia.org/wiki/%E5%8C%96%E7%B2%A7%E5%93%81",
+      "publisher": "Wikipedia",
+      "accessedAt": "2026-12-07"
+    }
+  ],
+  "createdAt": "2026-12-07",
+  "updatedAt": "2026-12-07",
+  "verification": "source-linked",
+  "kind": "makeup",
+  "group": "mens",
+  "history": "男性が化粧をする文化は歴史上さまざまな地域にありました。現代の日本では、2010年代後半ごろから男性向け化粧品の種類が増え、身だしなみとしてのメンズメイクが広く知られるようになりました。",
+  "features": [
+    "自然な仕上がりで清潔感を出す",
+    "BBクリーム・コンシーラー・眉ペンシルが中心",
+    "ひげの青みやクマを目立たなくできる"
+  ],
+  "steps": [
+    "洗顔とスキンケアで肌を整える",
+    "BBクリームなどを薄く塗り、肌の色ムラを整える",
+    "クマやひげの青みはコンシーラーで部分的に隠す",
+    "眉を整え、足りない部分を描き足す",
+    "必要に応じてパウダーでテカリを抑える"
+  ],
+  "tools": [
+    "BBクリーム",
+    "コンシーラー",
+    "アイブロウペンシル",
+    "フェイスパウダー",
+    "リップクリーム"
+  ],
+  "tips": [
+    "首との色の差が出ないよう、顔の外側は薄くする",
+    "眉は「描く」より「整える」くらいの気持ちで",
+    "まずは眉とリップクリームから始めるのも手軽"
+  ],
+  "points": [
+    "ビジネスのスーツやきれいめの服装では、肌と眉が整っているだけで印象がよくなる",
+    "ストリートやモードな服装では、少しだけ眉を強めにするのも合う"
+  ],
+  "matchingStyles": [
+    "simple-casual",
+    "kireime-casual",
+    "dress-casual",
+    "street",
+    "mode",
+    "genderless"
+  ],
+  "similar": [
+    "mens-brow",
+    "natural-makeup",
+    "concealer"
+  ],
+  "confusing": [],
+  "colors": [],
+  "cautions": [
+    "初めて使う化粧品は、腕の内側などで目立たない範囲から試すと安心",
+    "ひげ剃りの直後は肌が敏感なことがあるので、刺激の少ない順番・アイテムを選ぶ"
+  ],
+  "vrchatTips": [
+    "男性アバターでも、肌の色ムラを整え、眉を少し調整するだけで印象が引き締まる",
+    "中性的なアバターでは、メンズメイクとレディースメイクの中間くらいのテクスチャにすると雰囲気が出る"
+  ]
+}

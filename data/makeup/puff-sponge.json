@@ -1,0 +1,87 @@
+{
+  "id": "puff-sponge",
+  "name": "パフ・スポンジ",
+  "reading": "ぱふすぽんじ",
+  "aliases": [
+    "パフ",
+    "スポンジ"
+  ],
+  "summary": "ファンデーションやパウダーを肌にのせたり、なじませたりする道具です。",
+  "description": "パフは主にパウダーをのせる綿などの道具、スポンジはリキッドやクリームのファンデーションをなじませる道具です。水を含ませて使うスポンジや、しずく型で細かい部分に使えるものなどがあります。",
+  "tags": [
+    "道具",
+    "ベースメイク"
+  ],
+  "attributes": {
+    "gender": [
+      "unisex"
+    ],
+    "formality": "both",
+    "era": "modern",
+    "level": "beginner",
+    "vrchat": false
+  },
+  "related": {
+    "styles": [],
+    "terms": [],
+    "items": [],
+    "techniques": [
+      "hair-outfit"
+    ],
+    "hairstyles": [],
+    "makeup": []
+  },
+  "sources": [
+    {
+      "title": "化粧品（Wikipedia日本語版）",
+      "url": "https://ja.wikipedia.org/wiki/%E5%8C%96%E7%B2%A7%E5%93%81",
+      "publisher": "Wikipedia",
+      "accessedAt": "2026-12-07"
+    }
+  ],
+  "createdAt": "2026-12-07",
+  "updatedAt": "2026-12-07",
+  "verification": "source-linked",
+  "kind": "makeup",
+  "group": "tools",
+  "history": "おしろいをのせるパフは古くから使われており、化粧品の種類が増えるにつれて、用途に合わせたスポンジも作られるようになりました。",
+  "features": [
+    "パフはパウダー、スポンジはリキッドやクリームに使うことが多い",
+    "形によって広い面・細かい部分を使い分けられる",
+    "たたき込むように使うと密着しやすい"
+  ],
+  "steps": [
+    "使う化粧品に合ったパフ・スポンジを選ぶ",
+    "化粧品をのせ、肌に軽くたたくようにしてなじませる",
+    "小鼻や目の下など細かい部分は、角や先端を使う",
+    "使い終わったら洗い、よく乾かす"
+  ],
+  "tools": [
+    "パフ",
+    "メイクスポンジ"
+  ],
+  "tips": [
+    "こするより、軽くたたくほうがムラになりにくい",
+    "汚れたまま使うと仕上がりが悪くなるので、定期的に洗うか交換する"
+  ],
+  "points": [
+    "ベースメイクの仕上がりが整うと、どんな服装でも清潔感が出る"
+  ],
+  "matchingStyles": [
+    "simple-casual",
+    "kireime-casual"
+  ],
+  "similar": [
+    "makeup-brushes",
+    "foundation"
+  ],
+  "confusing": [],
+  "colors": [],
+  "cautions": [
+    "アイテムの使い回し（人との共有）は避け、使用期限や開封後の目安を守る",
+    "汚れたパフやスポンジは、肌トラブルの原因になりやすいので定期的に洗う・交換する"
+  ],
+  "vrchatTips": [
+    "アバターの肌テクスチャを整えるときも、ぼかしツールで色ムラを「たたいてなじませる」ように調整すると自然になる"
+  ]
+}

@@ -1,0 +1,100 @@
+{
+  "id": "mode-makeup",
+  "name": "モードメイク",
+  "reading": "もーどめいく",
+  "aliases": [
+    "モード系メイク"
+  ],
+  "summary": "色や形を大胆に使い、ファッションショーのような個性的な印象をつくるメイクです。",
+  "description": "モードメイクは、モード系ファッションに合わせた、洗練された・個性的なメイクです。肌をマットに整え、目もとや唇のどちらか一か所に強い色やグラフィックなラインを使うなど、「引き算」と「強調」をはっきりさせるのが特徴です。ファッションショーや雑誌のメイクが参考にされます。",
+  "tags": [
+    "系統",
+    "モード",
+    "個性"
+  ],
+  "attributes": {
+    "gender": [
+      "unisex"
+    ],
+    "formality": "both",
+    "era": "modern",
+    "level": "advanced",
+    "vrchat": true
+  },
+  "related": {
+    "styles": [
+      "mode",
+      "high-fashion"
+    ],
+    "terms": [],
+    "items": [],
+    "techniques": [
+      "accent-color-usage",
+      "monotone-coordinate"
+    ],
+    "hairstyles": [
+      "one-length-bob",
+      "very-short",
+      "all-back"
+    ],
+    "makeup": []
+  },
+  "sources": [
+    {
+      "title": "化粧（Wikipedia日本語版）",
+      "url": "https://ja.wikipedia.org/wiki/%E5%8C%96%E7%B2%A7",
+      "publisher": "Wikipedia",
+      "accessedAt": "2026-12-07"
+    }
+  ],
+  "createdAt": "2026-12-07",
+  "updatedAt": "2026-12-07",
+  "verification": "source-linked",
+  "kind": "makeup",
+  "group": "look",
+  "history": "パリやミラノなどのファッションショーでは、服の世界観に合わせたメイクが毎シーズン提案され、それが一般のメイクにも影響を与えてきました。",
+  "features": [
+    "肌は均一でマット寄り",
+    "一か所だけ強い色や形を使う",
+    "グラフィックなラインや、あえて色を抑えた「ノーカラー」も使う"
+  ],
+  "steps": [
+    "肌をマット寄りに均一に整える",
+    "強調する部分（目・唇・眉など）を一か所決める",
+    "強調する部分に強い色や形を入れる",
+    "他の部分は色を抑え、全体のバランスを見る"
+  ],
+  "tools": [
+    "マットなファンデーション",
+    "シェーディング",
+    "カラーアイライナー",
+    "強い色のリップ"
+  ],
+  "tips": [
+    "強調する場所を一か所に絞ると、まとまりが出る",
+    "服の色（特に差し色）とメイクの色を連動させると洗練された印象になる"
+  ],
+  "points": [
+    "モノトーンやモード系の服装に、メイクの一色を差し色として使うと効果的"
+  ],
+  "matchingStyles": [
+    "mode",
+    "high-fashion",
+    "minimal",
+    "mode-street",
+    "monotone"
+  ],
+  "similar": [
+    "shading",
+    "eyeliner"
+  ],
+  "confusing": [],
+  "colors": [],
+  "cautions": [
+    "目に入ると刺激になることがあるので、目のふちに近い部分は特に慎重に。目に異常を感じたら使用をやめる",
+    "初めて使う化粧品は、腕の内側などで目立たない範囲から試すと安心"
+  ],
+  "vrchatTips": [
+    "アバターでは、目もとにグラフィックなラインを描いたり、リップだけ強い色にしたりすると、モードな雰囲気になる"
+  ]
+}

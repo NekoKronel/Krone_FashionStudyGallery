@@ -6,7 +6,7 @@ import { Swatches } from './Swatches';
 import { excerpt } from '../utils/text';
 
 export function EntryCard({ e }: { e: Entry }) {
-  const colors = e.kind === 'style' || e.kind === 'trend' || e.kind === 'hairstyle' ? e.colors.slice(0, 5) : [];
+  const colors = e.kind === 'style' || e.kind === 'trend' || e.kind === 'hairstyle' || e.kind === 'makeup' ? e.colors.slice(0, 5) : [];
   return (
     <article className="card">
       <Link to={entryPath(e)} className="card-link">

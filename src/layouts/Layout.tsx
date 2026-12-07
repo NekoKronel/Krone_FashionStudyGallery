@@ -8,6 +8,7 @@ const NAV = [
   { to: '/items', label: 'アイテム図鑑' },
   { to: '/techniques', label: 'テクニック' },
   { to: '/hairstyles', label: '髪型図鑑' },
+  { to: '/makeup', label: 'メイク図鑑' },
   { to: '/trends', label: '最新トレンド' },
   { to: '/search', label: '検索' },
   { to: '/mypage', label: 'お気に入り・履歴' },
@@ -56,6 +57,7 @@ export function Layout() {
               <li><Link to="/items">アイテム図鑑</Link></li>
               <li><Link to="/techniques">テクニック</Link></li>
               <li><Link to="/hairstyles">髪型図鑑</Link></li>
+              <li><Link to="/makeup">メイク図鑑</Link></li>
               <li><Link to="/trends">最新トレンド</Link></li>
               <li><Link to="/trends/archive">トレンド履歴</Link></li>
               <li><Link to="/random">ランダム表示</Link></li>

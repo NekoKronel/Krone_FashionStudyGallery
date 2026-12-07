@@ -44,6 +44,13 @@
       "ponytail",
       "updo",
       "inner-color"
+    ],
+    "makeup": [
+      "natural-makeup",
+      "korean-makeup",
+      "jirai-makeup",
+      "outfit-color-makeup",
+      "avatar-makeup"
     ]
   },
   "sources": [

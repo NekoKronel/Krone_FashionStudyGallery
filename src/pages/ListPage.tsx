@@ -1,9 +1,9 @@
 import { useMemo } from 'react';
 import { Link } from 'react-router-dom';
 import { useClientSearchParams } from '../utils/hydration';
-import { hairstyles, items, styles, techniques, terms } from '../data';
+import { hairstyles, items, makeup, styles, techniques, terms } from '../data';
 import type { Entry } from '../data/schema';
-import { GENDER, HAIR_GROUPS, ITEM_GROUPS, KIND_PATHS, LEVEL, STYLE_GROUPS, TECHNIQUE_GROUPS, TERM_GROUPS } from '../data/labels';
+import { GENDER, HAIR_GROUPS, ITEM_GROUPS, KIND_PATHS, MAKEUP_GROUPS, LEVEL, STYLE_GROUPS, TECHNIQUE_GROUPS, TERM_GROUPS } from '../data/labels';
 import { Breadcrumbs } from '../components/Breadcrumbs';
 import { CardGrid } from '../components/EntryCard';
 import { SearchBox } from '../components/SearchBox';
@@ -11,12 +11,13 @@ import { matchesFilters, sortEntries, type SortKey } from '../utils/search';
 import { useHead } from '../utils/seo';
 import { useViews } from '../utils/storage';
 
-type ListKind = 'style' | 'term' | 'item' | 'technique' | 'hairstyle';
+type ListKind = 'style' | 'term' | 'item' | 'technique' | 'hairstyle' | 'makeup';
 const CONF: Record<ListKind, { title: string; desc: string; groups: Record<string, string>; data: Entry[] }> = {
   style: { title: 'ファッションジャンル・コーディネート図鑑', desc: 'ファッションジャンルの名称・特徴・歴史・代表アイテム・配色・着こなし方を系統別に紹介します。', groups: STYLE_GROUPS, data: styles },
   term: { title: 'ファッション用語図鑑', desc: 'シルエット・素材・装飾・専門用語など、ファッション用語の意味を初心者向けに解説します。', groups: TERM_GROUPS, data: terms },
   item: { title: 'ファッションアイテム図鑑', desc: 'トップス・アウター・ボトムス・靴・バッグ・帽子・アクセサリーの名称と特徴を解説します。', groups: ITEM_GROUPS, data: items },
   hairstyle: { title: '髪型図鑑', desc: 'ショート・ボブ・ロング・まとめ髪・メンズヘア・ヘアカラーまで、髪型の特徴・頼み方・セット方法・合うファッションジャンルを紹介します。', groups: HAIR_GROUPS, data: hairstyles },
+  makeup: { title: 'メイク図鑑', desc: 'スキンケア・ベースメイク・アイメイク・リップ・メイクの系統・メンズメイク・コスプレメイクまで、やり方・コツ・合うファッションジャンルを紹介します。', groups: MAKEUP_GROUPS, data: makeup },
   technique: { title: 'コーディネートテクニック・知識', desc: '配色・シルエット・レイヤード・小物使い・VRChat向けの着こなしまで、「なぜ効果的か」を解説します。', groups: TECHNIQUE_GROUPS, data: techniques },
 };
 

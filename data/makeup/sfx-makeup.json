@@ -1,0 +1,101 @@
+{
+  "id": "sfx-makeup",
+  "name": "特殊メイク",
+  "reading": "とくしゅめいく",
+  "aliases": [
+    "SFXメイク"
+  ],
+  "summary": "傷・老け・人間以外の生き物など、素顔とは大きく違う見た目をつくるメイクです。",
+  "description": "特殊メイクは、映画・舞台・ハロウィンなどで、傷や血のり、老けた顔、モンスターや動物などを表現するメイクです。ラテックスやシリコンなどで作ったパーツを貼りつけたり、専用の塗料で色をつけたりします。一般の化粧品とは違う材料を使うことが多いのが特徴です。",
+  "tags": [
+    "特殊メイク",
+    "イベント",
+    "ハロウィン"
+  ],
+  "attributes": {
+    "gender": [
+      "unisex"
+    ],
+    "formality": "casual",
+    "era": "fantasy",
+    "level": "advanced",
+    "vrchat": false
+  },
+  "related": {
+    "styles": [
+      "dark-fantasy"
+    ],
+    "terms": [],
+    "items": [],
+    "techniques": [
+      "worldview-costume"
+    ],
+    "hairstyles": [],
+    "makeup": []
+  },
+  "sources": [
+    {
+      "title": "特殊メイク（Wikipedia日本語版）",
+      "url": "https://ja.wikipedia.org/wiki/%E7%89%B9%E6%AE%8A%E3%83%A1%E3%82%A4%E3%82%AF",
+      "publisher": "Wikipedia",
+      "accessedAt": "2026-12-07"
+    },
+    {
+      "title": "Theatrical_makeup（Wikipedia英語版）",
+      "url": "https://en.wikipedia.org/wiki/Theatrical_makeup",
+      "publisher": "Wikipedia",
+      "accessedAt": "2026-12-07"
+    }
+  ],
+  "createdAt": "2026-12-07",
+  "updatedAt": "2026-12-07",
+  "verification": "source-linked",
+  "kind": "makeup",
+  "group": "character",
+  "history": "映画や舞台の発展とともに、役柄に合わせて顔や体を変える技術として発達しました。現在ではハロウィンなどのイベントで、一般の人が楽しむことも増えています。",
+  "features": [
+    "素顔とは大きく違う見た目をつくる",
+    "ラテックスやシリコンのパーツを使うことがある",
+    "血のり・傷・老けメイクなど表現の幅が広い"
+  ],
+  "steps": [
+    "表現したいもの（傷・老け・モンスターなど）を決める",
+    "使う材料の注意書きを確認し、肌に合うか試す",
+    "パーツを専用の接着剤で貼り、境目をなじませる",
+    "専用の塗料やメイク用品で色をつける",
+    "終わったら専用のリムーバーでやさしく落とす"
+  ],
+  "tools": [
+    "特殊メイク用パーツ",
+    "専用接着剤",
+    "血のり",
+    "専用リムーバー"
+  ],
+  "tips": [
+    "境目をなじませるほど本物らしく見える",
+    "本番前に一度試しておくと、時間配分や肌の反応がわかる"
+  ],
+  "points": [
+    "ダークファンタジーやゴシックなど、世界観のある衣装と組み合わせると効果的"
+  ],
+  "matchingStyles": [
+    "dark-fantasy",
+    "gothic",
+    "fantasy",
+    "cyberpunk"
+  ],
+  "similar": [
+    "cosplay-makeup"
+  ],
+  "confusing": [],
+  "colors": [],
+  "cautions": [
+    "初めて使う化粧品は、腕の内側などで目立たない範囲から試すと安心（接着剤・ラテックスを含む）",
+    "ラテックスなどにアレルギーがある人は使用を避ける",
+    "目や口のまわりには使わない材料もあるので、必ず注意書きを確認する",
+    "公共の場では、周囲の人を驚かせすぎないよう配慮する"
+  ],
+  "vrchatTips": [
+    "アバターでは、傷や模様をテクスチャに描いたり、パーツをメッシュで追加したりして特殊メイクのような表現ができる"
+  ]
+}

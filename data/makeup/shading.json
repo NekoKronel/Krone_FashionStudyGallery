@@ -1,0 +1,89 @@
+{
+  "id": "shading",
+  "name": "シェーディング（コントゥアリング）",
+  "reading": "しぇーでぃんぐ",
+  "aliases": [
+    "コントゥアリング",
+    "ノーズシャドウ"
+  ],
+  "summary": "影色をのせて、顔の輪郭や鼻すじをすっきり・立体的に見せるメイクです。",
+  "description": "シェーディングは、フェイスラインや鼻の横、頬骨の下などに肌より暗い色をのせて、影をつくるメイクです。顔をすっきり見せたり、彫りを深く見せたりする効果があります。海外ではハイライトと合わせて「コントゥアリング」とも呼ばれます。",
+  "tags": [
+    "立体感",
+    "影",
+    "テクニック"
+  ],
+  "attributes": {
+    "gender": [
+      "unisex"
+    ],
+    "formality": "both",
+    "era": "modern",
+    "level": "intermediate",
+    "vrchat": true
+  },
+  "related": {
+    "styles": [],
+    "terms": [],
+    "items": [],
+    "techniques": [
+      "volume-balance"
+    ],
+    "hairstyles": [],
+    "makeup": []
+  },
+  "sources": [
+    {
+      "title": "Contouring（Wikipedia英語版）",
+      "url": "https://en.wikipedia.org/wiki/Contouring",
+      "publisher": "Wikipedia",
+      "accessedAt": "2026-12-07"
+    }
+  ],
+  "createdAt": "2026-12-07",
+  "updatedAt": "2026-12-07",
+  "verification": "source-linked",
+  "kind": "makeup",
+  "group": "cheek",
+  "history": "舞台や映画のメイクで、照明の下でも顔立ちをはっきり見せるために使われてきた技術が元になっています。2010年代にSNSや動画を通して一般にも広まりました。",
+  "features": [
+    "影色で輪郭を引き締める",
+    "鼻すじや彫りを深く見せる",
+    "ハイライトと組み合わせると立体感が増す"
+  ],
+  "steps": [
+    "フェイスライン・こめかみ・頬骨の下・鼻の横など、影を入れる位置を決める",
+    "肌より少し暗い、グレーがかったブラウンを選ぶ",
+    "ブラシで少量ずつのせる",
+    "境目をしっかりぼかす"
+  ],
+  "tools": [
+    "シェーディングパウダー",
+    "シェーディングブラシ"
+  ],
+  "tips": [
+    "オレンジ寄りの色より、グレーがかった色のほうが影として自然に見えやすい",
+    "境目が見えると不自然なので、ぼかしすぎるくらいでちょうどよい"
+  ],
+  "points": [
+    "モード・クール系の服装や、コスプレで顔立ちを変えたいときに役立つ"
+  ],
+  "matchingStyles": [
+    "mode",
+    "high-fashion",
+    "mannish",
+    "gothic"
+  ],
+  "similar": [
+    "highlight",
+    "cosplay-makeup"
+  ],
+  "confusing": [],
+  "colors": [],
+  "cautions": [
+    "初めて使う化粧品は、腕の内側などで目立たない範囲から試すと安心"
+  ],
+  "vrchatTips": [
+    "アバターの顔の影はシェーダーの影設定とテクスチャの両方で決まるので、影が強すぎる場合はシェーダー側を調整する"
+  ]
+}

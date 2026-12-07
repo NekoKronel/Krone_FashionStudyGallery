@@ -1,0 +1,94 @@
+{
+  "id": "glow-matte",
+  "name": "ツヤ肌とマット肌",
+  "reading": "つやはだとまっとはだ",
+  "aliases": [
+    "ツヤ肌",
+    "マット肌",
+    "セミマット"
+  ],
+  "summary": "ベースメイクの「質感」の違いで、肌の印象を大きく変える考え方です。",
+  "description": "ツヤ肌は光を反射してみずみずしく見える仕上がり、マット肌は光を抑えてさらっと落ち着いて見える仕上がりです。どちらが正解ということはなく、服装の雰囲気や季節、なりたい印象によって選びます。両方を部分的に組み合わせる「セミマット」も一般的です。",
+  "tags": [
+    "ベースメイク",
+    "質感"
+  ],
+  "attributes": {
+    "gender": [
+      "unisex"
+    ],
+    "formality": "both",
+    "era": "modern",
+    "level": "beginner",
+    "vrchat": true
+  },
+  "related": {
+    "styles": [],
+    "terms": [
+      "satin"
+    ],
+    "items": [],
+    "techniques": [
+      "texture-unity",
+      "material-mixing"
+    ],
+    "hairstyles": [],
+    "makeup": []
+  },
+  "sources": [
+    {
+      "title": "化粧（Wikipedia日本語版）",
+      "url": "https://ja.wikipedia.org/wiki/%E5%8C%96%E7%B2%A7",
+      "publisher": "Wikipedia",
+      "accessedAt": "2026-12-07"
+    }
+  ],
+  "createdAt": "2026-12-07",
+  "updatedAt": "2026-12-07",
+  "verification": "source-linked",
+  "kind": "makeup",
+  "group": "base",
+  "history": "時代によって流行する肌質感は変わってきました。マットな肌が主流の時期もあれば、韓国メイクの影響などでツヤのある肌が注目された時期もあります。",
+  "features": [
+    "ツヤ肌：明るく健康的、やわらかい印象",
+    "マット肌：落ち着いた、クール・上品な印象",
+    "部分的にツヤとマットを使い分けるのが一般的"
+  ],
+  "steps": [
+    "なりたい印象を決める（ツヤ／マット／セミマット）",
+    "下地とファンデーションを仕上がりに合わせて選ぶ",
+    "ツヤ肌なら頬の高い位置にパウダーをのせすぎない",
+    "マット肌ならパウダーで全体を整える"
+  ],
+  "tools": [
+    "ツヤ系・マット系の下地やファンデーション",
+    "フェイスパウダー",
+    "ハイライト"
+  ],
+  "tips": [
+    "テカリとツヤは別物。小鼻やおでこのテカリは押さえ、頬の高い位置だけツヤを残す",
+    "服の素材感（サテン・マット素材）と肌の質感を揃えると統一感が出る"
+  ],
+  "points": [
+    "サテンやシルクなど光沢素材の服にはツヤ肌、マットなウールやコットンにはセミマットが合わせやすい"
+  ],
+  "matchingStyles": [
+    "korean-street",
+    "feminine",
+    "mode",
+    "gothic",
+    "minimal"
+  ],
+  "similar": [
+    "foundation",
+    "face-powder",
+    "highlight"
+  ],
+  "confusing": [],
+  "colors": [],
+  "cautions": [],
+  "vrchatTips": [
+    "アバターではシェーダーのスペキュラやリムライトの強さが「ツヤ肌・マット肌」に相当する",
+    "ワールドの照明によってツヤの見え方が大きく変わるので、複数の明るさで確認する"
+  ]
+}

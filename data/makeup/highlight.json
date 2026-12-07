@@ -1,0 +1,94 @@
+{
+  "id": "highlight",
+  "name": "ハイライト",
+  "reading": "はいらいと",
+  "aliases": [
+    "ハイライター"
+  ],
+  "summary": "顔の高い部分を明るく見せて、立体感やツヤを足すメイクです。",
+  "description": "ハイライトは、頬骨の上・鼻すじ・眉下・あご先など、光が当たる部分に明るい色やツヤのある粉をのせて立体感を出すメイクです。シェーディング（影）と組み合わせることで、顔に奥行きが生まれます。パール入りでツヤを出すものと、マットで明るさだけを足すものがあります。",
+  "tags": [
+    "立体感",
+    "ツヤ"
+  ],
+  "attributes": {
+    "gender": [
+      "unisex"
+    ],
+    "formality": "both",
+    "era": "modern",
+    "level": "intermediate",
+    "vrchat": true
+  },
+  "related": {
+    "styles": [],
+    "terms": [],
+    "items": [],
+    "techniques": [
+      "hair-outfit"
+    ],
+    "hairstyles": [],
+    "makeup": []
+  },
+  "sources": [
+    {
+      "title": "Highlighter_(cosmetics)（Wikipedia英語版）",
+      "url": "https://en.wikipedia.org/wiki/Highlighter_(cosmetics)",
+      "publisher": "Wikipedia",
+      "accessedAt": "2026-12-07"
+    }
+  ],
+  "createdAt": "2026-12-07",
+  "updatedAt": "2026-12-07",
+  "verification": "source-linked",
+  "kind": "makeup",
+  "group": "cheek",
+  "history": "光と影で立体感を出す考え方は、絵画や舞台・映像のメイクから一般のメイクに広まりました。",
+  "features": [
+    "光が当たる部分を明るくする",
+    "立体感・ツヤを足す",
+    "シェーディングと組み合わせて使うことが多い"
+  ],
+  "steps": [
+    "頬骨の一番高いところ、鼻すじ、眉下、あご先などの位置を確認する",
+    "ブラシや指で少量をのせる",
+    "境目をぼかし、光が当たったように見せる"
+  ],
+  "tools": [
+    "ハイライト（パウダー・クリーム）",
+    "ハイライトブラシ"
+  ],
+  "tips": [
+    "のせすぎると顔がテカって見えるので、少量ずつ",
+    "パール感の強いものは写真で光りやすいので、撮影の照明も考える"
+  ],
+  "points": [
+    "光沢のある素材の服や、華やかな装いと合わせると統一感が出る"
+  ],
+  "matchingStyles": [
+    "feminine",
+    "korean-street",
+    "mode",
+    "high-fashion"
+  ],
+  "similar": [
+    "shading",
+    "glow-matte",
+    "cheek"
+  ],
+  "confusing": [
+    {
+      "id": "shading",
+      "difference": "ハイライトは明るさで「高く見せる」、シェーディングは影で「引っ込んで見せる」ものです。"
+    }
+  ],
+  "colors": [],
+  "cautions": [
+    "初めて使う化粧品は、腕の内側などで目立たない範囲から試すと安心",
+    "目に入ると刺激になることがあるので、目のふちに近い部分は特に慎重に。目に異常を感じたら使用をやめる（目の近くに使う場合）"
+  ],
+  "vrchatTips": [
+    "アバターではシェーダーの MatCap やリムライトでハイライトのような効果を出せる",
+    "テクスチャに頬の明るい部分を描き足しても立体感が出る"
+  ]
+}

@@ -61,6 +61,20 @@ export const HAIR_LENGTH = {
   any: '長さを問わない',
 } as const;
 
+export const MAKEUP_GROUPS = {
+  care: 'スキンケア・下準備',
+  base: 'ベースメイク',
+  eye: 'アイメイク',
+  brow: '眉メイク',
+  lip: 'リップ',
+  cheek: 'チーク・立体感',
+  look: 'メイクの系統',
+  color: '色選び',
+  tools: '道具',
+  mens: 'メンズメイク',
+  character: 'コスプレ・キャラクター',
+} as const;
+
 export const TREND_TYPES = {
   genre: 'ジャンル',
   coordinate: 'コーディネート',
@@ -70,6 +84,7 @@ export const TREND_TYPES = {
   term: '用語',
   vrchat: 'VRChat・バーチャル',
   hair: '髪型',
+  makeup: 'メイク',
 } as const;
 
 export const TREND_STATUS = {
@@ -121,6 +136,7 @@ export const KINDS = {
   item: 'アイテム',
   technique: 'テクニック',
   hairstyle: '髪型',
+  makeup: 'メイク',
   trend: '最新トレンド',
 } as const;
 
@@ -130,6 +146,7 @@ export const KIND_PATHS = {
   item: '/items',
   technique: '/techniques',
   hairstyle: '/hairstyles',
+  makeup: '/makeup',
   trend: '/trends',
 } as const;
 
@@ -138,6 +155,7 @@ export type TermGroup = keyof typeof TERM_GROUPS;
 export type ItemGroup = keyof typeof ITEM_GROUPS;
 export type TechniqueGroup = keyof typeof TECHNIQUE_GROUPS;
 export type HairGroup = keyof typeof HAIR_GROUPS;
+export type MakeupGroup = keyof typeof MAKEUP_GROUPS;
 export type TrendType = keyof typeof TREND_TYPES;
 export type TrendStatus = keyof typeof TREND_STATUS;
 export type Confidence = keyof typeof CONFIDENCE;

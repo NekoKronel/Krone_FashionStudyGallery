@@ -1,0 +1,116 @@
+{
+  "id": "korean-makeup",
+  "name": "韓国風メイク（オルチャンメイク）",
+  "reading": "かんこくふうめいく",
+  "aliases": [
+    "オルチャンメイク",
+    "韓国メイク"
+  ],
+  "summary": "ツヤのある肌、平行眉、涙袋、グラデーションリップなどが特徴の韓国発のメイクです。",
+  "description": "韓国風メイクは、透明感のあるツヤ肌、まっすぐな平行眉、ふっくらした涙袋、内側から色づいたようなグラデーションリップなどが特徴です。「オルチャン（顔が良い人）」という韓国語の俗語から、オルチャンメイクとも呼ばれます。K-POPアイドルや韓国コスメの人気とともに日本でも広く知られています。",
+  "tags": [
+    "系統",
+    "韓国",
+    "ツヤ肌"
+  ],
+  "attributes": {
+    "gender": [
+      "ladies"
+    ],
+    "formality": "casual",
+    "era": "modern",
+    "level": "beginner",
+    "vrchat": true
+  },
+  "related": {
+    "styles": [
+      "korean-street"
+    ],
+    "terms": [],
+    "items": [],
+    "techniques": [
+      "hair-outfit"
+    ],
+    "hairstyles": [
+      "see-through-bangs",
+      "medium-layer"
+    ],
+    "makeup": []
+  },
+  "sources": [
+    {
+      "title": "オルチャン（Wikipedia日本語版）",
+      "url": "https://ja.wikipedia.org/wiki/%E3%82%AA%E3%83%AB%E3%83%81%E3%83%A3%E3%83%B3",
+      "publisher": "Wikipedia",
+      "accessedAt": "2026-12-07"
+    }
+  ],
+  "createdAt": "2026-12-07",
+  "updatedAt": "2026-12-07",
+  "verification": "source-linked",
+  "kind": "makeup",
+  "group": "look",
+  "history": "2000年代後半から韓国のインターネット文化の中で「オルチャン」という言葉が広まり、2010年代には韓国コスメや K-POP の人気とともに日本でも定着しました。",
+  "features": [
+    "ツヤのある透明感のある肌",
+    "まっすぐで太めの平行眉",
+    "涙袋を強調した目もと",
+    "グラデーションリップ"
+  ],
+  "steps": [
+    "ツヤの出る下地やクッションファンデーションで肌を整える",
+    "眉をまっすぐ・ナチュラルに描く",
+    "ブラウンやピンクのアイシャドウを薄く広げ、涙袋を明るくする",
+    "リップティントでグラデーションリップをつくる",
+    "チークは薄く、内側から上気したように入れる"
+  ],
+  "tools": [
+    "クッションファンデーション",
+    "アイブロウ",
+    "アイシャドウ",
+    "リップティント",
+    "チーク"
+  ],
+  "tips": [
+    "肌のツヤを主役にするので、パウダーはテカりやすい部分だけにする",
+    "眉は角度をつけすぎないのがポイント"
+  ],
+  "points": [
+    "韓国風のストリートファッションや、きれいめカジュアルと相性がよい",
+    "シースルーバングなど、韓国風の髪型と合わせると統一感が出る"
+  ],
+  "matchingStyles": [
+    "korean-street",
+    "kireime-casual",
+    "girly",
+    "feminine",
+    "casual"
+  ],
+  "similar": [
+    "gradation-lip",
+    "namidabukuro",
+    "glow-matte",
+    "brow-shapes"
+  ],
+  "confusing": [],
+  "colors": [
+    {
+      "name": "ピーチ",
+      "hex": "#F4B6A6"
+    },
+    {
+      "name": "コーラルピンク",
+      "hex": "#EE8E8E"
+    },
+    {
+      "name": "ローズ",
+      "hex": "#D46A7E"
+    }
+  ],
+  "cautions": [
+    "初めて使う化粧品は、腕の内側などで目立たない範囲から試すと安心"
+  ],
+  "vrchatTips": [
+    "アバターでは、肌のツヤ・涙袋・唇のグラデーションをテクスチャで表現すると韓国風の雰囲気になる"
+  ]
+}

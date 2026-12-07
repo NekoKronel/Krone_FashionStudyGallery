@@ -1,0 +1,95 @@
+{
+  "id": "namidabukuro",
+  "name": "涙袋メイク",
+  "reading": "なみだぶくろめいく",
+  "aliases": [
+    "涙袋"
+  ],
+  "summary": "下まぶたのふくらみ（涙袋）を強調して、目を大きく・やさしく見せるメイクです。",
+  "description": "涙袋は、笑ったときなどに下まぶたにできるふくらみのことです。明るい色やラメで涙袋の上をふくらんで見せ、下に薄い影を入れることで立体的に見せます。日本や韓国のメイクで特に重視され、地雷系・量産型メイクでも欠かせない要素です。",
+  "tags": [
+    "アイメイク",
+    "地雷系",
+    "量産型"
+  ],
+  "attributes": {
+    "gender": [
+      "ladies"
+    ],
+    "formality": "both",
+    "era": "modern",
+    "level": "intermediate",
+    "vrchat": true
+  },
+  "related": {
+    "styles": [
+      "ryosangata",
+      "jirai-kei"
+    ],
+    "terms": [],
+    "items": [],
+    "techniques": [
+      "hair-outfit"
+    ],
+    "hairstyles": [],
+    "makeup": []
+  },
+  "sources": [
+    {
+      "title": "涙袋（Wikipedia日本語版）",
+      "url": "https://ja.wikipedia.org/wiki/%E6%B6%99%E8%A2%8B",
+      "publisher": "Wikipedia",
+      "accessedAt": "2026-12-07"
+    }
+  ],
+  "createdAt": "2026-12-07",
+  "updatedAt": "2026-12-07",
+  "verification": "source-linked",
+  "kind": "makeup",
+  "group": "eye",
+  "history": "2010年代ごろから、日本や韓国のアイドル・モデルのメイクの影響で注目され、専用のアイテムも販売されるようになりました。",
+  "features": [
+    "下まぶたを明るくふくらんで見せる",
+    "目が大きく、やさしい印象になる",
+    "ラメやパールで華やかさを出せる"
+  ],
+  "steps": [
+    "軽く笑って涙袋の位置を確認する",
+    "涙袋の上にベージュやピンク系の明るい色をのせる",
+    "涙袋の下に、細く薄いブラウンの影を入れる",
+    "影の線を指や細いブラシでぼかす"
+  ],
+  "tools": [
+    "アイシャドウ（明るい色・影色）",
+    "涙袋用ペンシル",
+    "細いブラシ"
+  ],
+  "tips": [
+    "影の線が濃いと不自然なので、ほとんど見えないくらい薄くぼかす",
+    "目頭側を少し明るくすると、目がうるんだように見える"
+  ],
+  "points": [
+    "量産型や地雷系など甘めの服装と特に相性がよい"
+  ],
+  "matchingStyles": [
+    "ryosangata",
+    "jirai-kei",
+    "girly",
+    "korean-street",
+    "feminine"
+  ],
+  "similar": [
+    "eyeshadow",
+    "highlight"
+  ],
+  "confusing": [],
+  "colors": [],
+  "cautions": [
+    "目に入ると刺激になることがあるので、目のふちに近い部分は特に慎重に。目に異常を感じたら使用をやめる",
+    "初めて使う化粧品は、腕の内側などで目立たない範囲から試すと安心"
+  ],
+  "vrchatTips": [
+    "アバターの涙袋はテクスチャにハイライトと影を描き足すと表現できる",
+    "シェイプキー（表情）で涙袋がふくらむアバターもある"
+  ]
+}

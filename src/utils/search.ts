@@ -74,7 +74,7 @@ export function matchesFilters(e: Entry, f: SearchFilters): boolean {
 }
 
 const ja = new Intl.Collator('ja');
-const KIND_ORDER = ['style', 'term', 'item', 'technique', 'hairstyle', 'trend'];
+const KIND_ORDER = ['style', 'term', 'item', 'technique', 'hairstyle', 'makeup', 'trend'];
 
 export function sortEntries(list: Entry[], key: SortKey, views: Record<string, number> = {}, scores?: Map<Entry, number>): Entry[] {
   const arr = [...list];

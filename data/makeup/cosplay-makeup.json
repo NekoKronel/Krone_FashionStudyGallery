@@ -1,0 +1,114 @@
+{
+  "id": "cosplay-makeup",
+  "name": "コスプレメイク",
+  "reading": "こすぷれめいく",
+  "aliases": [
+    "コスメイク"
+  ],
+  "summary": "アニメやゲームなどのキャラクターの顔立ちに近づけるための、強調したメイクです。",
+  "description": "コスプレメイクは、キャラクターの目の大きさ・眉の形・輪郭などを再現するためのメイクです。写真や遠くから見たときにキャラクターらしく見えるよう、アイラインやシェーディングを普段より強めに使い、カラーコンタクトレンズやウィッグと組み合わせて仕上げます。",
+  "tags": [
+    "コスプレ",
+    "キャラクター",
+    "イベント"
+  ],
+  "attributes": {
+    "gender": [
+      "unisex"
+    ],
+    "formality": "casual",
+    "era": "fantasy",
+    "level": "advanced",
+    "vrchat": true
+  },
+  "related": {
+    "styles": [
+      "fantasy",
+      "subculture"
+    ],
+    "terms": [],
+    "items": [],
+    "techniques": [
+      "worldview-costume",
+      "photo-coordinate"
+    ],
+    "hairstyles": [
+      "twin-tail",
+      "ahoge",
+      "drill-curl"
+    ],
+    "makeup": []
+  },
+  "sources": [
+    {
+      "title": "コスプレ（Wikipedia日本語版）",
+      "url": "https://ja.wikipedia.org/wiki/%E3%82%B3%E3%82%B9%E3%83%97%E3%83%AC",
+      "publisher": "Wikipedia",
+      "accessedAt": "2026-12-07"
+    },
+    {
+      "title": "カラーコンタクトレンズ（Wikipedia日本語版）",
+      "url": "https://ja.wikipedia.org/wiki/%E3%82%AB%E3%83%A9%E3%83%BC%E3%82%B3%E3%83%B3%E3%82%BF%E3%82%AF%E3%83%88%E3%83%AC%E3%83%B3%E3%82%BA",
+      "publisher": "Wikipedia",
+      "accessedAt": "2026-12-07"
+    }
+  ],
+  "createdAt": "2026-12-07",
+  "updatedAt": "2026-12-07",
+  "verification": "source-linked",
+  "kind": "makeup",
+  "group": "character",
+  "history": "日本のコスプレ文化は1970〜80年代のイベントから広まり、写真撮影やSNSの普及とともにメイクの技術も大きく発展しました。",
+  "features": [
+    "キャラクターの顔立ちに近づける",
+    "アイライン・シェーディングを強めに使う",
+    "ウィッグやカラーコンタクトレンズと組み合わせる",
+    "写真映えを意識する"
+  ],
+  "steps": [
+    "キャラクターの資料を見て、目・眉・輪郭の特徴を確認する",
+    "眉をコンシーラーなどで隠し、キャラクターの眉を描く（必要な場合）",
+    "アイラインやつけまつげで目の形を再現する",
+    "シェーディングとハイライトで輪郭を整える",
+    "ウィッグをかぶって全体のバランスを確認する"
+  ],
+  "tools": [
+    "コンシーラー",
+    "アイライナー",
+    "つけまつげ",
+    "シェーディング",
+    "ウィッグ"
+  ],
+  "tips": [
+    "写真は照明で色が飛びやすいので、普段より少し濃いめに仕上げる",
+    "メイクの前にウィッグの色を決めておくと、眉の色を合わせやすい"
+  ],
+  "points": [
+    "衣装の色・ウィッグの色・メイクの色を揃えると、キャラクターらしさが増す"
+  ],
+  "matchingStyles": [
+    "fantasy",
+    "subculture",
+    "lolita",
+    "gothic",
+    "dark-fantasy"
+  ],
+  "similar": [
+    "sfx-makeup",
+    "shading",
+    "false-lashes",
+    "avatar-makeup"
+  ],
+  "confusing": [],
+  "colors": [],
+  "cautions": [
+    "目に入ると刺激になることがあるので、目のふちに近い部分は特に慎重に。目に異常を感じたら使用をやめる",
+    "初めて使う化粧品は、腕の内側などで目立たない範囲から試すと安心",
+    "カラーコンタクトレンズは高度管理医療機器にあたるため、眼科医の指示のもとで正しく使う",
+    "イベントの規約（メイクや小道具のルール）を確認する"
+  ],
+  "vrchatTips": [
+    "VRChatでは、アバターそのものがキャラクターの顔立ちを持っているので、テクスチャのメイクを変えるだけで「コスプレ」のような変化を楽しめる",
+    "キャラクターの再現は、元の作品の利用規約・ガイドラインを確認する"
+  ]
+}

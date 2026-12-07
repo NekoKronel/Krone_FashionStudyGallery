@@ -1,0 +1,108 @@
+{
+  "id": "avatar-makeup",
+  "name": "アバターのメイク改変",
+  "reading": "あばたーのめいくかいへん",
+  "aliases": [
+    "顔テクスチャ改変",
+    "メイクテクスチャ"
+  ],
+  "summary": "VRChatなどのアバターの顔テクスチャを編集して、メイクの雰囲気を変える方法です。",
+  "description": "アバターのメイク改変は、アバターの顔のテクスチャ（画像）を編集して、アイシャドウ・チーク・リップ・アイラインなどの色や形を変えることです。現実のメイクの知識（色選び・入れる位置・ぼかし方）がそのまま役立ちます。アバターによっては、メイク用のテクスチャが別に用意されていることもあります。",
+  "tags": [
+    "VRChat",
+    "アバター改変",
+    "テクスチャ"
+  ],
+  "attributes": {
+    "gender": [
+      "unisex"
+    ],
+    "formality": "casual",
+    "era": "fantasy",
+    "level": "intermediate",
+    "vrchat": true
+  },
+  "related": {
+    "styles": [
+      "subculture"
+    ],
+    "terms": [],
+    "items": [],
+    "techniques": [
+      "real-to-avatar",
+      "avatar-body-type",
+      "hair-outfit"
+    ],
+    "hairstyles": [],
+    "makeup": []
+  },
+  "sources": [
+    {
+      "title": "テクスチャマッピング（Wikipedia日本語版）",
+      "url": "https://ja.wikipedia.org/wiki/%E3%83%86%E3%82%AF%E3%82%B9%E3%83%81%E3%83%A3%E3%83%9E%E3%83%83%E3%83%94%E3%83%B3%E3%82%B0",
+      "publisher": "Wikipedia",
+      "accessedAt": "2026-12-07"
+    },
+    {
+      "title": "化粧（Wikipedia日本語版）",
+      "url": "https://ja.wikipedia.org/wiki/%E5%8C%96%E7%B2%A7",
+      "publisher": "Wikipedia",
+      "accessedAt": "2026-12-07"
+    }
+  ],
+  "createdAt": "2026-12-07",
+  "updatedAt": "2026-12-07",
+  "verification": "source-linked",
+  "kind": "makeup",
+  "group": "character",
+  "history": "VRChatなどのソーシャルVRでアバター改変の文化が広がり、2020年代には顔テクスチャの改変やメイク用素材の配布・販売も一般的になりました。",
+  "features": [
+    "顔テクスチャを編集してメイクを変える",
+    "現実のメイクの知識がそのまま使える",
+    "メイク用のテクスチャやパーツが配布・販売されていることもある"
+  ],
+  "steps": [
+    "アバターの利用規約で、テクスチャの改変が認められているか確認する",
+    "元のテクスチャのバックアップをとる",
+    "画像編集ソフトでレイヤーを分け、アイシャドウ・チーク・リップなどを描き足す",
+    "Unity上で実際の見え方を確認し、色や濃さを調整する",
+    "ワールドの明るさを変えて、複数の環境で見え方を確かめる"
+  ],
+  "tools": [
+    "画像編集ソフト",
+    "Unity",
+    "アバターの元テクスチャ"
+  ],
+  "tips": [
+    "レイヤーを部位ごとに分けておくと、後から色だけ変えやすい",
+    "シェーダーの影やライティングでメイクの見え方が変わるので、必ず実機で確認する",
+    "衣装の差し色とメイクの色を揃えると統一感が出る"
+  ],
+  "points": [
+    "衣装・髪型・メイクの色の系統を揃えると、写真での完成度が上がる",
+    "衣装を変えるたびにメイクのテクスチャも切り替えられるようにすると、雰囲気の幅が広がる"
+  ],
+  "matchingStyles": [
+    "subculture",
+    "fantasy",
+    "jirai-kei",
+    "gothic",
+    "korean-street",
+    "sf-futuristic"
+  ],
+  "similar": [
+    "cosplay-makeup",
+    "eyeshadow",
+    "cheek",
+    "lipstick"
+  ],
+  "confusing": [],
+  "colors": [],
+  "cautions": [
+    "アバターやテクスチャの利用規約（改変・再配布の可否）を必ず確認し、他の人の素材を無断で使わない"
+  ],
+  "vrchatTips": [
+    "メイクのテクスチャはレイヤーで管理し、オンオフや差し替えができるようにすると便利",
+    "シェイプキーやテクスチャ切り替えをメニューから操作できるようにしておくと、場面に合わせて変えられる"
+  ]
+}

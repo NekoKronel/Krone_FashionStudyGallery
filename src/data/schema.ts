@@ -9,6 +9,7 @@ import {
   GENDER,
   HAIR_GROUPS,
   HAIR_LENGTH,
+  MAKEUP_GROUPS,
   ITEM_GROUPS,
   LEVEL,
   STYLE_GROUPS,
@@ -53,6 +54,7 @@ export const relatedSchema = z.object({
   items: idList,
   techniques: idList,
   hairstyles: idList,
+  makeup: idList,
 });
 
 export const diagramSchema = z.enum([
@@ -77,7 +79,7 @@ const baseSchema = z.object({
   description: z.string().min(40),
   tags: z.array(z.string().min(1)).min(1),
   attributes: attributesSchema,
-  related: relatedSchema.default({ styles: [], terms: [], items: [], techniques: [], hairstyles: [] }),
+  related: relatedSchema.default({ styles: [], terms: [], items: [], techniques: [], hairstyles: [], makeup: [] }),
   sources: z.array(sourceSchema).min(1, '出典は1件以上必要です'),
   createdAt: dateSchema,
   updatedAt: dateSchema,
@@ -166,6 +168,30 @@ export const hairstyleSchema = baseSchema.extend({
   vrchatTips: z.array(z.string()).min(1),
 });
 
+export const makeupSchema = baseSchema.extend({
+  kind: z.literal('makeup'),
+  group: z.enum(keysOf(MAKEUP_GROUPS)),
+  /** 由来・広まった経緯 */
+  history: z.string().min(20),
+  features: z.array(z.string()).min(1),
+  /** やり方・手順 */
+  steps: z.array(z.string()).min(1),
+  /** 使う道具・アイテム */
+  tools: z.array(z.string()).default([]),
+  /** うまく仕上げるコツ */
+  tips: z.array(z.string()).min(1),
+  /** 服装・髪型と合わせるときのポイント */
+  points: z.array(z.string()).min(1),
+  /** 相性の良いファッションジャンル（ジャンル図鑑のID） */
+  matchingStyles: idList,
+  similar: idList,
+  confusing: z.array(confusingSchema).default([]),
+  colors: z.array(colorSchema).default([]),
+  /** 肌・目の安全に関する注意（医療的な断定はしない） */
+  cautions: z.array(z.string()).default([]),
+  vrchatTips: z.array(z.string()).min(1),
+});
+
 export const trendSchema = baseSchema.extend({
   kind: z.literal('trend'),
   trendType: z.enum(keysOf(TREND_TYPES)),
@@ -191,8 +217,9 @@ export type Term = z.infer<typeof termSchema>;
 export type Item = z.infer<typeof itemSchema>;
 export type Technique = z.infer<typeof techniqueSchema>;
 export type Hairstyle = z.infer<typeof hairstyleSchema>;
+export type Makeup = z.infer<typeof makeupSchema>;
 export type Trend = z.infer<typeof trendSchema>;
-export type Entry = Style | Term | Item | Technique | Hairstyle | Trend;
+export type Entry = Style | Term | Item | Technique | Hairstyle | Makeup | Trend;
 
 export const schemaByDir = {
   'fashion-styles': styleSchema,
@@ -200,6 +227,7 @@ export const schemaByDir = {
   'fashion-items': itemSchema,
   techniques: techniqueSchema,
   hairstyles: hairstyleSchema,
+  makeup: makeupSchema,
   trends: trendSchema,
 } as const;
 export type DataDir = keyof typeof schemaByDir;

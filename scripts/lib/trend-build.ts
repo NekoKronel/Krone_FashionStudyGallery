@@ -32,6 +32,7 @@ export const draftSchema = z.object({
       relatedItems: z.array(z.string()).describe('既存のアイテムID'),
       relatedTechniques: z.array(z.string()).describe('既存のテクニックID'),
       relatedHairstyles: z.array(z.string()).default([]).describe('既存の髪型ID'),
+      relatedMakeup: z.array(z.string()).default([]).describe('既存のメイクID'),
       sourceIndexes: z.array(z.number().int()).describe('根拠とした収集記事の番号'),
       confidence: z.enum(keysOf(CONFIDENCE)),
       proposedStatus: z.enum(['current', 'watch']),
@@ -77,7 +78,7 @@ export function buildTrends(drafts: Draft[], ctx: BuildContext): BuildResult {
   const rejected: BuildResult['rejected'] = [];
   const notes: string[] = [];
   const ids = (k: Entry['kind']) => new Set(existing.filter((e) => e.kind === k).map((e) => e.id));
-  const styleIds = ids('style'), techIds = ids('technique'), hairIds = ids('hairstyle');
+  const styleIds = ids('style'), techIds = ids('technique'), hairIds = ids('hairstyle'), makeupIds = ids('makeup');
   const tiIds = new Set([...ids('term'), ...ids('item')]);
   const trendIds = ids('trend');
   const sameMonthNames = new Set(
@@ -132,6 +133,7 @@ export function buildTrends(drafts: Draft[], ctx: BuildContext): BuildResult {
       items: keep(d.relatedItems, tiIds, 'アイテム'),
       techniques: keep(d.relatedTechniques, techIds, 'テクニック'),
       hairstyles: keep(d.relatedHairstyles ?? [], hairIds, '髪型'),
+      makeup: keep(d.relatedMakeup ?? [], makeupIds, 'メイク'),
     };
 
     const candidate = {

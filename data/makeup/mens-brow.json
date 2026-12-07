@@ -1,0 +1,96 @@
+{
+  "id": "mens-brow",
+  "name": "メンズ眉の整え方",
+  "reading": "めんずまゆのととのえかた",
+  "aliases": [
+    "メンズ眉"
+  ],
+  "summary": "男性の顔の印象を大きく左右する眉を、自然に整える方法です。",
+  "description": "眉は、顔の中でも特に印象を左右するパーツです。男性の場合は、余分な毛を処理して形を整え、足りない部分を少し描き足すだけで、すっきりとした清潔感のある印象になります。太さや角度を残し、自然な毛流れを生かすのがポイントです。",
+  "tags": [
+    "メンズ",
+    "眉",
+    "身だしなみ"
+  ],
+  "attributes": {
+    "gender": [
+      "mens"
+    ],
+    "formality": "both",
+    "era": "modern",
+    "level": "beginner",
+    "vrchat": true
+  },
+  "related": {
+    "styles": [],
+    "terms": [],
+    "items": [],
+    "techniques": [
+      "hair-outfit"
+    ],
+    "hairstyles": [
+      "all-back",
+      "two-block",
+      "fade-cut"
+    ],
+    "makeup": []
+  },
+  "sources": [
+    {
+      "title": "眉墨（Wikipedia日本語版）",
+      "url": "https://ja.wikipedia.org/wiki/%E7%9C%89%E5%A2%A8",
+      "publisher": "Wikipedia",
+      "accessedAt": "2026-12-07"
+    }
+  ],
+  "createdAt": "2026-12-07",
+  "updatedAt": "2026-12-07",
+  "verification": "source-linked",
+  "kind": "makeup",
+  "group": "mens",
+  "history": "男性の身だしなみとして眉を整える習慣は、メンズメイクの広まりとともに一般的になり、理容室・美容室でも眉のカットを行う店が増えています。",
+  "features": [
+    "余分な毛を整えるだけでも印象が変わる",
+    "太さ・角度を残すと男性らしい自然な仕上がりになる",
+    "眉尻を少し描き足すと引き締まる"
+  ],
+  "steps": [
+    "スクリューブラシで毛流れを整える",
+    "眉の下側や眉間など、はみ出した毛を処理する",
+    "眉用ハサミで長い毛を切りそろえる",
+    "眉尻など足りない部分をペンシルで描き足す"
+  ],
+  "tools": [
+    "スクリューブラシ",
+    "眉用ハサミ",
+    "眉用カミソリ",
+    "アイブロウペンシル"
+  ],
+  "tips": [
+    "細くしすぎると不自然になりやすいので、少しずつ整える",
+    "自分で整えるのが不安なら、理容室・美容室で一度形をつくってもらう"
+  ],
+  "points": [
+    "前髪を上げるヘアスタイル（オールバックなど）では眉が目立つので、特に丁寧に整える"
+  ],
+  "matchingStyles": [
+    "kireime-casual",
+    "dress-casual",
+    "street",
+    "trad",
+    "amekaji"
+  ],
+  "similar": [
+    "eyebrow",
+    "mens-makeup"
+  ],
+  "confusing": [],
+  "colors": [],
+  "cautions": [
+    "カミソリは肌を傷つけないよう、毛の流れに沿ってやさしく使う",
+    "眉の毛を抜きすぎると生えにくくなることがあるので、整えすぎに注意"
+  ],
+  "vrchatTips": [
+    "男性アバターでは、眉を少し太く・まっすぐにすると落ち着いた印象、角度をつけると強い印象になる"
+  ]
+}

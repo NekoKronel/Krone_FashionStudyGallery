@@ -1,0 +1,93 @@
+{
+  "id": "primer",
+  "name": "化粧下地",
+  "reading": "けしょうしたじ",
+  "aliases": [
+    "ベース",
+    "プライマー"
+  ],
+  "summary": "ファンデーションの前に塗り、仕上がりと崩れにくさを整えるベースです。",
+  "description": "化粧下地は、肌の凹凸をなめらかに見せたり、皮脂によるテカリを抑えたり、ファンデーションの密着をよくしたりする役割があります。日焼け止め効果を持つもの、色ムラを補整する色つきのものなど種類はさまざまです。",
+  "tags": [
+    "ベースメイク",
+    "基本"
+  ],
+  "attributes": {
+    "gender": [
+      "unisex"
+    ],
+    "formality": "both",
+    "era": "modern",
+    "level": "beginner",
+    "vrchat": false
+  },
+  "related": {
+    "styles": [],
+    "terms": [],
+    "items": [],
+    "techniques": [
+      "hair-outfit"
+    ],
+    "hairstyles": [],
+    "makeup": []
+  },
+  "sources": [
+    {
+      "title": "化粧下地（Wikipedia日本語版）",
+      "url": "https://ja.wikipedia.org/wiki/%E5%8C%96%E7%B2%A7%E4%B8%8B%E5%9C%B0",
+      "publisher": "Wikipedia",
+      "accessedAt": "2026-12-07"
+    }
+  ],
+  "createdAt": "2026-12-07",
+  "updatedAt": "2026-12-07",
+  "verification": "source-linked",
+  "kind": "makeup",
+  "group": "base",
+  "history": "ファンデーションの普及にともない、仕上がりを長持ちさせるための下地が使われるようになりました。近年は下地だけで済ませる薄いベースメイクも一般的になっています。",
+  "features": [
+    "ファンデーションの密着・持ちをよくする",
+    "皮脂を抑えるタイプ、保湿するタイプなどがある",
+    "色つきのものは軽い補整にも使える"
+  ],
+  "steps": [
+    "スキンケアがなじんでから、少量を手に取る",
+    "顔の中心から外側へ薄く伸ばす",
+    "小鼻やあごなど崩れやすい部分は薄く重ねる",
+    "なじんでからファンデーションへ進む"
+  ],
+  "tools": [
+    "化粧下地",
+    "スポンジ（あれば）"
+  ],
+  "tips": [
+    "塗りすぎると逆によれやすいので「少量を薄く」",
+    "皮脂が出やすい部分だけ皮脂崩れ防止タイプを使う「部分使い」も有効"
+  ],
+  "points": [
+    "ナチュラル系の服なら下地＋パウダーだけでも十分なことが多い"
+  ],
+  "matchingStyles": [
+    "simple-casual",
+    "kireime-casual",
+    "minimal",
+    "normcore"
+  ],
+  "similar": [
+    "foundation",
+    "color-control"
+  ],
+  "confusing": [
+    {
+      "id": "color-control",
+      "difference": "コントロールカラーは「色で肌の色ムラを補整する」ことが主な目的です。化粧下地は密着や崩れ防止など、より広い役割を持ちます。"
+    }
+  ],
+  "colors": [],
+  "cautions": [
+    "初めて使う化粧品は、腕の内側などで目立たない範囲から試すと安心"
+  ],
+  "vrchatTips": [
+    "アバターの肌テクスチャを作るときは、まず全体の色ムラをならした「下地レイヤー」を作ると後の調整が楽"
+  ]
+}

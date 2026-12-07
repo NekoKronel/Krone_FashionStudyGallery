@@ -1,0 +1,112 @@
+{
+  "id": "natural-makeup",
+  "name": "ナチュラルメイク",
+  "reading": "なちゅらるめいく",
+  "aliases": [
+    "ナチュラル"
+  ],
+  "summary": "素肌のよさを生かし、メイクをしていることが目立たないように仕上げるメイクです。",
+  "description": "ナチュラルメイクは、肌なじみのよい色を中心に、薄く・自然に仕上げるメイクの系統です。肌を整え、眉と血色感を足す程度でも十分に印象が変わります。学校・職場・日常など、場所を選ばないのが特徴です。",
+  "tags": [
+    "系統",
+    "基本",
+    "日常"
+  ],
+  "attributes": {
+    "gender": [
+      "unisex"
+    ],
+    "formality": "both",
+    "era": "modern",
+    "level": "beginner",
+    "vrchat": false
+  },
+  "related": {
+    "styles": [
+      "simple-casual",
+      "normcore"
+    ],
+    "terms": [],
+    "items": [],
+    "techniques": [
+      "hair-outfit"
+    ],
+    "hairstyles": [],
+    "makeup": []
+  },
+  "sources": [
+    {
+      "title": "化粧（Wikipedia日本語版）",
+      "url": "https://ja.wikipedia.org/wiki/%E5%8C%96%E7%B2%A7",
+      "publisher": "Wikipedia",
+      "accessedAt": "2026-12-07"
+    }
+  ],
+  "createdAt": "2026-12-07",
+  "updatedAt": "2026-12-07",
+  "verification": "source-linked",
+  "kind": "makeup",
+  "group": "look",
+  "history": "時代ごとに「自然に見えるメイク」の基準は変わってきましたが、素肌感を重視するメイクは現在も定番として支持されています。",
+  "features": [
+    "薄く、自然に仕上げる",
+    "ベージュ・ブラウン・コーラルなど肌なじみのよい色",
+    "場所を選ばない"
+  ],
+  "steps": [
+    "スキンケアと日焼け止めで肌を整える",
+    "下地や薄めのファンデーションで肌を均一にする",
+    "眉を整える",
+    "ブラウンのアイシャドウとマスカラで目もとを軽く引き締める",
+    "血色感のあるリップとチークを薄くのせる"
+  ],
+  "tools": [
+    "化粧下地",
+    "ファンデーション",
+    "アイブロウ",
+    "ブラウンのアイシャドウ",
+    "マスカラ",
+    "リップ"
+  ],
+  "tips": [
+    "「足りないところを少し足す」と考えると、やりすぎにならない",
+    "色の数を少なくすると、自然にまとまる"
+  ],
+  "points": [
+    "シンプルカジュアル・ノームコア・きれいめなど、ほとんどの服装に合わせやすい"
+  ],
+  "matchingStyles": [
+    "simple-casual",
+    "normcore",
+    "kireime-casual",
+    "french-casual",
+    "minimal",
+    "mori-girl"
+  ],
+  "similar": [
+    "skincare-prep",
+    "eyebrow",
+    "mens-makeup"
+  ],
+  "confusing": [],
+  "colors": [
+    {
+      "name": "ベージュ",
+      "hex": "#DDBFA6"
+    },
+    {
+      "name": "ライトブラウン",
+      "hex": "#A77B5C"
+    },
+    {
+      "name": "コーラル",
+      "hex": "#E9967E"
+    }
+  ],
+  "cautions": [
+    "初めて使う化粧品は、腕の内側などで目立たない範囲から試すと安心"
+  ],
+  "vrchatTips": [
+    "アバターでナチュラルに見せたいときは、アイシャドウやチークの彩度を下げ、肌色に近い色にする"
+  ]
+}

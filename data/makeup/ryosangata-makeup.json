@@ -1,0 +1,113 @@
+{
+  "id": "ryosangata-makeup",
+  "name": "量産型メイク",
+  "reading": "りょうさんがためいく",
+  "aliases": [
+    "量産メイク"
+  ],
+  "summary": "ピンクを中心にした、やわらかく明るい、甘い印象のメイクです。",
+  "description": "量産型メイクは、量産型ファッションに合わせた、ピンクやコーラルを中心とした甘くやわらかいメイクです。ふんわりした肌、ピンクのアイシャドウ、涙袋、丸く入れたチーク、ツヤのあるリップなどで、明るく優しい雰囲気に仕上げます。",
+  "tags": [
+    "系統",
+    "量産型",
+    "ガーリー"
+  ],
+  "attributes": {
+    "gender": [
+      "ladies"
+    ],
+    "formality": "casual",
+    "era": "modern",
+    "level": "intermediate",
+    "vrchat": true
+  },
+  "related": {
+    "styles": [
+      "ryosangata"
+    ],
+    "terms": [],
+    "items": [],
+    "techniques": [
+      "hair-outfit"
+    ],
+    "hairstyles": [
+      "twin-tail",
+      "wavy-curl",
+      "half-up"
+    ],
+    "makeup": []
+  },
+  "sources": [
+    {
+      "title": "量産型・地雷系（Wikipedia日本語版）",
+      "url": "https://ja.wikipedia.org/wiki/%E9%87%8F%E7%94%A3%E5%9E%8B%E3%83%BB%E5%9C%B0%E9%9B%B7%E7%B3%BB",
+      "publisher": "Wikipedia",
+      "accessedAt": "2026-12-07"
+    }
+  ],
+  "createdAt": "2026-12-07",
+  "updatedAt": "2026-12-07",
+  "verification": "source-linked",
+  "kind": "makeup",
+  "group": "look",
+  "history": "2010年代後半ごろから、アイドルファンの文化などをきっかけにSNSで広まり、地雷系とあわせて語られることが多くなりました。",
+  "features": [
+    "ピンク・コーラルを中心にした色づかい",
+    "ふんわりしたツヤ肌",
+    "丸く入れたチーク",
+    "涙袋の強調"
+  ],
+  "steps": [
+    "ツヤの出る下地とファンデーションで肌を整える",
+    "ピンク系のアイシャドウを広めにのせる",
+    "涙袋を明るくする",
+    "丸くチークを入れる",
+    "ツヤのあるピンクリップで仕上げる"
+  ],
+  "tools": [
+    "ピンク系アイシャドウ",
+    "チーク",
+    "リップグロス",
+    "マスカラ"
+  ],
+  "tips": [
+    "色は明るく、ラインは控えめにすると、やわらかさが出る",
+    "ラメを少し足すと華やかになる"
+  ],
+  "points": [
+    "フリルやリボンのついた量産型ファッションや、ガーリーな服装と合わせやすい"
+  ],
+  "matchingStyles": [
+    "ryosangata",
+    "girly",
+    "feminine",
+    "jirai-kei"
+  ],
+  "similar": [
+    "jirai-makeup",
+    "korean-makeup",
+    "namidabukuro"
+  ],
+  "confusing": [],
+  "colors": [
+    {
+      "name": "ベビーピンク",
+      "hex": "#F7C6D3"
+    },
+    {
+      "name": "コーラル",
+      "hex": "#F29C8F"
+    },
+    {
+      "name": "ローズピンク",
+      "hex": "#E07A97"
+    }
+  ],
+  "cautions": [
+    "目に入ると刺激になることがあるので、目のふちに近い部分は特に慎重に。目に異常を感じたら使用をやめる",
+    "初めて使う化粧品は、腕の内側などで目立たない範囲から試すと安心"
+  ],
+  "vrchatTips": [
+    "アバターでは、アイシャドウ・チーク・唇をすべてピンク系で揃えると量産型らしさが出る"
+  ]
+}
